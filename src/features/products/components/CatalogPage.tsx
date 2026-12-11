@@ -255,9 +255,18 @@ export function CatalogPage() {
                     to={`/products/${product.id}`}
                     className="block aspect-square w-full rounded-lg bg-surface border border-secondary/10 overflow-hidden relative"
                   >
-                    <div className="w-full h-full flex items-center justify-center bg-muted text-secondary/25 text-3xl font-bold tracking-widest uppercase">
-                      {product.name.slice(0, 2)}
-                    </div>
+                    {product.images?.[0] ? (
+                      <img
+                        src={product.images[0]}
+                        alt={product.name}
+                        loading="lazy"
+                        className="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105"
+                      />
+                    ) : (
+                      <div className="w-full h-full flex items-center justify-center bg-muted text-secondary/25 text-3xl font-bold tracking-widest uppercase">
+                        {product.name.slice(0, 2)}
+                      </div>
+                    )}
                     {product.stock <= 5 && product.stock > 0 && (
                       <span className="absolute top-2 left-2 px-2 py-0.5 rounded text-[10px] font-semibold bg-surface text-action border border-action">
                         Low Stock

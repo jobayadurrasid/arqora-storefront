@@ -61,6 +61,7 @@ export interface ProductResponse {
   description?: string | null
   price: string | number
   stock: number
+  images: string[]
   is_active: boolean
 }
 
@@ -72,6 +73,7 @@ export interface ProductCreate {
   price: number | string
   stock: number
   category_id: string
+  images?: string[]
   is_active?: boolean
 }
 
@@ -83,6 +85,7 @@ export interface ProductUpdate {
   price?: number | string | null
   stock?: number | null
   category_id?: string | null
+  images?: string[] | null
   is_active?: boolean | null
 }
 

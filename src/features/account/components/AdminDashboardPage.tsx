@@ -13,11 +13,11 @@ import { SalesTrendChart } from './charts/SalesTrendChart'
 import { OrderStatusChart } from './charts/OrderStatusChart'
 import { CategoryInventoryChart } from './charts/CategoryInventoryChart'
 import { SalesHistoryPanel } from './SalesHistoryPanel'
+import { ProductsManagementPanel } from './ProductsManagementPanel'
 import type {
   CategoryCreate,
   CategoryResponse,
   OrderResponse,
-  ProductCreate,
   ProductResponse,
 } from '@/types/api'
 
@@ -42,23 +42,6 @@ export function AdminDashboardPage() {
     type: 'success' | 'error'
     text: string
   } | null>(null)
-
-  // Products tab filter
-  const [productSearch, setProductSearch] = useState('')
-
-  // Product Form state
-  const initialProductForm: ProductCreate = {
-    name: '',
-    slug: '',
-    sku: '',
-    description: '',
-    price: '',
-    stock: 0,
-    category_id: '',
-    is_active: true,
-  }
-  const [productForm, setProductForm] = useState<ProductCreate>(initialProductForm)
-  const [isSubmittingProduct, setIsSubmittingProduct] = useState(false)
 
   // Category Form state
   const initialCategoryForm: CategoryCreate = {
@@ -209,17 +192,6 @@ export function AdminDashboardPage() {
     return counts
   }, [products])
 
-  const filteredProducts = useMemo(() => {
-    const q = productSearch.trim().toLowerCase()
-    if (!q) return products
-    return products.filter(
-      (p) =>
-        p.name.toLowerCase().includes(q) ||
-        p.sku.toLowerCase().includes(q) ||
-        (categoriesById[p.category_id]?.name || '').toLowerCase().includes(q)
-    )
-  }, [products, productSearch, categoriesById])
-
   const recentOrders = useMemo(
     () =>
       [...orders]
@@ -239,60 +211,6 @@ export function AdminDashboardPage() {
       .replace(/[^\w\s-]/g, '')
       .replace(/[\s_-]+/g, '-')
       .replace(/^-+|-+$/g, '')
-
-  // Create Product handler
-  const handleCreateProduct = async (e: FormEvent) => {
-    e.preventDefault()
-    setIsSubmittingProduct(true)
-    setActionMessage(null)
-
-    try {
-      await productsApi.createProduct({
-        ...productForm,
-        name: productForm.name.trim(),
-        slug: productForm.slug.trim() || generateSlug(productForm.name),
-        sku: productForm.sku.trim().toUpperCase(),
-        price: Number(productForm.price),
-        stock: Number(productForm.stock),
-      })
-      setActionMessage({
-        type: 'success',
-        text: `Product "${productForm.name}" created successfully!`,
-      })
-      setProductForm(initialProductForm)
-      await fetchAllAdminData()
-    } catch (err: unknown) {
-      const msg = isAxiosError(err)
-        ? err.response?.data?.detail ||
-          err.response?.data?.message ||
-          'Failed to create product'
-        : 'Failed to create product'
-      setActionMessage({
-        type: 'error',
-        text: typeof msg === 'string' ? msg : JSON.stringify(msg),
-      })
-    } finally {
-      setIsSubmittingProduct(false)
-    }
-  }
-
-  // Delete Product
-  const handleDeleteProduct = async (id: string, name: string) => {
-    if (!window.confirm(`Are you sure you want to delete "${name}"?`)) return
-    try {
-      await productsApi.deleteProduct(id)
-      setActionMessage({ type: 'success', text: `Product "${name}" deleted.` })
-      await fetchAllAdminData()
-    } catch (err: unknown) {
-      const msg = isAxiosError(err)
-        ? err.response?.data?.detail || 'Delete failed'
-        : 'Delete failed'
-      setActionMessage({
-        type: 'error',
-        text: typeof msg === 'string' ? msg : 'Delete failed',
-      })
-    }
-  }
 
   // Create Category handler
   const handleCreateCategory = async (e: FormEvent) => {
@@ -728,269 +646,15 @@ export function AdminDashboardPage() {
 
       {/* TAB 2: PRODUCTS */}
       {activeTab === 'products' && (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          {/* Add Product Form */}
-          <div className="lg:col-span-5">
-            <div className="p-6 border border-secondary/15 rounded-xl bg-surface sticky top-24">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-secondary mb-4">
-                Add New Product
-              </h2>
-
-              <form onSubmit={handleCreateProduct} className="space-y-4">
-                <div>
-                  <label className="block text-xs font-semibold text-secondary mb-1">
-                    Product Name <span className="text-action">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    placeholder="e.g. Minimalist Wool Trench"
-                    value={productForm.name}
-                    onChange={(e) => {
-                      const name = e.target.value
-                      setProductForm((prev) => ({
-                        ...prev,
-                        name,
-                        slug:
-                          prev.slug === '' ||
-                          prev.slug === generateSlug(prev.name)
-                            ? generateSlug(name)
-                            : prev.slug,
-                      }))
-                    }}
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                  />
-                </div>
-
-                <div className="grid grid-cols-2 gap-3">
-                  <div>
-                    <label className="block text-xs font-semibold text-secondary mb-1">
-                      Slug <span className="text-action">*</span>
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      placeholder="minimalist-wool-trench"
-                      value={productForm.slug}
-                      onChange={(e) =>
-                        setProductForm((prev) => ({
-                          ...prev,
-                          slug: e.target.value,
-                        }))
-                      }
-                      className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-semibold text-secondary mb-1">
-                      SKU <span className="text-action">*</span>
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      placeholder="ARQ-TR-01"
-                      value={productForm.sku}
-                      onChange={(e) =>
-                        setProductForm((prev) => ({
-                          ...prev,
-                          sku: e.target.value,
-                        }))
-                      }
-                      className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-3">
-                  <div>
-                    <label className="block text-xs font-semibold text-secondary mb-1">
-                      Price ({currency}) <span className="text-action">*</span>
-                    </label>
-                    <input
-                      type="number"
-                      step="0.01"
-                      min="0"
-                      required
-                      placeholder="145.00"
-                      value={productForm.price}
-                      onChange={(e) =>
-                        setProductForm((prev) => ({
-                          ...prev,
-                          price: e.target.value,
-                        }))
-                      }
-                      className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-semibold text-secondary mb-1">
-                      Stock Units <span className="text-action">*</span>
-                    </label>
-                    <input
-                      type="number"
-                      min="0"
-                      required
-                      placeholder="50"
-                      value={productForm.stock}
-                      onChange={(e) =>
-                        setProductForm((prev) => ({
-                          ...prev,
-                          stock: parseInt(e.target.value, 10) || 0,
-                        }))
-                      }
-                      className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label className="block text-xs font-semibold text-secondary mb-1">
-                    Category <span className="text-action">*</span>
-                  </label>
-                  <select
-                    required
-                    value={productForm.category_id}
-                    onChange={(e) =>
-                      setProductForm((prev) => ({
-                        ...prev,
-                        category_id: e.target.value,
-                      }))
-                    }
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-                  >
-                    <option value="">Select a Category</option>
-                    {categories.map((c) => (
-                      <option key={c.id} value={c.id}>
-                        {c.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label className="block text-xs font-semibold text-secondary mb-1">
-                    Description
-                  </label>
-                  <textarea
-                    rows={2}
-                    placeholder="Short product highlights and specifications..."
-                    value={productForm.description || ''}
-                    onChange={(e) =>
-                      setProductForm((prev) => ({
-                        ...prev,
-                        description: e.target.value,
-                      }))
-                    }
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary resize-none"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  disabled={isSubmittingProduct}
-                  className="w-full py-2.5 px-4 rounded-md bg-action text-action-foreground font-bold text-xs uppercase tracking-wide hover:opacity-90 disabled:opacity-40 transition cursor-pointer"
-                >
-                  {isSubmittingProduct
-                    ? 'Saving Product...'
-                    : '+ Create Product'}
-                </button>
-              </form>
-            </div>
-          </div>
-
-          {/* Existing Products List */}
-          <div className="lg:col-span-7 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
-                Catalog Items ({filteredProducts.length})
-              </h2>
-              <input
-                type="search"
-                value={productSearch}
-                onChange={(e) => setProductSearch(e.target.value)}
-                placeholder="Filter by name, SKU or category..."
-                className="w-full sm:w-64 px-3 py-1.5 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
-              />
-            </div>
-
-            {isLoading ? (
-              <div className="py-16 text-center text-xs text-secondary/60">
-                Loading products...
-              </div>
-            ) : filteredProducts.length === 0 ? (
-              <div className="p-8 border border-secondary/15 rounded-xl text-center text-xs text-secondary/50 bg-muted">
-                {products.length === 0
-                  ? 'No products in the catalog yet. Use the form on the left to add your first product.'
-                  : 'No products match your search filter.'}
-              </div>
-            ) : (
-              <div className="divide-y divide-secondary/10 border border-secondary/15 rounded-xl bg-surface">
-                {filteredProducts.map((p) => {
-                  const categoryName = categoriesById[p.category_id]?.name
-                  const stockBadge =
-                    p.stock === 0
-                      ? {
-                          label: 'Out of Stock',
-                          cls: 'bg-danger/10 text-danger border-danger/30',
-                        }
-                      : p.stock <= 5
-                      ? {
-                          label: `Low Stock (${p.stock})`,
-                          cls: 'bg-action/10 text-action border-action/30',
-                        }
-                      : {
-                          label: `In Stock (${p.stock})`,
-                          cls: 'bg-success/10 text-success border-success/30',
-                        }
-
-                  return (
-                    <div
-                      key={p.id}
-                      className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs hover:bg-muted transition"
-                    >
-                      <div>
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-bold text-secondary text-sm">
-                            {p.name}
-                          </span>
-                          {categoryName && (
-                            <span className="px-2 py-0.5 rounded bg-muted text-secondary/70 text-[10px] font-semibold">
-                              {categoryName}
-                            </span>
-                          )}
-                          <span
-                            className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${stockBadge.cls}`}
-                          >
-                            {stockBadge.label}
-                          </span>
-                        </div>
-                        <div className="flex items-center space-x-3 text-secondary/50 mt-1">
-                          <span>SKU: {p.sku}</span>
-                          <span>•</span>
-                          <span className="font-semibold text-secondary">
-                            {formatMoney(toAmount(p.price), currency)}
-                          </span>
-                        </div>
-                      </div>
-
-                      <div className="flex items-center space-x-2 shrink-0">
-                        <button
-                          type="button"
-                          onClick={() => handleDeleteProduct(p.id, p.name)}
-                          className="px-2.5 py-1 text-[11px] font-semibold text-danger border border-danger/30 rounded hover:bg-danger hover:text-danger-foreground transition cursor-pointer"
-                        >
-                          Delete
-                        </button>
-                      </div>
-                    </div>
-                  )
-                })}
-              </div>
-            )}
-          </div>
-        </div>
+        <ProductsManagementPanel
+          products={products}
+          categories={categories}
+          categoriesById={categoriesById}
+          currency={currency}
+          isLoading={isLoading}
+          onRefreshData={fetchAllAdminData}
+          onActionMessage={setActionMessage}
+        />
       )}
 
       {/* TAB 3: CATEGORIES */}

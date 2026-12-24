@@ -1,4 +1,4 @@
-import { Outlet } from 'react-router'
+import { Outlet, ScrollRestoration } from 'react-router'
 import { Navbar } from '../components/common/Navbar'
 import { Footer } from '../components/common/Footer'
 
@@ -10,6 +10,7 @@ export function RootLayout() {
         <Outlet />
       </div>
       <Footer />
+      <ScrollRestoration />
     </div>
   )
 }

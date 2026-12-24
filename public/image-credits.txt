@@ -1,0 +1,12 @@
+Product image credits
+
+Some product photos and descriptions come from the Amazon Berkeley Objects (ABO) dataset,
+https://amazon-berkeley-objects.s3.amazonaws.com/index.html
+licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Names, prices and some descriptions were changed.
+
+Data and images: Amazon.com
+Dataset: Matthieu Guillaumin, Thomas Dideriksen, Kenan Deng, Himanshu Arora (Amazon.com),
+Jasmine Collins and Jitendra Malik (UC Berkeley)
+
+Other product photos and descriptions come from DummyJSON, https://dummyjson.com

@@ -42,7 +42,7 @@ export function ThemeSwitcher() {
         aria-haspopup="listbox"
         aria-expanded={isOpen}
         aria-label={`Theme: ${activeTheme.label}`}
-        className="border border-secondary/20 bg-surface text-secondary hover:border-secondary rounded-md px-2.5 py-1.5 text-xs font-medium flex items-center gap-2 cursor-pointer transition"
+        className="border border-secondary/20 bg-surface text-secondary hover:border-secondary rounded-lg px-2.5 py-1.5 text-xs font-medium flex items-center gap-2 cursor-pointer transition"
       >
         <span className="flex items-center -space-x-1" aria-hidden="true">
           <span
@@ -104,13 +104,13 @@ export function ThemeSwitcher() {
                     <span className="block text-xs font-semibold text-secondary truncate">
                       {item.label}
                     </span>
-                    <span className="block text-[10px] text-secondary/55 truncate">
+                    <span className="block text-xs text-secondary/65 truncate">
                       {item.description}
                     </span>
                   </div>
                 </div>
                 {isSelected && (
-                  <span className="text-xs font-bold text-action shrink-0" aria-hidden="true">
+                  <span className="text-xs font-semibold text-action shrink-0" aria-hidden="true">
                     ✓
                   </span>
                 )}

@@ -1,22 +1,35 @@
 import { Link } from 'react-router'
-import { BrandLogo } from './BrandLogo'
+import config from '@/config/config'
 
 export function Footer() {
   return (
-    <footer className="w-full bg-surface border-t border-secondary/10 mt-auto">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between text-xs text-secondary/60 gap-4">
-        <div className="flex items-center gap-2">
-          <BrandLogo size="sm" />
-          <span>© {new Date().getFullYear()} All rights reserved.</span>
+    <footer className="mt-auto w-full bg-hero text-hero-foreground">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-12 sm:flex-row sm:items-end sm:justify-between sm:px-6 lg:px-8">
+        <div>
+          <p className="text-lg font-semibold">{config.app.name}</p>
+          <p className="mt-2 max-w-xs text-sm text-hero-foreground/75">
+            Tech, fashion, home and more, with free worldwide delivery.
+          </p>
         </div>
-        <div className="flex items-center space-x-6">
-          <Link to="/" className="hover:text-secondary transition">
-            Shop
-          </Link>
-          <Link to="/orders" className="hover:text-secondary transition">
-            Orders
-          </Link>
-          <span>Fast Worldwide Delivery</span>
+        <div className="flex flex-col gap-4 text-sm sm:items-end">
+          <nav aria-label="Footer" className="flex gap-6 font-medium">
+            <Link to="/" className="hover:text-hero-accent">
+              Shop
+            </Link>
+            <Link to="/orders" className="hover:text-hero-accent">
+              My orders
+            </Link>
+            <Link to="/cart" className="hover:text-hero-accent">
+              Cart
+            </Link>
+          </nav>
+          <p className="text-hero-foreground/75">
+            © {new Date().getFullYear()} {config.app.name}. All rights reserved.
+            {' '}
+            <a href="/image-credits.txt" className="underline underline-offset-4 hover:text-hero-accent">
+              Image credits
+            </a>
+          </p>
         </div>
       </div>
     </footer>

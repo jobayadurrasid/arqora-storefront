@@ -58,7 +58,7 @@ export function BrandLogo({ size = 'md', className = '' }: BrandLogoProps) {
 
   return (
     <span
-      className={`inline-block font-bold uppercase text-secondary ${TEXT_SIZE_CLASSES[size]} ${className}`.trim()}
+      className={`inline-block font-semibold uppercase text-secondary ${TEXT_SIZE_CLASSES[size]} ${className}`.trim()}
     >
       {isArqora ? (
         <>

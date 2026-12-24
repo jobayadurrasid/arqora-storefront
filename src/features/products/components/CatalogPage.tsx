@@ -1,15 +1,18 @@
 import { useState, useEffect, type FormEvent } from 'react'
-import { Link, useSearchParams } from 'react-router'
+import { useSearchParams } from 'react-router'
 import { isAxiosError, isCancel } from 'axios'
-import config from '@/config/config'
+import { Icon } from '@/components/common/Icon'
 import { productsApi } from '@/features/products/api/products.api'
 import { categoriesApi } from '@/features/categories/api/categories.api'
+import { CatalogHero } from './CatalogHero'
+import { ProductCard } from './ProductCard'
+import { useShowcase } from '../hooks/useShowcase'
 import { useCart } from '@/stores/cartContextDef'
 import type { CategoryResponse, ProductResponse } from '@/types/api'
 
 export function CatalogPage() {
   const [searchParams, setSearchParams] = useSearchParams()
-  const [categories, setCategories] = useState<CategoryResponse[]>([])
+  const [categories, setCategories] = useState<CategoryResponse[] | null>(null)
   const [reloadTick, setReloadTick] = useState(0)
 
   const selectedCategory = searchParams.get('category') || ''
@@ -51,6 +54,7 @@ export function CatalogPage() {
       } catch (err) {
         if (!controller.signal.aborted && !isCancel(err)) {
           console.error('Failed to load categories', err)
+          setCategories([])
         }
       }
     }
@@ -154,196 +158,200 @@ export function CatalogPage() {
     setTimeout(() => setAddedId(null), 1500)
   }
 
+  const goToPage = (nextPage: number) => {
+    const params = new URLSearchParams(searchParams)
+    params.set('page', String(nextPage))
+    setSearchParams(params)
+    window.scrollTo({ top: 0 })
+  }
+
+  const isLanding = !selectedCategory && !searchQuery && page === 1
+  const showcase = useShowcase(isLanding ? categories : null)
+  const activeCategory = categories?.find((c) => c.id === selectedCategory)
+  const heading = searchQuery
+    ? `Results for “${searchQuery}”`
+    : activeCategory?.name || 'All products'
+
+  const pillClass = (isActive: boolean) =>
+    `shrink-0 cursor-pointer rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
+      isActive
+        ? 'border-secondary bg-secondary text-secondary-foreground'
+        : 'border-secondary/15 bg-surface text-secondary hover:border-secondary/60'
+    }`
+
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      {/* Editorial Store Header */}
-      <div className="border-b border-secondary/10 pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div>
-          <span className="text-xs font-semibold uppercase tracking-widest text-action">
-            Curated Storefront
-          </span>
-          <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-secondary mt-1">
-            Everyday Essentials &amp; Apparel
-          </h1>
-          <p className="mt-2 text-sm text-secondary/60 max-w-xl">
-            Designed with thoughtful minimalism. High performance craftsmanship
-            for daily utility.
-          </p>
-        </div>
+    <>
+      {isLanding && <CatalogHero tiles={showcase ? showcase.tiles : null} />}
 
-        {/* Search Bar */}
-        <form onSubmit={handleSearchSubmit} className="flex gap-2 w-full md:w-auto">
-          <input
-            name="search"
-            type="search"
-            defaultValue={searchQuery}
-            placeholder="Search products..."
-            className="w-full md:w-64 px-3.5 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
-          />
-          <button
-            type="submit"
-            className="px-4 py-2 bg-secondary text-secondary-foreground text-sm font-medium rounded-md hover:bg-secondary/80 transition cursor-pointer"
-          >
-            Search
-          </button>
-        </form>
-      </div>
-
-      {/* Category Pills Filter */}
-      <div className="py-6 flex items-center gap-2 overflow-x-auto scrollbar-none">
-        <button
-          type="button"
-          onClick={() => handleCategoryClick('')}
-          className={`px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition shrink-0 cursor-pointer ${
-            !selectedCategory
-              ? 'bg-secondary text-secondary-foreground'
-              : 'bg-surface text-secondary border border-secondary/15 hover:border-secondary'
-          }`}
-        >
-          All Items
-        </button>
-        {categories.map((cat) => (
-          <button
-            key={cat.id}
-            type="button"
-            onClick={() => handleCategoryClick(cat.id)}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-medium uppercase tracking-wider transition shrink-0 cursor-pointer ${
-              selectedCategory === cat.id
-                ? 'bg-secondary text-secondary-foreground'
-                : 'bg-surface text-secondary border border-secondary/15 hover:border-secondary'
-            }`}
-          >
-            {cat.name}
-          </button>
-        ))}
-      </div>
-
-      {/* Products Grid State */}
-      {isLoading ? (
-        <div className="py-24 text-center">
-          <div className="inline-block w-8 h-8 border-2 border-action border-t-transparent rounded-full animate-spin"></div>
-          <p className="mt-3 text-xs text-secondary/60">Loading catalog...</p>
-        </div>
-      ) : error ? (
-        <div className="py-16 text-center max-w-md mx-auto">
-          <p className="text-sm text-action font-semibold">{error}</p>
-          <button
-            type="button"
-            onClick={() => setReloadTick((t) => t + 1)}
-            className="mt-4 px-4 py-2 text-xs font-medium rounded-md bg-secondary text-secondary-foreground cursor-pointer"
-          >
-            Retry
-          </button>
-        </div>
-      ) : products.length === 0 ? (
-        <div className="py-24 text-center border border-secondary/10 rounded-xl bg-surface">
-          <p className="text-base font-medium text-secondary">No products found</p>
-          <p className="mt-1 text-xs text-secondary/50">
-            Try adjusting your search or category filter.
-          </p>
-        </div>
-      ) : (
-        <>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {products.map((product) => (
-              <article
+      {isLanding && showcase && showcase.picks.length >= 4 && (
+        <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 sm:pt-20 lg:px-8">
+          <h2 className="mb-8 text-3xl font-semibold tracking-[-0.03em] text-secondary sm:text-4xl">
+            From every department
+          </h2>
+          <div className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 sm:gap-y-10 lg:grid-cols-4">
+            {showcase.picks.map((product) => (
+              <ProductCard
                 key={product.id}
-                className="group flex flex-col justify-between bg-surface border border-secondary/15 rounded-xl p-4 transition hover:border-secondary/40"
-              >
-                <div>
-                  <Link
-                    to={`/products/${product.id}`}
-                    className="block aspect-square w-full rounded-lg bg-surface border border-secondary/10 overflow-hidden relative"
-                  >
-                    {product.images?.[0] ? (
-                      <img
-                        src={product.images[0]}
-                        alt={product.name}
-                        loading="lazy"
-                        className="w-full h-full object-contain p-3 transition-transform duration-300 group-hover:scale-105"
-                      />
-                    ) : (
-                      <div className="w-full h-full flex items-center justify-center bg-muted text-secondary/25 text-3xl font-bold tracking-widest uppercase">
-                        {product.name.slice(0, 2)}
-                      </div>
-                    )}
-                    {product.stock <= 5 && product.stock > 0 && (
-                      <span className="absolute top-2 left-2 px-2 py-0.5 rounded text-[10px] font-semibold bg-surface text-action border border-action">
-                        Low Stock
-                      </span>
-                    )}
-                  </Link>
-
-                  <div className="mt-3.5">
-                    <span className="text-[10px] uppercase tracking-wider text-secondary/45 font-semibold">
-                      SKU: {product.sku}
-                    </span>
-                    <Link to={`/products/${product.id}`}>
-                      <h3 className="text-sm font-semibold text-secondary hover:text-action transition truncate">
-                        {product.name}
-                      </h3>
-                    </Link>
-                    <p className="text-xs text-secondary/60 line-clamp-2 mt-1">
-                      {product.description || 'Premium minimalist goods crafted for daily durability.'}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="mt-4 pt-3 border-t border-secondary/10 flex items-center justify-between">
-                  <span className="text-base font-bold text-secondary">
-                    {config.app.currency} {Number(product.price).toFixed(2)}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => handleAddToCart(product)}
-                    disabled={product.stock === 0}
-                    className="py-1.5 px-3.5 rounded-md text-xs font-semibold bg-action text-action-foreground hover:opacity-90 disabled:opacity-40 transition cursor-pointer"
-                  >
-                    {addedId === product.id
-                      ? '✓ Added'
-                      : product.stock === 0
-                      ? 'Sold Out'
-                      : 'Add to Cart'}
-                  </button>
-                </div>
-              </article>
+                product={product}
+                onAdd={handleAddToCart}
+                justAdded={addedId === product.id}
+              />
             ))}
           </div>
-
-          {/* Pagination */}
-          {totalPages > 1 && (
-            <div className="mt-12 flex justify-center items-center gap-2">
-              <button
-                type="button"
-                disabled={page <= 1}
-                onClick={() => {
-                  const params = new URLSearchParams(searchParams)
-                  params.set('page', String(page - 1))
-                  setSearchParams(params)
-                }}
-                className="px-3 py-1.5 rounded text-xs border border-secondary/20 disabled:opacity-40 cursor-pointer"
-              >
-                Previous
-              </button>
-              <span className="text-xs text-secondary/60">
-                Page {page} of {totalPages}
-              </span>
-              <button
-                type="button"
-                disabled={page >= totalPages}
-                onClick={() => {
-                  const params = new URLSearchParams(searchParams)
-                  params.set('page', String(page + 1))
-                  setSearchParams(params)
-                }}
-                className="px-3 py-1.5 rounded text-xs border border-secondary/20 disabled:opacity-40 cursor-pointer"
-              >
-                Next
-              </button>
-            </div>
-          )}
-        </>
+        </section>
       )}
-    </div>
+
+      <div
+        id="products"
+        className="mx-auto max-w-7xl scroll-mt-28 px-4 py-14 sm:px-6 sm:py-20 lg:px-8"
+      >
+        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-center">
+          {isLanding ? (
+            <h2 className="text-3xl font-semibold tracking-[-0.03em] text-secondary sm:text-4xl">
+              {heading}
+            </h2>
+          ) : (
+            <h1 className="text-3xl font-semibold tracking-[-0.03em] text-secondary sm:text-4xl">
+              {heading}
+            </h1>
+          )}
+
+          <form
+            onSubmit={handleSearchSubmit}
+            role="search"
+            className="relative w-full md:w-96"
+          >
+            <Icon
+              name="search"
+              className="pointer-events-none absolute top-1/2 left-3.5 size-5 -translate-y-1/2 text-secondary/65"
+            />
+            <input
+              key={searchQuery}
+              name="search"
+              type="search"
+              aria-label="Search products"
+              defaultValue={searchQuery}
+              placeholder="Search products"
+              className="field py-3 pr-24 pl-11"
+            />
+            <button
+              type="submit"
+              className="btn btn-solid absolute top-1/2 right-1.5 -translate-y-1/2 rounded-md px-3.5 py-1.5"
+            >
+              Search
+            </button>
+          </form>
+        </div>
+
+        <div
+          role="group"
+          aria-label="Filter by category"
+          className="scrollbar-none -mx-4 flex items-center gap-2 overflow-x-auto px-4 py-6 sm:mx-0 sm:px-0"
+        >
+          <button
+            type="button"
+            aria-pressed={!selectedCategory}
+            onClick={() => handleCategoryClick('')}
+            className={pillClass(!selectedCategory)}
+          >
+            All items
+          </button>
+          {categories?.map((cat) => (
+            <button
+              key={cat.id}
+              type="button"
+              aria-pressed={selectedCategory === cat.id}
+              onClick={() => handleCategoryClick(cat.id)}
+              className={pillClass(selectedCategory === cat.id)}
+            >
+              {cat.name}
+            </button>
+          ))}
+        </div>
+
+        {isLoading ? (
+          <div role="status">
+            <span className="sr-only">Loading catalog...</span>
+            <div className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 sm:gap-y-10 md:grid-cols-3 lg:grid-cols-4">
+              {Array.from({ length: 8 }, (_, i) => (
+                <div key={i} className="animate-pulse">
+                  <div className="aspect-square rounded-2xl bg-secondary/10" />
+                  <div className="mt-4 h-4 w-3/4 rounded bg-secondary/10" />
+                  <div className="mt-2 h-4 w-1/3 rounded bg-secondary/10" />
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : error ? (
+          <div role="alert" className="card mx-auto max-w-lg px-6 py-14 text-center">
+            <Icon name="alert" className="mx-auto size-8 text-danger" />
+            <p className="mt-3 text-sm font-medium text-secondary">{error}</p>
+            <button
+              type="button"
+              onClick={() => setReloadTick((t) => t + 1)}
+              className="btn btn-solid mt-5"
+            >
+              Try again
+            </button>
+          </div>
+        ) : products.length === 0 ? (
+          <div className="card px-6 py-20 text-center">
+            <p className="text-lg font-semibold text-secondary">
+              No products found
+            </p>
+            <p className="mt-1 text-sm text-secondary/65">
+              Try a different search or category.
+            </p>
+            <button
+              type="button"
+              onClick={() => setSearchParams({})}
+              className="btn btn-outline mt-5"
+            >
+              Show all products
+            </button>
+          </div>
+        ) : (
+          <>
+            <div className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-5 sm:gap-y-10 md:grid-cols-3 lg:grid-cols-4">
+              {products.map((product) => (
+                <ProductCard
+                  key={product.id}
+                  product={product}
+                  onAdd={handleAddToCart}
+                  justAdded={addedId === product.id}
+                />
+              ))}
+            </div>
+
+            {totalPages > 1 && (
+              <nav
+                aria-label="Pagination"
+                className="mt-12 flex items-center justify-center gap-4"
+              >
+                <button
+                  type="button"
+                  disabled={page <= 1}
+                  onClick={() => goToPage(page - 1)}
+                  className="btn btn-outline"
+                >
+                  Previous
+                </button>
+                <span className="text-sm tabular-nums text-secondary/70">
+                  Page {page} of {totalPages}
+                </span>
+                <button
+                  type="button"
+                  disabled={page >= totalPages}
+                  onClick={() => goToPage(page + 1)}
+                  className="btn btn-outline"
+                >
+                  Next
+                </button>
+              </nav>
+            )}
+          </>
+        )}
+      </div>
+    </>
   )
 }

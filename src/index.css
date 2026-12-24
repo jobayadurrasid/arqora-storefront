@@ -1,22 +1,122 @@
 @import "tailwindcss";
 @import "./styles/themes.css";
 
+/* Instrument Sans (SIL OFL 1.1, see src/assets/fonts/LICENSE.txt), self-hosted */
+@font-face {
+  font-family: "Instrument Sans Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  font-stretch: 75% 100%;
+  src: url("./assets/fonts/instrument-sans-latin.woff2") format("woff2");
+}
+
 @theme inline {
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+
   --color-primary: var(--theme-primary);
   --color-surface: var(--theme-surface);
   --color-muted: var(--theme-muted);
   --color-secondary: var(--theme-secondary);
   --color-secondary-foreground: var(--theme-secondary-foreground);
+  --color-hero: var(--theme-hero);
+  --color-hero-foreground: var(--theme-hero-foreground);
+  --color-hero-accent: var(--theme-hero-accent);
   --color-action: var(--theme-action);
+  --color-action-hover: var(--theme-action-hover);
   --color-action-foreground: var(--theme-action-foreground);
   --color-success: var(--theme-success);
+  --color-warning: var(--theme-warning);
   --color-danger: var(--theme-danger);
   --color-danger-foreground: var(--theme-danger-foreground);
+
+  --shadow-card: 0 1px 2px rgb(var(--theme-shadow) / 0.05);
+  --shadow-lift: 0 2px 4px rgb(var(--theme-shadow) / 0.04),
+    0 14px 32px -10px rgb(var(--theme-shadow) / 0.2);
 }
 
 @layer base {
   body {
     background-color: var(--theme-primary);
     color: var(--theme-secondary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--theme-action);
+    outline-offset: 2px;
+  }
+
+  .bg-hero :focus-visible {
+    outline-color: var(--theme-hero-accent);
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Buying steps and the single main action of a form */
+  .btn-action {
+    @apply bg-action text-action-foreground hover:bg-action-hover;
+  }
+
+  /* Everything else that still needs weight */
+  .btn-solid {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/85;
+  }
+
+  .btn-outline {
+    @apply border border-secondary/20 bg-surface text-secondary hover:border-secondary/60;
+  }
+
+  .card {
+    @apply rounded-2xl border border-secondary/10 bg-surface shadow-card;
+  }
+
+  /* Studio product shots: the white backdrop melts into a soft tile, in every theme */
+  .product-tile {
+    background-color: #eceff3;
+  }
+
+  .product-tile img {
+    background-color: transparent;
+    mix-blend-mode: multiply;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-secondary/25 bg-surface px-3.5 py-2.5 text-sm text-secondary transition-colors placeholder:text-secondary/55 focus:border-action focus:outline-none focus:ring-3 focus:ring-action/15;
+  }
+
+  .field[aria-invalid="true"] {
+    @apply border-danger;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
   }
 }

@@ -18,32 +18,32 @@ export const THEMES: ThemeDefinition[] = [
   {
     id: 'classic',
     label: 'Classic',
-    description: 'White, Black & Orange',
-    preview: { primary: '#ffffff', secondary: '#000000', action: '#d07601' },
+    description: 'Cool White, Navy & Burnt Orange',
+    preview: { primary: '#f6f7f9', secondary: '#12203a', action: '#b94204' },
   },
   {
     id: 'midnight',
     label: 'Midnight',
     description: 'Dark Charcoal & Amber',
-    preview: { primary: '#0c0c0e', secondary: '#f5f5f5', action: '#ea8a0c' },
+    preview: { primary: '#0d1017', secondary: '#eef1f6', action: '#f59a23' },
   },
   {
     id: 'sand',
     label: 'Warm Sand',
     description: 'Cream, Espresso & Bronze',
-    preview: { primary: '#f7f4ef', secondary: '#1f1b18', action: '#b45309' },
+    preview: { primary: '#f7f4ef', secondary: '#2a211b', action: '#a84a0b' },
   },
   {
     id: 'forest',
     label: 'Forest',
     description: 'Mint White, Pine & Emerald',
-    preview: { primary: '#f6f8f6', secondary: '#14261c', action: '#15803d' },
+    preview: { primary: '#f5f8f6', secondary: '#14261c', action: '#167039' },
   },
   {
     id: 'ocean',
     label: 'Ocean',
     description: 'Slate White, Navy & Cobalt',
-    preview: { primary: '#f8fafc', secondary: '#0f172a', action: '#2563eb' },
+    preview: { primary: '#f5f8fc', secondary: '#0f1d33', action: '#1d5bd8' },
   },
 ]
 

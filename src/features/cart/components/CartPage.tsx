@@ -1,5 +1,8 @@
 import { Link } from 'react-router'
-import config from '@/config/config'
+import { Icon } from '@/components/common/Icon'
+import { ProductImage } from '@/components/common/ProductImage'
+import { QuantityStepper } from '@/components/common/QuantityStepper'
+import { formatPrice, toPrice } from '@/lib/format'
 import { useCart, type CartItem } from '@/stores/cartContextDef'
 
 export function CartPage() {
@@ -9,15 +12,18 @@ export function CartPage() {
   if (items.length === 0) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-24 text-center">
-        <h1 className="text-2xl font-bold text-secondary">Your Cart is Empty</h1>
+        <span className="mx-auto mb-6 flex size-16 items-center justify-center rounded-full bg-muted text-secondary/70">
+          <Icon name="bag" className="size-8" />
+        </span>
+        <h1 className="text-2xl font-semibold text-secondary">Your cart is empty</h1>
         <p className="mt-2 text-sm text-secondary/60">
-          Looks like you haven&apos;t added any items to your bag yet.
+          Looks like you haven&apos;t added anything yet.
         </p>
         <Link
           to="/"
-          className="mt-6 inline-block px-6 py-3 rounded-md bg-action text-action-foreground text-sm font-semibold hover:opacity-90 transition"
+          className="btn btn-action mt-6 px-7 py-3"
         >
-          Explore Catalog
+          Shop all products
         </Link>
       </div>
     )
@@ -27,137 +33,107 @@ export function CartPage() {
   const estimatedTotal = subtotal + estimatedTax
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-      <div className="flex items-center justify-between border-b border-secondary/10 pb-6 mb-8">
-        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-secondary">
-          Shopping Bag ({items.length})
+    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <div className="mb-6 flex items-baseline justify-between gap-4">
+        <h1 className="text-3xl font-semibold tracking-tight text-secondary">
+          Your cart
         </h1>
         <button
           type="button"
           onClick={clearCart}
-          className="text-xs text-secondary/50 hover:text-secondary underline cursor-pointer"
+          className="cursor-pointer text-sm text-secondary/65 underline underline-offset-4 hover:text-danger"
         >
-          Clear bag
+          Clear cart
         </button>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
-        {/* Cart Item List */}
-        <div className="lg:col-span-8 space-y-6">
-          {items.map(({ product, quantity }: CartItem) => {
-            const priceNum =
-              typeof product.price === 'string'
-                ? parseFloat(product.price)
-                : product.price
-            const itemTotal = (isNaN(priceNum) ? 0 : priceNum) * quantity
-
-            return (
-              <div
-                key={product.id}
-                className="flex items-start sm:items-center justify-between gap-4 p-4 border border-secondary/15 rounded-xl bg-surface"
+      <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12">
+        <ul className="card divide-y divide-secondary/10 lg:col-span-8">
+          {items.map(({ product, quantity }: CartItem) => (
+            <li key={product.id} className="flex gap-4 p-4 sm:gap-6 sm:p-5">
+              <Link
+                to={`/products/${product.id}`}
+                tabIndex={-1}
+                aria-hidden="true"
+                className="size-24 shrink-0 overflow-hidden rounded-xl border border-secondary/10 sm:size-28"
               >
-                <div className="flex items-center gap-4">
-                  <div className="w-16 h-16 rounded-lg bg-muted border border-secondary/10 flex items-center justify-center font-bold text-sm text-secondary/40 uppercase shrink-0">
-                    {product.name.slice(0, 2)}
-                  </div>
-                  <div>
+                <ProductImage
+                  product={product}
+                  className="p-2"
+                  fallbackClassName="text-xl"
+                />
+              </Link>
+
+              <div className="flex min-w-0 flex-1 flex-col justify-between gap-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0">
                     <Link
                       to={`/products/${product.id}`}
-                      className="text-sm font-semibold text-secondary hover:text-action"
+                      className="font-semibold text-secondary hover:underline"
                     >
                       {product.name}
                     </Link>
-                    <p className="text-xs text-secondary/50 mt-0.5">
-                      SKU: {product.sku}
-                    </p>
-                    <p className="text-xs font-semibold text-secondary mt-1">
-                      {config.app.currency} {(isNaN(priceNum) ? 0 : priceNum).toFixed(2)} each
+                    <p className="mt-1 text-sm tabular-nums text-secondary/65">
+                      {formatPrice(product.price)} each
                     </p>
                   </div>
-                </div>
-
-                <div className="flex items-center gap-6">
-                  {/* Quantity controls */}
-                  <div className="flex items-center border border-secondary/20 rounded-md">
-                    <button
-                      type="button"
-                      onClick={() => updateQuantity(product.id, quantity - 1)}
-                      className="px-2.5 py-1 text-xs font-bold text-secondary hover:bg-secondary/5 cursor-pointer"
-                    >
-                      −
-                    </button>
-                    <span className="px-3 py-1 text-xs font-semibold text-secondary">
-                      {quantity}
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => updateQuantity(product.id, quantity + 1)}
-                      className="px-2.5 py-1 text-xs font-bold text-secondary hover:bg-secondary/5 cursor-pointer"
-                    >
-                      +
-                    </button>
-                  </div>
-
-                  <span className="text-sm font-bold text-secondary min-w-[70px] text-right">
-                    {config.app.currency} {itemTotal.toFixed(2)}
-                  </span>
-
                   <button
                     type="button"
                     onClick={() => removeFromCart(product.id)}
-                    aria-label="Remove item"
-                    className="text-xs text-secondary/40 hover:text-action cursor-pointer"
+                    aria-label={`Remove ${product.name}`}
+                    className="-mt-1 -mr-1 cursor-pointer rounded-lg p-2 text-secondary/65 transition-colors hover:bg-danger/10 hover:text-danger"
                   >
-                    ✕
+                    <Icon name="close" className="size-4" />
                   </button>
                 </div>
-              </div>
-            )
-          })}
-        </div>
 
-        {/* Order Summary Panel */}
-        <div className="lg:col-span-4">
-          <div className="p-6 border border-secondary/15 rounded-xl bg-surface sticky top-24">
-            <h2 className="text-base font-bold text-secondary uppercase tracking-wider mb-4">
-              Order Summary
-            </h2>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <QuantityStepper
+                    label={`Quantity of ${product.name}`}
+                    value={quantity}
+                    onChange={(next) => updateQuantity(product.id, next)}
+                  />
+                  <span className="text-lg font-semibold tabular-nums text-secondary">
+                    {formatPrice(toPrice(product.price) * quantity)}
+                  </span>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
 
-            <div className="space-y-3 text-sm border-b border-secondary/10 pb-4">
-              <div className="flex justify-between text-secondary/70">
-                <span>Subtotal</span>
-                <span className="font-semibold text-secondary">
-                  {config.app.currency} {subtotal.toFixed(2)}
-                </span>
-              </div>
-              <div className="flex justify-between text-secondary/70">
-                <span>Estimated Tax (5%)</span>
-                <span className="font-semibold text-secondary">
-                  {config.app.currency} {estimatedTax.toFixed(2)}
-                </span>
-              </div>
-              <div className="flex justify-between text-secondary/70">
-                <span>Shipping</span>
-                <span className="font-semibold text-success">Free</span>
-              </div>
+        <div className="card p-6 lg:sticky lg:top-24 lg:col-span-4">
+          <h2 className="mb-5 text-lg font-semibold text-secondary">
+            Order summary
+          </h2>
+
+          <dl className="space-y-3 border-b border-secondary/10 pb-5 text-sm text-secondary/75">
+            <div className="flex justify-between">
+              <dt>Subtotal</dt>
+              <dd className="tabular-nums text-secondary">{formatPrice(subtotal)}</dd>
             </div>
-
-            <div className="flex justify-between items-baseline pt-4 text-base font-bold text-secondary mb-6">
-              <span>Total</span>
-              <span className="text-xl">{config.app.currency} {estimatedTotal.toFixed(2)}</span>
+            <div className="flex justify-between">
+              <dt>Estimated tax (5%)</dt>
+              <dd className="tabular-nums text-secondary">{formatPrice(estimatedTax)}</dd>
             </div>
+            <div className="flex justify-between">
+              <dt>Shipping</dt>
+              <dd className="font-semibold text-success">Free</dd>
+            </div>
+          </dl>
 
-            <Link
-              to="/checkout"
-              className="block w-full text-center py-3 px-4 rounded-md bg-action text-action-foreground font-bold text-sm uppercase tracking-wide hover:opacity-90 transition"
-            >
-              Proceed to Checkout
-            </Link>
-
-            <p className="mt-3 text-center text-[11px] text-secondary/50">
-              Taxes calculated at checkout. Stripe &amp; bKash supported.
-            </p>
+          <div className="flex items-baseline justify-between py-5 font-semibold text-secondary">
+            <span>Total</span>
+            <span className="text-2xl tabular-nums">{formatPrice(estimatedTotal)}</span>
           </div>
+
+          <Link to="/checkout" className="btn btn-action w-full py-3.5 text-base">
+            Proceed to checkout
+          </Link>
+          <p className="mt-4 flex items-center justify-center gap-2 text-sm text-secondary/65">
+            <Icon name="lock" className="size-4 text-success" />
+            Secure payment with Stripe or bKash
+          </p>
         </div>
       </div>
     </div>

@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "c66e5cc1-2ca1-4770-bc74-4daeb350fc4d",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Faber-Castell Connector Pen Set",
+    "slug": "faber-castell-connector-pen-set",
+    "sku": "SKU-FABER-CASTELL-CONNECTOR-PEN-SET",
+    "description": "Discover the Faber-Castell Connector Pen Set by Faber-Castell, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1200.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://imgs.search.brave.com/3kkrbHAkSlzPPGT5JBDyG9TJGcEnChpAHG9oGYFuElo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90b3lj/cmEuY29tL2Nkbi9z/aG9wL2ZpbGVzL0Zh/YmVyLUNhc3RlbGwt/Q29ubmVjdG9yLVBl/bi1TZXQtUGFjay1v/Zi0yNS1BcnRzLUNy/YWZ0cy1GYWJlci1D/YXN0ZWxsLVRveWNy/YS5qcGc_dj0xNzgy/MjUwNDk4JndpZHRo/PTgwMA",
+      "https://imgs.search.brave.com/Ycx1xO4r65FsMyNXbfnfwX-S3n6kLgDBxdxlRofzttw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFmSGpQb21IUUwu/anBn"
+    ]
+  },
+  {
+    "id": "e5af14dd-c3e2-4ac7-899e-b19a35d01e39",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Staedtler Triplus Fineliner Set",
+    "slug": "staedtler-triplus-fineliner-set",
+    "sku": "SKU-STAEDTLER-TRIPLUS-FINELINER-SET",
+    "description": "Discover the Staedtler Triplus Fineliner Set by Staedtler, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a922abc7-f85f-498c-8086-15923836fffb",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Pilot G2 Gel Pen Set",
+    "slug": "pilot-g2-gel-pen-set",
+    "sku": "SKU-PILOT-G2-GEL-PEN-SET",
+    "description": "Discover the Pilot G2 Gel Pen Set by Pilot, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "650.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "08d4125d-152e-4f6b-9eae-89b63ca002b4",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Leuchtturm1917 Hardcover Notebook",
+    "slug": "leuchtturm1917-hardcover-notebook",
+    "sku": "SKU-LEUCHTTURM1917-HARDCOVER-NOTEBOOK",
+    "description": "Discover the Leuchtturm1917 Hardcover Notebook by Leuchtturm1917, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "faf94726-227a-45b5-b467-beba58ad01c4",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Moleskine Classic Notebook",
+    "slug": "moleskine-classic-notebook",
+    "sku": "SKU-MOLESKINE-CLASSIC-NOTEBOOK",
+    "description": "Discover the Moleskine Classic Notebook by Moleskine, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "607aea14-d295-4e74-b71f-3cf1c10f4601",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Code Complete by Steve McConnell",
+    "slug": "code-complete-by-steve-mcconnell",
+    "sku": "SKU-CODE-COMPLETE-BY-STEVE-MCCONNELL",
+    "description": "Discover the Code Complete by Steve McConnell by Microsoft Press, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3200.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "91f9d3c1-e65b-4350-af5b-40a4deb067f0",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Refactoring by Martin Fowler",
+    "slug": "refactoring-by-martin-fowler",
+    "sku": "SKU-REFACTORING-BY-MARTIN-FOWLER",
+    "description": "Discover the Refactoring by Martin Fowler by Addison-Wesley, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9b10d2f0-c5ad-41bb-85c3-2ddd9ea97da4",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "The Mythical Man-Month",
+    "slug": "the-mythical-man-month",
+    "sku": "SKU-THE-MYTHICAL-MAN-MONTH",
+    "description": "Discover the The Mythical Man-Month by Addison-Wesley, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2e476f9c-8998-44dd-9798-10f800b1e956",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "You Don't Know JS Yet",
+    "slug": "you-don-t-know-js-yet",
+    "sku": "SKU-YOU-DON-T-KNOW-JS-YET",
+    "description": "Discover the You Don't Know JS Yet by O'Reilly, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "84c43699-74e3-4671-bc85-421509176c3b",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Computer Networking by Kurose and Ross",
+    "slug": "computer-networking-by-kurose-and-ross",
+    "sku": "SKU-COMPUTER-NETWORKING-BY-KUROSE-AND-ROSS",
+    "description": "Discover the Computer Networking by Kurose and Ross by Pearson, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2c05726a-7de6-4caf-9755-9e81d9f81f44",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Database System Concepts",
+    "slug": "database-system-concepts",
+    "sku": "SKU-DATABASE-SYSTEM-CONCEPTS",
+    "description": "Discover the Database System Concepts by McGraw-Hill, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3200.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "1acb0ee0-4023-4b3a-9efd-c69f504bd068",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Fluent Python by Luciano Ramalho",
+    "slug": "fluent-python-by-luciano-ramalho",
+    "sku": "SKU-FLUENT-PYTHON-BY-LUCIANO-RAMALHO",
+    "description": "Discover the Fluent Python by Luciano Ramalho by O'Reilly, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "ec990495-c3dd-4eb7-ab8c-9855827c861d",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Python Crash Course by Eric Matthes",
+    "slug": "python-crash-course-by-eric-matthes",
+    "sku": "SKU-PYTHON-CRASH-COURSE-BY-ERIC-MATTHES",
+    "description": "Discover the Python Crash Course by Eric Matthes by No Starch Press, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5f789421-f3bf-4140-a8f1-62d4cbb26ae0",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Cracking the Coding Interview",
+    "slug": "cracking-the-coding-interview",
+    "sku": "SKU-CRACKING-THE-CODING-INTERVIEW",
+    "description": "Discover the Cracking the Coding Interview by CareerCup, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e4ff3a03-ca90-412c-a836-52dd863eb92b",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Introduction to Algorithms CLRS",
+    "slug": "introduction-to-algorithms-clrs",
+    "sku": "SKU-INTRODUCTION-TO-ALGORITHMS-CLRS",
+    "description": "Discover the Introduction to Algorithms CLRS by MIT Press, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "eea0b616-2ffc-4ea7-b364-1fe37bc14762",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Design Patterns by Gang of Four",
+    "slug": "design-patterns-by-gang-of-four",
+    "sku": "SKU-DESIGN-PATTERNS-BY-GANG-OF-FOUR",
+    "description": "Discover the Design Patterns by Gang of Four by Addison-Wesley, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "70b12638-8b26-470b-9555-12a3d48af32f",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "The Pragmatic Programmer",
+    "slug": "the-pragmatic-programmer",
+    "sku": "SKU-THE-PRAGMATIC-PROGRAMMER",
+    "description": "Discover the The Pragmatic Programmer by Addison-Wesley, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "de529edd-84c6-4f24-961b-decd7297ba43",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Clean Code by Robert C. Martin",
+    "slug": "clean-code-by-robert-c-martin",
+    "sku": "SKU-CLEAN-CODE-BY-ROBERT-C-MARTIN",
+    "description": "Discover the Clean Code by Robert C. Martin by Pearson, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "48be1ef7-496d-4eca-80d7-fd3f4c1894c6",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Zero to One by Peter Thiel",
+    "slug": "zero-to-one-by-peter-thiel",
+    "sku": "SKU-ZERO-TO-ONE-BY-PETER-THIEL",
+    "description": "Discover the Zero to One by Peter Thiel by Crown, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "650.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9dbd31d5-ebb7-4ccc-bd6b-90e7e7d484c5",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "The Lean Startup by Eric Ries",
+    "slug": "the-lean-startup-by-eric-ries",
+    "sku": "SKU-THE-LEAN-STARTUP-BY-ERIC-RIES",
+    "description": "Discover the The Lean Startup by Eric Ries by Crown, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "750.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "8b627875-e25f-4d49-8714-e90fcdfb2db0",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Think and Grow Rich by Napoleon Hill",
+    "slug": "think-and-grow-rich-by-napoleon-hill",
+    "sku": "SKU-THINK-AND-GROW-RICH-BY-NAPOLEON-HILL",
+    "description": "Discover the Think and Grow Rich by Napoleon Hill by Fingerprint, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "350.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "315ff5f3-f890-4db9-8734-e0d9417433f4",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Rich Dad Poor Dad by Robert Kiyosaki",
+    "slug": "rich-dad-poor-dad-by-robert-kiyosaki",
+    "sku": "SKU-RICH-DAD-POOR-DAD-BY-ROBERT-KIYOSAKI",
+    "description": "Discover the Rich Dad Poor Dad by Robert Kiyosaki by Plata, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "450.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "14ff64c2-38b1-41cd-99b1-15c7521f3b35",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "The Psychology of Money by Morgan Housel",
+    "slug": "the-psychology-of-money-by-morgan-housel",
+    "sku": "SKU-THE-PSYCHOLOGY-OF-MONEY-BY-MORGAN-HOUSEL",
+    "description": "Discover the The Psychology of Money by Morgan Housel by Jaico, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "450.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e81c04fc-37c9-4537-b61f-99fd7980811f",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Deep Work by Cal Newport",
+    "slug": "deep-work-by-cal-newport",
+    "sku": "SKU-DEEP-WORK-BY-CAL-NEWPORT",
+    "description": "Discover the Deep Work by Cal Newport by Grand Central, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "650.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "fb0fde69-1ce6-4077-b756-97b077cb0af7",
+    "category_id": "de95b238-8040-4e9c-ae37-bb1afc07750a",
+    "name": "Atomic Habits by James Clear",
+    "slug": "atomic-habits-by-james-clear",
+    "sku": "SKU-ATOMIC-HABITS-BY-JAMES-CLEAR",
+    "description": "Discover the Atomic Habits by James Clear by Penguin, available in our Books & Stationery collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "550.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9858d387-eedd-421a-ab3d-e8f77e7e9db3",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Everlast Boxing Training Gloves",
+    "slug": "everlast-boxing-training-gloves",
+    "sku": "SKU-EVERLAST-BOXING-TRAINING-GLOVES",
+    "description": "Discover the Everlast Boxing Training Gloves by Everlast, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e119bea5-2eae-4765-96b7-02fa56a1ba06",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "TheraBand Resistance Bands Set",
+    "slug": "theraband-resistance-bands-set",
+    "sku": "SKU-THERABAND-RESISTANCE-BANDS-SET",
+    "description": "Discover the TheraBand Resistance Bands Set by TheraBand, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "794ecc42-aa7a-49c9-8b9d-7b5c164e3d1c",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Decathlon Adjustable Dumbbells",
+    "slug": "decathlon-adjustable-dumbbells",
+    "sku": "SKU-DECATHLON-ADJUSTABLE-DUMBBELLS",
+    "description": "Discover the Decathlon Adjustable Dumbbells by Decathlon, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6d757e92-58d0-49f0-8971-634c7d3d35b8",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "CamelBak Eddy+ Water Bottle",
+    "slug": "camelbak-eddy-water-bottle",
+    "sku": "SKU-CAMELBAK-EDDY-WATER-BOTTLE",
+    "description": "Discover the CamelBak Eddy+ Water Bottle by CamelBak, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "edd2f538-2389-4734-8a2f-df49b0619e10",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "The North Face Borealis Backpack",
+    "slug": "the-north-face-borealis-backpack",
+    "sku": "SKU-THE-NORTH-FACE-BOREALIS-BACKPACK",
+    "description": "Discover the The North Face Borealis Backpack by The North Face, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c93bcc64-4761-4702-8ffc-e6d75744afb1",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Quechua NH Escape 500 Backpack",
+    "slug": "quechua-nh-escape-500-backpack",
+    "sku": "SKU-QUECHUA-NH-ESCAPE-500-BACKPACK",
+    "description": "Discover the Quechua NH Escape 500 Backpack by Quechua, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f0f95c17-ae9a-4f67-8077-f685473402f9",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Coleman Sundome 2-Person Tent",
+    "slug": "coleman-sundome-2-person-tent",
+    "sku": "SKU-COLEMAN-SUNDOME-2-PERSON-TENT",
+    "description": "Discover the Coleman Sundome 2-Person Tent by Coleman, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "bd360ffa-e6ae-4225-936d-dac69fed16f9",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Garmin Forerunner 255",
+    "slug": "garmin-forerunner-255",
+    "sku": "SKU-GARMIN-FORERUNNER-255",
+    "description": "Discover the Garmin Forerunner 255 by Garmin, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "81890417-b9b9-49d4-b5d6-193edec7adaa",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Fitbit Charge 6",
+    "slug": "fitbit-charge-6",
+    "sku": "SKU-FITBIT-CHARGE-6",
+    "description": "Discover the Fitbit Charge 6 by Fitbit, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "32bba686-b3e5-4537-9c55-a38b38e167d1",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Arena Classic Swimming Cap",
+    "slug": "arena-classic-swimming-cap",
+    "sku": "SKU-ARENA-CLASSIC-SWIMMING-CAP",
+    "description": "Discover the Arena Classic Swimming Cap by Arena, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1200.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "bbdde132-c3e3-4db9-b422-3a16db372bab",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Speedo Biofuse Swimming Goggles",
+    "slug": "speedo-biofuse-swimming-goggles",
+    "sku": "SKU-SPEEDO-BIOFUSE-SWIMMING-GOGGLES",
+    "description": "Discover the Speedo Biofuse Swimming Goggles by Speedo, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a7877844-da8d-46e4-9cc8-beef3f87fa5a",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Head Ti.S6 Tennis Racket",
+    "slug": "head-ti-s6-tennis-racket",
+    "sku": "SKU-HEAD-TI-S6-TENNIS-RACKET",
+    "description": "Discover the Head Ti.S6 Tennis Racket by Head, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "ca922bd3-1378-4701-8f9f-3662619b28cc",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Wilson Pro Staff Tennis Racket",
+    "slug": "wilson-pro-staff-tennis-racket",
+    "sku": "SKU-WILSON-PRO-STAFF-TENNIS-RACKET",
+    "description": "Discover the Wilson Pro Staff Tennis Racket by Wilson, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "24935fce-8a4a-4389-ab4f-6f5b5b2827e5",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Yonex Nanoray Light 18i Badminton Racket",
+    "slug": "yonex-nanoray-light-18i-badminton-racket",
+    "sku": "SKU-YONEX-NANORAY-LIGHT-18I-BADMINTON-RACKET",
+    "description": "Discover the Yonex Nanoray Light 18i Badminton Racket by Yonex, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f34d6303-851c-4495-81a7-01f3c568a8b8",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Yonex Mavis 350 Shuttlecock",
+    "slug": "yonex-mavis-350-shuttlecock",
+    "sku": "SKU-YONEX-MAVIS-350-SHUTTLECOCK",
+    "description": "Discover the Yonex Mavis 350 Shuttlecock by Yonex, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "31f4c292-9a5d-46b0-8bbb-e09746962440",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Spalding TF-250 Basketball",
+    "slug": "spalding-tf-250-basketball",
+    "sku": "SKU-SPALDING-TF-250-BASKETBALL",
+    "description": "Discover the Spalding TF-250 Basketball by Spalding, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "31625780-2dd8-481e-a688-2a0d545cb9c1",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Wilson NBA DRV Basketball",
+    "slug": "wilson-nba-drv-basketball",
+    "sku": "SKU-WILSON-NBA-DRV-BASKETBALL",
+    "description": "Discover the Wilson NBA DRV Basketball by Wilson, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e9d3e1e8-7f28-45e2-8dac-5bf852ebb0da",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Nike Academy Football",
+    "slug": "nike-academy-football",
+    "sku": "SKU-NIKE-ACADEMY-FOOTBALL",
+    "description": "Discover the Nike Academy Football by Nike, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "82250e94-5d83-4d05-9d46-0068e0300bb5",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Adidas Predator Accuracy Football",
+    "slug": "adidas-predator-accuracy-football",
+    "sku": "SKU-ADIDAS-PREDATOR-ACCURACY-FOOTBALL",
+    "description": "Discover the Adidas Predator Accuracy Football by Adidas, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2725712f-cb29-45c2-8e82-5c0fc569adbc",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Nike Everyday Cushion Crew Socks",
+    "slug": "nike-everyday-cushion-crew-socks",
+    "sku": "SKU-NIKE-EVERYDAY-CUSHION-CREW-SOCKS",
+    "description": "Discover the Nike Everyday Cushion Crew Socks by Nike, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1500.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d989b950-ff9a-4959-9ad0-38aa0ed31a78",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Manduka PRO Yoga Mat",
+    "slug": "manduka-pro-yoga-mat",
+    "sku": "SKU-MANDUKA-PRO-YOGA-MAT",
+    "description": "Discover the Manduka PRO Yoga Mat by Manduka, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "bfc70fa1-df81-4df2-9ff2-941fc0ad65d9",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Decathlon Domyos Yoga Mat",
+    "slug": "decathlon-domyos-yoga-mat",
+    "sku": "SKU-DECATHLON-DOMYOS-YOGA-MAT",
+    "description": "Discover the Decathlon Domyos Yoga Mat by Decathlon, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e8f9fd21-2dd1-4676-b98b-5c91a73aa726",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Puma Essentials Training Shorts",
+    "slug": "puma-essentials-training-shorts",
+    "sku": "SKU-PUMA-ESSENTIALS-TRAINING-SHORTS",
+    "description": "Discover the Puma Essentials Training Shorts by Puma, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "17507ea2-a869-464f-99dc-8f94aae0f496",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Adidas Tiro 24 Training Pants",
+    "slug": "adidas-tiro-24-training-pants",
+    "sku": "SKU-ADIDAS-TIRO-24-TRAINING-PANTS",
+    "description": "Discover the Adidas Tiro 24 Training Pants by Adidas, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2a54e28f-24f1-4d4c-ae66-13370e7c22c3",
+    "category_id": "72e01142-e283-4933-88b0-8ec705b37d3b",
+    "name": "Nike Dri-FIT Training T-Shirt",
+    "slug": "nike-dri-fit-training-t-shirt",
+    "sku": "SKU-NIKE-DRI-FIT-TRAINING-T-SHIRT",
+    "description": "Discover the Nike Dri-FIT Training T-Shirt by Nike, available in our Sports & Outdoors collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f3e6c3d8-c0e5-4c7a-b8d4-687444fda042",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Dove Original Beauty Bar Pack",
+    "slug": "dove-original-beauty-bar-pack",
+    "sku": "SKU-DOVE-ORIGINAL-BEAUTY-BAR-PACK",
+    "description": "Discover the Dove Original Beauty Bar Pack by Dove, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "650.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f251f956-b6ff-46e8-9b90-59eef5d3cf7e",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Neutrogena Ultra Sheer Sunscreen",
+    "slug": "neutrogena-ultra-sheer-sunscreen",
+    "sku": "SKU-NEUTROGENA-ULTRA-SHEER-SUNSCREEN",
+    "description": "Discover the Neutrogena Ultra Sheer Sunscreen by Neutrogena, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "73273726-75bf-4ce1-b038-d954699a999c",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Vaseline Intensive Care Lotion",
+    "slug": "vaseline-intensive-care-lotion",
+    "sku": "SKU-VASELINE-INTENSIVE-CARE-LOTION",
+    "description": "Discover the Vaseline Intensive Care Lotion by Vaseline, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "850.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "92b5cfda-b629-4e32-aff0-07378f210699",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "The Body Shop Shea Body Butter",
+    "slug": "the-body-shop-shea-body-butter",
+    "sku": "SKU-THE-BODY-SHOP-SHEA-BODY-BUTTER",
+    "description": "Discover the The Body Shop Shea Body Butter by The Body Shop, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "1451f17b-ebd3-47b1-9f11-22bdcd1b47a3",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Colgate Total Toothpaste",
+    "slug": "colgate-total-toothpaste",
+    "sku": "SKU-COLGATE-TOTAL-TOOTHPASTE",
+    "description": "Discover the Colgate Total Toothpaste by Colgate, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "350.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "41f57411-0447-422e-b6d8-2c04300c93ab",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Oral-B Pro 3 Electric Toothbrush",
+    "slug": "oral-b-pro-3-electric-toothbrush",
+    "sku": "SKU-ORAL-B-PRO-3-ELECTRIC-TOOTHBRUSH",
+    "description": "Discover the Oral-B Pro 3 Electric Toothbrush by Oral-B, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f33f58b6-75e9-4f15-bb37-72face118819",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Braun Series 5 Electric Shaver",
+    "slug": "braun-series-5-electric-shaver",
+    "sku": "SKU-BRAUN-SERIES-5-ELECTRIC-SHAVER",
+    "description": "Discover the Braun Series 5 Electric Shaver by Braun, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "26cd11f1-3894-4fc9-a0fa-997d25c0d360",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Philips OneBlade Face Trimmer",
+    "slug": "philips-oneblade-face-trimmer",
+    "sku": "SKU-PHILIPS-ONEBLADE-FACE-TRIMMER",
+    "description": "Discover the Philips OneBlade Face Trimmer by Philips, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "3f09b600-4c7e-4203-9993-51e5563483fd",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Gillette Fusion5 Razor",
+    "slug": "gillette-fusion5-razor",
+    "sku": "SKU-GILLETTE-FUSION5-RAZOR",
+    "description": "Discover the Gillette Fusion5 Razor by Gillette, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "03c88b8e-90b5-4c35-9fd4-80e402407010",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Nivea Men Deep Face Wash",
+    "slug": "nivea-men-deep-face-wash",
+    "sku": "SKU-NIVEA-MEN-DEEP-FACE-WASH",
+    "description": "Discover the Nivea Men Deep Face Wash by Nivea, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "700.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "76adf24f-7006-4960-ae8e-7c4e0bd77732",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Dove Intensive Repair Conditioner",
+    "slug": "dove-intensive-repair-conditioner",
+    "sku": "SKU-DOVE-INTENSIVE-REPAIR-CONDITIONER",
+    "description": "Discover the Dove Intensive Repair Conditioner by Dove, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1100.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "02b2d15d-8bc9-4322-a602-bd9960a4ad77",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "L'Oreal Paris Elvive Shampoo",
+    "slug": "l-oreal-paris-elvive-shampoo",
+    "sku": "SKU-L-OREAL-PARIS-ELVIVE-SHAMPOO",
+    "description": "Discover the L'Oreal Paris Elvive Shampoo by L'Oreal, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1500.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d46a3bbf-91f8-46f2-bf61-141835b1d3b1",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "L'Oreal Paris Revitalift Serum",
+    "slug": "l-oreal-paris-revitalift-serum",
+    "sku": "SKU-L-OREAL-PARIS-REVITALIFT-SERUM",
+    "description": "Discover the L'Oreal Paris Revitalift Serum by L'Oreal, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7ae133c2-de11-4fc9-a3c0-729cc92df3dd",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Maybelline Lash Sensational Mascara",
+    "slug": "maybelline-lash-sensational-mascara",
+    "sku": "SKU-MAYBELLINE-LASH-SENSATIONAL-MASCARA",
+    "description": "Discover the Maybelline Lash Sensational Mascara by Maybelline, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1300.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "29760da4-492d-4890-811e-1f9bb82f3151",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Maybelline Fit Me Matte Foundation",
+    "slug": "maybelline-fit-me-matte-foundation",
+    "sku": "SKU-MAYBELLINE-FIT-ME-MATTE-FOUNDATION",
+    "description": "Discover the Maybelline Fit Me Matte Foundation by Maybelline, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1600.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "670c70bb-8a20-4021-9357-ce8c53e7f80e",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Beauty of Joseon Relief Sun SPF50+",
+    "slug": "beauty-of-joseon-relief-sun-spf50",
+    "sku": "SKU-BEAUTY-OF-JOSEON-RELIEF-SUN-SPF50",
+    "description": "Discover the Beauty of Joseon Relief Sun SPF50+ by Beauty of Joseon, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "17537840-82b9-42e8-9093-46060c0d9f58",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "COSRX Low pH Good Morning Cleanser",
+    "slug": "cosrx-low-ph-good-morning-cleanser",
+    "sku": "SKU-COSRX-LOW-PH-GOOD-MORNING-CLEANSER",
+    "description": "Discover the COSRX Low pH Good Morning Cleanser by COSRX, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1600.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "de5ac3fa-e6b5-462f-9201-c380a362695e",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "COSRX Advanced Snail 96 Mucin Essence",
+    "slug": "cosrx-advanced-snail-96-mucin-essence",
+    "sku": "SKU-COSRX-ADVANCED-SNAIL-96-MUCIN-ESSENCE",
+    "description": "Discover the COSRX Advanced Snail 96 Mucin Essence by COSRX, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2054588b-d8bf-4be6-b680-c9bd63d87c56",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Cetaphil Gentle Skin Cleanser",
+    "slug": "cetaphil-gentle-skin-cleanser",
+    "sku": "SKU-CETAPHIL-GENTLE-SKIN-CLEANSER",
+    "description": "Discover the Cetaphil Gentle Skin Cleanser by Cetaphil, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "ea466a37-e3dc-47c7-84fe-64ae89103124",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "Neutrogena Hydro Boost Water Gel",
+    "slug": "neutrogena-hydro-boost-water-gel",
+    "sku": "SKU-NEUTROGENA-HYDRO-BOOST-WATER-GEL",
+    "description": "Discover the Neutrogena Hydro Boost Water Gel by Neutrogena, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5be69b28-37c1-4db5-ba40-69b4c32c5f83",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "La Roche-Posay Anthelios SPF 50+",
+    "slug": "la-roche-posay-anthelios-spf-50",
+    "sku": "SKU-LA-ROCHE-POSAY-ANTHELIOS-SPF-50",
+    "description": "Discover the La Roche-Posay Anthelios SPF 50+ by La Roche-Posay, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d8f7885d-fbca-439e-9bb3-911d6e3b3f88",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "The Ordinary Hyaluronic Acid 2% + B5",
+    "slug": "the-ordinary-hyaluronic-acid-2-b5",
+    "sku": "SKU-THE-ORDINARY-HYALURONIC-ACID-2-B5",
+    "description": "Discover the The Ordinary Hyaluronic Acid 2% + B5 by The Ordinary, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "63d17c07-2ee0-4b59-b64f-6be872f11ffb",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+    "slug": "the-ordinary-niacinamide-10-zinc-1",
+    "sku": "SKU-THE-ORDINARY-NIACINAMIDE-10-ZINC-1",
+    "description": "Discover the The Ordinary Niacinamide 10% + Zinc 1% by The Ordinary, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "fc2231c8-61b9-4657-83b4-9539bf242ade",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "CeraVe Hydrating Facial Cleanser",
+    "slug": "cerave-hydrating-facial-cleanser",
+    "sku": "SKU-CERAVE-HYDRATING-FACIAL-CLEANSER",
+    "description": "Discover the CeraVe Hydrating Facial Cleanser by CeraVe, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e7d7a6df-0049-42e6-ae1f-b1319cccf82d",
+    "category_id": "1e202c4c-2625-4b4a-b9a0-38b0eacb76bc",
+    "name": "CeraVe Moisturizing Cream",
+    "slug": "cerave-moisturizing-cream",
+    "sku": "SKU-CERAVE-MOISTURIZING-CREAM",
+    "description": "Discover the CeraVe Moisturizing Cream by CeraVe, available in our Beauty & Personal Care collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5c3cc363-a7ba-4b1e-81f5-8f899aea1458",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Stanley Quencher H2.0 Tumbler",
+    "slug": "stanley-quencher-h2-0-tumbler",
+    "sku": "SKU-STANLEY-QUENCHER-H2-0-TUMBLER",
+    "description": "Discover the Stanley Quencher H2.0 Tumbler by Stanley, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a14e31f9-93be-4165-9436-669670b7563a",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Milton Thermosteel Water Bottle",
+    "slug": "milton-thermosteel-water-bottle",
+    "sku": "SKU-MILTON-THERMOSTEEL-WATER-BOTTLE",
+    "description": "Discover the Milton Thermosteel Water Bottle by Milton, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7fca6e30-9c1a-4a43-bd80-1a3dbd35bb4d",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Philips HD7432 Coffee Maker",
+    "slug": "philips-hd7432-coffee-maker",
+    "sku": "SKU-PHILIPS-HD7432-COFFEE-MAKER",
+    "description": "Discover the Philips HD7432 Coffee Maker by Philips, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "85d0bc58-f57e-490f-9895-a9cc23b1f3be",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "De'Longhi Dedica Espresso Machine",
+    "slug": "de-longhi-dedica-espresso-machine",
+    "sku": "SKU-DE-LONGHI-DEDICA-ESPRESSO-MACHINE",
+    "description": "Discover the De'Longhi Dedica Espresso Machine by De'Longhi, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "32000.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e9307314-59cd-4d63-a6b0-53d4d2dae9ed",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Bialetti Moka Express Coffee Maker",
+    "slug": "bialetti-moka-express-coffee-maker",
+    "sku": "SKU-BIALETTI-MOKA-EXPRESS-COFFEE-MAKER",
+    "description": "Discover the Bialetti Moka Express Coffee Maker by Bialetti, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6b65df76-8fbb-4afe-9a8c-cbac1c99fcf5",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Tefal Ingenio Cookware Set",
+    "slug": "tefal-ingenio-cookware-set",
+    "sku": "SKU-TEFAL-INGENIO-COOKWARE-SET",
+    "description": "Discover the Tefal Ingenio Cookware Set by Tefal, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9cd0525b-1125-44dc-86ef-2184cbc30e39",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Pyrex Glass Food Storage Set",
+    "slug": "pyrex-glass-food-storage-set",
+    "sku": "SKU-PYREX-GLASS-FOOD-STORAGE-SET",
+    "description": "Discover the Pyrex Glass Food Storage Set by Pyrex, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7988d653-fe26-4038-b3e8-dd688c2f5965",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "IKEA SKUBB Storage Box Set",
+    "slug": "ikea-skubb-storage-box-set",
+    "sku": "SKU-IKEA-SKUBB-STORAGE-BOX-SET",
+    "description": "Discover the IKEA SKUBB Storage Box Set by IKEA, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e46449e9-234e-43e7-b3a3-18480cae951e",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "IKEA POANG Armchair",
+    "slug": "ikea-poang-armchair",
+    "sku": "SKU-IKEA-POANG-ARMCHAIR",
+    "description": "Discover the IKEA POANG Armchair by IKEA, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "aded6752-3a5e-477c-9c25-693e1958dc62",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "IKEA RASKOG Utility Cart",
+    "slug": "ikea-raskog-utility-cart",
+    "sku": "SKU-IKEA-RASKOG-UTILITY-CART",
+    "description": "Discover the IKEA RASKOG Utility Cart by IKEA, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b0a5a183-2216-4a45-9fd9-92c6309c12d0",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "IKEA MALM Bedside Table",
+    "slug": "ikea-malm-bedside-table",
+    "sku": "SKU-IKEA-MALM-BEDSIDE-TABLE",
+    "description": "Discover the IKEA MALM Bedside Table by IKEA, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "efe0fe66-4904-47ec-b6d4-47d32106f6a6",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "IKEA LACK Side Table",
+    "slug": "ikea-lack-side-table",
+    "sku": "SKU-IKEA-LACK-SIDE-TABLE",
+    "description": "Discover the IKEA LACK Side Table by IKEA, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6630260e-7e7a-475b-83ff-c693954320ad",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Panasonic 1.5 Ton Inverter AC",
+    "slug": "panasonic-1-5-ton-inverter-ac",
+    "sku": "SKU-PANASONIC-1-5-TON-INVERTER-AC",
+    "description": "Discover the Panasonic 1.5 Ton Inverter AC by Panasonic, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "78000.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f2e76f52-d0ae-43eb-b291-3802a5a4686c",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Midea 1.5 Ton Inverter AC",
+    "slug": "midea-1-5-ton-inverter-ac",
+    "sku": "SKU-MIDEA-1-5-TON-INVERTER-AC",
+    "description": "Discover the Midea 1.5 Ton Inverter AC by Midea, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "65000.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d15f90a4-9658-479c-a238-3844b0893773",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "LG 260L Refrigerator",
+    "slug": "lg-260l-refrigerator",
+    "sku": "SKU-LG-260L-REFRIGERATOR",
+    "description": "Discover the LG 260L Refrigerator by LG, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "72000.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "14d59666-e72b-43b1-bddd-f55c0167e7db",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Samsung 253L Refrigerator",
+    "slug": "samsung-253l-refrigerator",
+    "sku": "SKU-SAMSUNG-253L-REFRIGERATOR",
+    "description": "Discover the Samsung 253L Refrigerator by Samsung, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "65000.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6044080d-60e2-4242-be86-9555d4e7fce0",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Coway Airmega Air Purifier",
+    "slug": "coway-airmega-air-purifier",
+    "sku": "SKU-COWAY-AIRMEGA-AIR-PURIFIER",
+    "description": "Discover the Coway Airmega Air Purifier by Coway, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "31b9ecb6-f97f-4459-85c2-ad27b041d14f",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Philips Series 3000 Air Purifier",
+    "slug": "philips-series-3000-air-purifier",
+    "sku": "SKU-PHILIPS-SERIES-3000-AIR-PURIFIER",
+    "description": "Discover the Philips Series 3000 Air Purifier by Philips, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b0beaaae-f7aa-4052-8531-c8394c6824c8",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Xiaomi Robot Vacuum S10",
+    "slug": "xiaomi-robot-vacuum-s10",
+    "sku": "SKU-XIAOMI-ROBOT-VACUUM-S10",
+    "description": "Discover the Xiaomi Robot Vacuum S10 by Xiaomi, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "35000.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e008b322-1b73-4d41-a9b9-f71965ecdca6",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Dyson V8 Cordless Vacuum",
+    "slug": "dyson-v8-cordless-vacuum",
+    "sku": "SKU-DYSON-V8-CORDLESS-VACUUM",
+    "description": "Discover the Dyson V8 Cordless Vacuum by Dyson, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "358fb9a9-c717-47ff-97b7-fb5615207267",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Tefal Easy Fry Air Fryer",
+    "slug": "tefal-easy-fry-air-fryer",
+    "sku": "SKU-TEFAL-EASY-FRY-AIR-FRYER",
+    "description": "Discover the Tefal Easy Fry Air Fryer by Tefal, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "16500.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d79e7002-e1b7-472f-bf33-0a6482223e65",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Instant Pot Duo 7-in-1",
+    "slug": "instant-pot-duo-7-in-1",
+    "sku": "SKU-INSTANT-POT-DUO-7-IN-1",
+    "description": "Discover the Instant Pot Duo 7-in-1 by Instant Pot, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b6556e80-94f8-4191-8987-7e2edfa8c60b",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Panasonic 1.5L Rice Cooker",
+    "slug": "panasonic-1-5l-rice-cooker",
+    "sku": "SKU-PANASONIC-1-5L-RICE-COOKER",
+    "description": "Discover the Panasonic 1.5L Rice Cooker by Panasonic, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5794bdca-ef04-4bb2-bf18-f6c30948c3a3",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Philips Daily Collection Blender",
+    "slug": "philips-daily-collection-blender",
+    "sku": "SKU-PHILIPS-DAILY-COLLECTION-BLENDER",
+    "description": "Discover the Philips Daily Collection Blender by Philips, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "edbd1976-daaa-42a3-a779-58529c087267",
+    "category_id": "a103827d-3251-4cd5-84ef-03af25d1a0f2",
+    "name": "Philips HD9252 Air Fryer",
+    "slug": "philips-hd9252-air-fryer",
+    "sku": "SKU-PHILIPS-HD9252-AIR-FRYER",
+    "description": "Discover the Philips HD9252 Air Fryer by Philips, available in our Home & Kitchen collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4285e0e2-e019-4d74-b72f-c0eed8c4381d",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Herschel Classic Backpack",
+    "slug": "herschel-classic-backpack",
+    "sku": "SKU-HERSCHEL-CLASSIC-BACKPACK",
+    "description": "Discover the Herschel Classic Backpack by Herschel, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e05dfcc1-730c-436b-b4ce-d068c98e8646",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Ray-Ban Wayfarer Sunglasses",
+    "slug": "ray-ban-wayfarer-sunglasses",
+    "sku": "SKU-RAY-BAN-WAYFARER-SUNGLASSES",
+    "description": "Discover the Ray-Ban Wayfarer Sunglasses by Ray-Ban, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "8797784c-cc4b-4a20-9b0e-e91b176fc53a",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Fossil Grant Chronograph Watch",
+    "slug": "fossil-grant-chronograph-watch",
+    "sku": "SKU-FOSSIL-GRANT-CHRONOGRAPH-WATCH",
+    "description": "Discover the Fossil Grant Chronograph Watch by Fossil, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "47de99bf-ab64-442c-88cc-0d1983fd3b2f",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Casio Vintage A168 Watch",
+    "slug": "casio-vintage-a168-watch",
+    "sku": "SKU-CASIO-VINTAGE-A168-WATCH",
+    "description": "Discover the Casio Vintage A168 Watch by Casio, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "dcf12351-4800-4801-87b8-a0fcdcc64391",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Casio G-Shock GA-2100",
+    "slug": "casio-g-shock-ga-2100",
+    "sku": "SKU-CASIO-G-SHOCK-GA-2100",
+    "description": "Discover the Casio G-Shock GA-2100 by Casio, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "716ca38f-7501-4760-bb73-f8333d0404f7",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Adidas Adilette Slides",
+    "slug": "adidas-adilette-slides",
+    "sku": "SKU-ADIDAS-ADILETTE-SLIDES",
+    "description": "Discover the Adidas Adilette Slides by Adidas, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b3266b16-ac79-4b9f-8440-21bc06a58fd3",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Puma Suede Classic Sneakers",
+    "slug": "puma-suede-classic-sneakers",
+    "sku": "SKU-PUMA-SUEDE-CLASSIC-SNEAKERS",
+    "description": "Discover the Puma Suede Classic Sneakers by Puma, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6800.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b17fde0c-9f91-4393-b703-01e9790bbd46",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Vans Old Skool Sneakers",
+    "slug": "vans-old-skool-sneakers",
+    "sku": "SKU-VANS-OLD-SKOOL-SNEAKERS",
+    "description": "Discover the Vans Old Skool Sneakers by Vans, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "7500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9c056d43-de93-4e73-94d2-08942bf1274b",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Converse Chuck Taylor All Star",
+    "slug": "converse-chuck-taylor-all-star",
+    "sku": "SKU-CONVERSE-CHUCK-TAYLOR-ALL-STAR",
+    "description": "Discover the Converse Chuck Taylor All Star by Converse, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "90df8617-ca08-46b6-976b-950c81d20c6a",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "New Balance 574 Sneakers",
+    "slug": "new-balance-574-sneakers",
+    "sku": "SKU-NEW-BALANCE-574-SNEAKERS",
+    "description": "Discover the New Balance 574 Sneakers by New Balance, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "10500.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6af19da9-805b-4ed2-9d81-704608899ec9",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Nike Air Max 270",
+    "slug": "nike-air-max-270",
+    "sku": "SKU-NIKE-AIR-MAX-270",
+    "description": "Discover the Nike Air Max 270 by Nike, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b4b4e5af-a47a-4311-9e41-fc1def339b29",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Nike Air Force 1 '07",
+    "slug": "nike-air-force-1-07",
+    "sku": "SKU-NIKE-AIR-FORCE-1-07",
+    "description": "Discover the Nike Air Force 1 '07 by Nike, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "11000.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "fa063111-52d7-401a-95c2-24bef3f128c7",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Adidas Ultraboost 5 Running Shoes",
+    "slug": "adidas-ultraboost-5-running-shoes",
+    "sku": "SKU-ADIDAS-ULTRABOOST-5-RUNNING-SHOES",
+    "description": "Discover the Adidas Ultraboost 5 Running Shoes by Adidas, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "15500.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "da5b5b33-0036-46ee-856d-9546c7d285a3",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Ralph Lauren Classic Polo Shirt",
+    "slug": "ralph-lauren-classic-polo-shirt",
+    "sku": "SKU-RALPH-LAUREN-CLASSIC-POLO-SHIRT",
+    "description": "Discover the Ralph Lauren Classic Polo Shirt by Ralph Lauren, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "9500.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d12f4c16-9665-422e-806b-fb758e3dbbee",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Tommy Hilfiger Polo Shirt",
+    "slug": "tommy-hilfiger-polo-shirt",
+    "sku": "SKU-TOMMY-HILFIGER-POLO-SHIRT",
+    "description": "Discover the Tommy Hilfiger Polo Shirt by Tommy Hilfiger, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f1a073d3-a9d4-4ec6-85dc-5f9641cbe29a",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Calvin Klein Logo Sweatshirt",
+    "slug": "calvin-klein-logo-sweatshirt",
+    "sku": "SKU-CALVIN-KLEIN-LOGO-SWEATSHIRT",
+    "description": "Discover the Calvin Klein Logo Sweatshirt by Calvin Klein, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "7500.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f98d51dd-12a6-4e6b-96bb-59f3787f38ec",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Uniqlo Ultra Light Down Jacket",
+    "slug": "uniqlo-ultra-light-down-jacket",
+    "sku": "SKU-UNIQLO-ULTRA-LIGHT-DOWN-JACKET",
+    "description": "Discover the Uniqlo Ultra Light Down Jacket by Uniqlo, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9b3bd980-edea-436e-a560-519feb5347c3",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Uniqlo AIRism Cotton T-Shirt",
+    "slug": "uniqlo-airism-cotton-t-shirt",
+    "sku": "SKU-UNIQLO-AIRISM-COTTON-T-SHIRT",
+    "description": "Discover the Uniqlo AIRism Cotton T-Shirt by Uniqlo, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "0638a33f-8538-4a83-9cf3-1e3c6c85ebe2",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Zara Basic Oxford Shirt",
+    "slug": "zara-basic-oxford-shirt",
+    "sku": "SKU-ZARA-BASIC-OXFORD-SHIRT",
+    "description": "Discover the Zara Basic Oxford Shirt by Zara, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "aa8e3f0c-7a23-487e-84ec-907d04df095a",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "H&M Regular Fit Cotton Shirt",
+    "slug": "h-m-regular-fit-cotton-shirt",
+    "sku": "SKU-H-M-REGULAR-FIT-COTTON-SHIRT",
+    "description": "Discover the H&M Regular Fit Cotton Shirt by H&M, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "fb091b2f-21b7-4aff-9147-fc98abf7f0e1",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Levi's 511 Slim Fit Jeans",
+    "slug": "levi-s-511-slim-fit-jeans",
+    "sku": "SKU-LEVI-S-511-SLIM-FIT-JEANS",
+    "description": "Discover the Levi's 511 Slim Fit Jeans by Levi's, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6800.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "93baf59d-2e35-45cf-8c73-79d46420072d",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Levi's 501 Original Fit Jeans",
+    "slug": "levi-s-501-original-fit-jeans",
+    "sku": "SKU-LEVI-S-501-ORIGINAL-FIT-JEANS",
+    "description": "Discover the Levi's 501 Original Fit Jeans by Levi's, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "7500.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f4dd8a50-6c47-4d06-abd4-99bf2e6f070c",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Puma Essentials Logo Hoodie",
+    "slug": "puma-essentials-logo-hoodie",
+    "sku": "SKU-PUMA-ESSENTIALS-LOGO-HOODIE",
+    "description": "Discover the Puma Essentials Logo Hoodie by Puma, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5200.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "ef442b67-f5d1-4002-b094-94cf6ae9c96e",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Adidas Essentials 3-Stripes T-Shirt",
+    "slug": "adidas-essentials-3-stripes-t-shirt",
+    "sku": "SKU-ADIDAS-ESSENTIALS-3-STRIPES-T-SHIRT",
+    "description": "Discover the Adidas Essentials 3-Stripes T-Shirt by Adidas, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2800.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a0a7ad7c-6820-4a82-923a-0df32daf9e61",
+    "category_id": "6c3093c8-2305-449a-b0df-fabe3d6f4be9",
+    "name": "Nike Sportswear Club Fleece Hoodie",
+    "slug": "nike-sportswear-club-fleece-hoodie",
+    "sku": "SKU-NIKE-SPORTSWEAR-CLUB-FLEECE-HOODIE",
+    "description": "Discover the Nike Sportswear Club Fleece Hoodie by Nike, available in our Clothing & Fashion collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4ee611ac-745d-4db2-8773-20bb06ac33a6",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Anker MagGo Magnetic Power Bank",
+    "slug": "anker-maggo-magnetic-power-bank",
+    "sku": "SKU-ANKER-MAGGO-MAGNETIC-POWER-BANK",
+    "description": "Discover the Anker MagGo Magnetic Power Bank by Anker, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1591290619762-c588e3f8f7b3?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e74249ec-0931-4cac-b53a-a08c303c646c",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Spigen Tough Armor iPhone Case",
+    "slug": "spigen-tough-armor-iphone-case",
+    "sku": "SKU-SPIGEN-TOUGH-ARMOR-IPHONE-CASE",
+    "description": "Discover the Spigen Tough Armor iPhone Case by Spigen, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "3ba42b23-9fc0-4057-926a-201caa6abd26",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Baseus 20W Fast Charger",
+    "slug": "baseus-20w-fast-charger",
+    "sku": "SKU-BASEUS-20W-FAST-CHARGER",
+    "description": "Discover the Baseus 20W Fast Charger by Baseus, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "74edb060-9b45-4510-a0cd-a693282b6ad8",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Ugreen 100W USB-C Charger",
+    "slug": "ugreen-100w-usb-c-charger",
+    "sku": "SKU-UGREEN-100W-USB-C-CHARGER",
+    "description": "Discover the Ugreen 100W USB-C Charger by Ugreen, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c831f252-7ada-4251-8062-cdd8dde93ba7",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Anker Nano II 65W Charger",
+    "slug": "anker-nano-ii-65w-charger",
+    "sku": "SKU-ANKER-NANO-II-65W-CHARGER",
+    "description": "Discover the Anker Nano II 65W Charger by Anker, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e3e237bf-fa15-4e32-a929-7f6c09653f02",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Samsung S Pen",
+    "slug": "samsung-s-pen",
+    "sku": "SKU-SAMSUNG-S-PEN",
+    "description": "Discover the Samsung S Pen by Samsung, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9af1f8d9-529c-42f1-ac0e-0eb34b439d98",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Apple Pencil USB-C",
+    "slug": "apple-pencil-usb-c",
+    "sku": "SKU-APPLE-PENCIL-USB-C",
+    "description": "Discover the Apple Pencil USB-C by Apple, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "11500.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "38087325-d453-4f8d-b527-ac461236f3f2",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Xiaomi Pad 6",
+    "slug": "xiaomi-pad-6",
+    "sku": "SKU-XIAOMI-PAD-6",
+    "description": "Discover the Xiaomi Pad 6 by Xiaomi, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a30a8db6-b759-4ea6-80c3-79173c0d5142",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Apple iPad Air M2",
+    "slug": "apple-ipad-air-m2",
+    "sku": "SKU-APPLE-IPAD-AIR-M2",
+    "description": "Discover the Apple iPad Air M2 by Apple, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "95000.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f0b6af24-7b1f-4af6-afa7-97be0e441334",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Samsung Galaxy Tab S9 FE",
+    "slug": "samsung-galaxy-tab-s9-fe",
+    "sku": "SKU-SAMSUNG-GALAXY-TAB-S9-FE",
+    "description": "Discover the Samsung Galaxy Tab S9 FE by Samsung, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "65000.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4ba4a696-6108-476b-8bbf-e126ed5b9a4a",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Vivo V30",
+    "slug": "vivo-v30",
+    "sku": "SKU-VIVO-V30",
+    "description": "Discover the Vivo V30 by Vivo, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "45000.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b027e690-f1e1-4475-8b08-06f766f93d21",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "OPPO Reno 12",
+    "slug": "oppo-reno-12",
+    "sku": "SKU-OPPO-RENO-12",
+    "description": "Discover the OPPO Reno 12 by OPPO, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "48000.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c6284ad7-886c-4b57-a286-8057a9278eaa",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Realme 12 Pro Plus",
+    "slug": "realme-12-pro-plus",
+    "sku": "SKU-REALME-12-PRO-PLUS",
+    "description": "Discover the Realme 12 Pro Plus by Realme, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "44abde0f-b249-46bd-aa7d-6ec5229bbf40",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Nothing Phone 2",
+    "slug": "nothing-phone-2",
+    "sku": "SKU-NOTHING-PHONE-2",
+    "description": "Discover the Nothing Phone 2 by Nothing, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "68000.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "df3f1df3-1fdf-4bfc-b375-13f1eb7309bc",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Nothing Phone 2a",
+    "slug": "nothing-phone-2a",
+    "sku": "SKU-NOTHING-PHONE-2A",
+    "description": "Discover the Nothing Phone 2a by Nothing, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2863562c-75b7-4081-89f2-fac374d8e1be",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "slug": "xiaomi-redmi-note-13-pro",
+    "sku": "SKU-XIAOMI-REDMI-NOTE-13-PRO",
+    "description": "Discover the Xiaomi Redmi Note 13 Pro by Xiaomi, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "38000.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "93f09651-85f7-425f-8d5d-9941682c772a",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Xiaomi 14",
+    "slug": "xiaomi-14",
+    "sku": "SKU-XIAOMI-14",
+    "description": "Discover the Xiaomi 14 by Xiaomi, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "95000.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a1bad028-7d55-466d-bb2b-e5c9f78bc4f9",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "OnePlus Nord 4",
+    "slug": "oneplus-nord-4",
+    "sku": "SKU-ONEPLUS-NORD-4",
+    "description": "Discover the OnePlus Nord 4 by OnePlus, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "55000.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "73edc938-3d1d-4780-a340-fa03c8816c31",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "OnePlus 12",
+    "slug": "oneplus-12",
+    "sku": "SKU-ONEPLUS-12",
+    "description": "Discover the OnePlus 12 by OnePlus, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "105000.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4ceafecf-3d37-4596-91e2-51aef359e1bf",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Google Pixel 8a",
+    "slug": "google-pixel-8a",
+    "sku": "SKU-GOOGLE-PIXEL-8A",
+    "description": "Discover the Google Pixel 8a by Google, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "65000.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c9fec806-0f73-4b11-ae1a-834d7c009111",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Google Pixel 9 Pro",
+    "slug": "google-pixel-9-pro",
+    "sku": "SKU-GOOGLE-PIXEL-9-PRO",
+    "description": "Discover the Google Pixel 9 Pro by Google, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "145000.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "04a4ccca-73b3-440d-a545-0e64c1f12349",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Samsung Galaxy S24 FE",
+    "slug": "samsung-galaxy-s24-fe",
+    "sku": "SKU-SAMSUNG-GALAXY-S24-FE",
+    "description": "Discover the Samsung Galaxy S24 FE by Samsung, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "85000.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e7680aed-2c7f-4e9f-aeeb-9fdcbf3683e0",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Samsung Galaxy S24 Ultra",
+    "slug": "samsung-galaxy-s24-ultra",
+    "sku": "SKU-SAMSUNG-GALAXY-S24-ULTRA",
+    "description": "Discover the Samsung Galaxy S24 Ultra by Samsung, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "145000.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f023f041-ef8a-4e61-9e92-e4c5662f09c9",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Apple iPhone 16",
+    "slug": "apple-iphone-16",
+    "sku": "SKU-APPLE-IPHONE-16",
+    "description": "Discover the Apple iPhone 16 by Apple, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "115000.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "8db2183f-54d1-4020-b61b-f2a788f4e303",
+    "category_id": "bf75d6f1-95ec-47de-851b-ba0fe7128b53",
+    "name": "Apple iPhone 16 Pro",
+    "slug": "apple-iphone-16-pro",
+    "sku": "SKU-APPLE-IPHONE-16-PRO",
+    "description": "Discover the Apple iPhone 16 Pro by Apple, available in our Mobile & Gadgets collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "155000.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "acb84ec8-4a5b-467d-bbb2-0f0bc2b88f11",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "TP-Link Archer T3U WiFi Adapter",
+    "slug": "tp-link-archer-t3u-wifi-adapter",
+    "sku": "SKU-TP-LINK-ARCHER-T3U-WIFI-ADAPTER",
+    "description": "Discover the TP-Link Archer T3U WiFi Adapter by TP-Link, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "2200.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7d481a6e-2ae8-4ed9-bf0a-2a74b12ad880",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Ugreen USB-C Docking Station",
+    "slug": "ugreen-usb-c-docking-station",
+    "sku": "SKU-UGREEN-USB-C-DOCKING-STATION",
+    "description": "Discover the Ugreen USB-C Docking Station by Ugreen, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "56e9054a-672c-434e-a75d-98c0727c36f7",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Anker 565 USB-C Hub",
+    "slug": "anker-565-usb-c-hub",
+    "sku": "SKU-ANKER-565-USB-C-HUB",
+    "description": "Discover the Anker 565 USB-C Hub by Anker, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a2483324-6595-4deb-bdf4-7e7fb4930242",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Kingston DataTraveler 128GB USB",
+    "slug": "kingston-datatraveler-128gb-usb",
+    "sku": "SKU-KINGSTON-DATATRAVELER-128GB-USB",
+    "description": "Discover the Kingston DataTraveler 128GB USB by Kingston, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "1800.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "47f644d1-ca72-40a5-83e9-03437560821d",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Seagate Expansion 2TB HDD",
+    "slug": "seagate-expansion-2tb-hdd",
+    "sku": "SKU-SEAGATE-EXPANSION-2TB-HDD",
+    "description": "Discover the Seagate Expansion 2TB HDD by Seagate, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1597875500527-5b7f8c3f7f7e?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "3b13725a-11d5-44b4-a493-c87168eb5038",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "WD Black SN850X 1TB SSD",
+    "slug": "wd-black-sn850x-1tb-ssd",
+    "sku": "SKU-WD-BLACK-SN850X-1TB-SSD",
+    "description": "Discover the WD Black SN850X 1TB SSD by Western Digital, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "13500.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1597875500527-5b7f8c3f7f7e?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4dfcb0b8-3f57-4dd2-b74b-891580be188f",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Samsung T7 Portable SSD 1TB",
+    "slug": "samsung-t7-portable-ssd-1tb",
+    "sku": "SKU-SAMSUNG-T7-PORTABLE-SSD-1TB",
+    "description": "Discover the Samsung T7 Portable SSD 1TB by Samsung, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "14500.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1597875500527-5b7f8c3f7f7e?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6e35fe2f-59e2-4a97-9861-59f167007280",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Razer BlackWidow V4 Keyboard",
+    "slug": "razer-blackwidow-v4-keyboard",
+    "sku": "SKU-RAZER-BLACKWIDOW-V4-KEYBOARD",
+    "description": "Discover the Razer BlackWidow V4 Keyboard by Razer, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d2b5d360-ebd6-483c-b2cb-a976fccede55",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Keychron K2 Mechanical Keyboard",
+    "slug": "keychron-k2-mechanical-keyboard",
+    "sku": "SKU-KEYCHRON-K2-MECHANICAL-KEYBOARD",
+    "description": "Discover the Keychron K2 Mechanical Keyboard by Keychron, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "10500.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5040dcb7-e249-45df-b0c2-c95096189e21",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Logitech K380 Keyboard",
+    "slug": "logitech-k380-keyboard",
+    "sku": "SKU-LOGITECH-K380-KEYBOARD",
+    "description": "Discover the Logitech K380 Keyboard by Logitech, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7b1be992-51c4-47d5-a39d-f72c90af6186",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Logitech G502 HERO Mouse",
+    "slug": "logitech-g502-hero-mouse",
+    "sku": "SKU-LOGITECH-G502-HERO-MOUSE",
+    "description": "Discover the Logitech G502 HERO Mouse by Logitech, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f4b3e572-e7c3-4a5c-b72a-70fc225d03eb",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Logitech MX Master 3S Mouse",
+    "slug": "logitech-mx-master-3s-mouse",
+    "sku": "SKU-LOGITECH-MX-MASTER-3S-MOUSE",
+    "description": "Discover the Logitech MX Master 3S Mouse by Logitech, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "10500.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b173e9d3-0815-48ff-ab05-1510b191eb88",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Samsung Odyssey G5 Monitor",
+    "slug": "samsung-odyssey-g5-monitor",
+    "sku": "SKU-SAMSUNG-ODYSSEY-G5-MONITOR",
+    "description": "Discover the Samsung Odyssey G5 Monitor by Samsung, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "3f34eb13-ddf6-46b9-bf71-4ebb415a3bab",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Dell UltraSharp U2723QE Monitor",
+    "slug": "dell-ultrasharp-u2723qe-monitor",
+    "sku": "SKU-DELL-ULTRASHARP-U2723QE-MONITOR",
+    "description": "Discover the Dell UltraSharp U2723QE Monitor by Dell, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "85000.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "8163388b-854a-4c90-85dc-0b0adde6381f",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "LG UltraGear 27-inch Monitor",
+    "slug": "lg-ultragear-27-inch-monitor",
+    "sku": "SKU-LG-ULTRAGEAR-27-INCH-MONITOR",
+    "description": "Discover the LG UltraGear 27-inch Monitor by LG, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "38000.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4e862332-2a50-4c2d-bb6e-4e25c09a1d30",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Acer Aspire 5 Laptop",
+    "slug": "acer-aspire-5-laptop",
+    "sku": "SKU-ACER-ASPIRE-5-LAPTOP",
+    "description": "Discover the Acer Aspire 5 Laptop by Acer, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "72000.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e188941c-3588-49c4-8329-9a31686690c8",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "ASUS ROG Zephyrus G14",
+    "slug": "asus-rog-zephyrus-g14",
+    "sku": "SKU-ASUS-ROG-ZEPHYRUS-G14",
+    "description": "Discover the ASUS ROG Zephyrus G14 by ASUS, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "225000.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6a3b1463-a4d0-42e8-88be-dae6a4d2df7d",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "ASUS Zenbook 14 OLED",
+    "slug": "asus-zenbook-14-oled",
+    "sku": "SKU-ASUS-ZENBOOK-14-OLED",
+    "description": "Discover the ASUS Zenbook 14 OLED by ASUS, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "145000.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "64016523-a170-449a-9d53-4fca089373dd",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Lenovo IdeaPad Slim 5",
+    "slug": "lenovo-ideapad-slim-5",
+    "sku": "SKU-LENOVO-IDEAPAD-SLIM-5",
+    "description": "Discover the Lenovo IdeaPad Slim 5 by Lenovo, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "92000.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "3bedac32-ac6d-4d55-ac16-8c4357219a60",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Lenovo ThinkPad E14",
+    "slug": "lenovo-thinkpad-e14",
+    "sku": "SKU-LENOVO-THINKPAD-E14",
+    "description": "Discover the Lenovo ThinkPad E14 by Lenovo, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "105000.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "db437ba2-df45-4382-86e6-06857ef99749",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "HP Pavilion 15 Laptop",
+    "slug": "hp-pavilion-15-laptop",
+    "sku": "SKU-HP-PAVILION-15-LAPTOP",
+    "description": "Discover the HP Pavilion 15 Laptop by HP, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "85000.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7b125505-5053-4f69-93e8-051a8b7b5650",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Dell Inspiron 15 Laptop",
+    "slug": "dell-inspiron-15-laptop",
+    "sku": "SKU-DELL-INSPIRON-15-LAPTOP",
+    "description": "Discover the Dell Inspiron 15 Laptop by Dell, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "78000.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "11131efd-3dca-4c3a-8cf2-67dccb1de014",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Dell XPS 13 Laptop",
+    "slug": "dell-xps-13-laptop",
+    "sku": "SKU-DELL-XPS-13-LAPTOP",
+    "description": "Discover the Dell XPS 13 Laptop by Dell, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "185000.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d3c265c7-c152-4120-90ee-fa186e130a65",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Apple MacBook Pro M4 14-inch",
+    "slug": "apple-macbook-pro-m4-14-inch",
+    "sku": "SKU-APPLE-MACBOOK-PRO-M4-14-INCH",
+    "description": "Discover the Apple MacBook Pro M4 14-inch by Apple, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "245000.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "6bc67860-d6cd-4ccf-ae8b-30155ee52828",
+    "category_id": "0a2e6751-b845-4bd4-b812-bed5c4399ab0",
+    "name": "Apple MacBook Air M3 13-inch",
+    "slug": "apple-macbook-air-m3-13-inch",
+    "sku": "SKU-APPLE-MACBOOK-AIR-M3-13-INCH",
+    "description": "Discover the Apple MacBook Air M3 13-inch by Apple, available in our Computers & Accessories collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "125000.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c37c2262-b330-4979-831b-68bf5f8afbb4",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Rode Wireless GO II Microphone",
+    "slug": "rode-wireless-go-ii-microphone",
+    "sku": "SKU-RODE-WIRELESS-GO-II-MICROPHONE",
+    "description": "Discover the Rode Wireless GO II Microphone by Rode, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "32000.00",
+    "stock": 97,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4b4817fe-d886-4501-89ec-ca76cefacb7d",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Logitech Brio 4K Webcam",
+    "slug": "logitech-brio-4k-webcam",
+    "sku": "SKU-LOGITECH-BRIO-4K-WEBCAM",
+    "description": "Discover the Logitech Brio 4K Webcam by Logitech, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 94,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "7c8ea1f1-f5e7-400d-8df9-c85cea449004",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "JBL Quantum 100 Gaming Headset",
+    "slug": "jbl-quantum-100-gaming-headset",
+    "sku": "SKU-JBL-QUANTUM-100-GAMING-HEADSET",
+    "description": "Discover the JBL Quantum 100 Gaming Headset by JBL, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "3500.00",
+    "stock": 91,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1748188664960-2367faa37adf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d08497b4-db7a-42cf-b2b0-fbe6dc471779",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Sony SRS-XB100 Bluetooth Speaker",
+    "slug": "sony-srs-xb100-bluetooth-speaker",
+    "sku": "SKU-SONY-SRS-XB100-BLUETOOTH-SPEAKER",
+    "description": "Discover the Sony SRS-XB100 Bluetooth Speaker by Sony, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 88,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "2408bb49-3744-4ead-81fe-fb344ed2d090",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Samsung 990 PRO 2TB SSD",
+    "slug": "samsung-990-pro-2tb-ssd",
+    "sku": "SKU-SAMSUNG-990-PRO-2TB-SSD",
+    "description": "Discover the Samsung 990 PRO 2TB SSD by Samsung, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "24500.00",
+    "stock": 85,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1597875500527-5b7f8c3f7f7e?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "57c11c24-a428-4c4c-a51c-fda3b2a56e3a",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Belkin BoostCharge Wireless Charger",
+    "slug": "belkin-boostcharge-wireless-charger",
+    "sku": "SKU-BELKIN-BOOSTCHARGE-WIRELESS-CHARGER",
+    "description": "Discover the Belkin BoostCharge Wireless Charger by Belkin, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 82,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c0f7656e-275c-434b-9b4c-ec58e1f3a1a7",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Anker 737 Power Bank",
+    "slug": "anker-737-power-bank",
+    "sku": "SKU-ANKER-737-POWER-BANK",
+    "description": "Discover the Anker 737 Power Bank by Anker, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "15500.00",
+    "stock": 79,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1591290619762-c588e3f8f7b3?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d475c3d1-e00f-48d8-a170-7e48aa067e09",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Logitech C920 HD Webcam",
+    "slug": "logitech-c920-hd-webcam",
+    "sku": "SKU-LOGITECH-C920-HD-WEBCAM",
+    "description": "Discover the Logitech C920 HD Webcam by Logitech, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 76,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "b485e331-1deb-40a4-b6a3-d1016f6e9e3c",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "TP-Link Deco X20 Mesh WiFi",
+    "slug": "tp-link-deco-x20-mesh-wifi",
+    "sku": "SKU-TP-LINK-DECO-X20-MESH-WIFI",
+    "description": "Discover the TP-Link Deco X20 Mesh WiFi by TP-Link, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "17500.00",
+    "stock": 73,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4fe0116e-bebd-48fb-b9a0-35f1ba4e6b51",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "TP-Link Archer AX55 Router",
+    "slug": "tp-link-archer-ax55-router",
+    "sku": "SKU-TP-LINK-ARCHER-AX55-ROUTER",
+    "description": "Discover the TP-Link Archer AX55 Router by TP-Link, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "11500.00",
+    "stock": 70,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "5afe695d-376e-46ce-8e97-51ea0c2bf3e2",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Apple Watch SE 2",
+    "slug": "apple-watch-se-2",
+    "sku": "SKU-APPLE-WATCH-SE-2",
+    "description": "Discover the Apple Watch SE 2 by Apple, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "28900.00",
+    "stock": 67,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "cf345afb-64e8-492e-96b1-722425f6de6a",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Samsung Galaxy Watch 7",
+    "slug": "samsung-galaxy-watch-7",
+    "sku": "SKU-SAMSUNG-GALAXY-WATCH-7",
+    "description": "Discover the Samsung Galaxy Watch 7 by Samsung, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "29900.00",
+    "stock": 64,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "09140090-0f08-40c4-a5d8-d4197774346f",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Xiaomi Smart Band 9",
+    "slug": "xiaomi-smart-band-9",
+    "sku": "SKU-XIAOMI-SMART-BAND-9",
+    "description": "Discover the Xiaomi Smart Band 9 by Xiaomi, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "4500.00",
+    "stock": 61,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "1ce67c76-c95c-42a3-8251-3deeef60633d",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Google Nest Mini",
+    "slug": "google-nest-mini",
+    "sku": "SKU-GOOGLE-NEST-MINI",
+    "description": "Discover the Google Nest Mini by Google, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "5500.00",
+    "stock": 58,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "9e2f7764-8b7e-4ad9-9219-9f0af1f50f15",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Amazon Echo Dot 5th Gen",
+    "slug": "amazon-echo-dot-5th-gen",
+    "sku": "SKU-AMAZON-ECHO-DOT-5TH-GEN",
+    "description": "Discover the Amazon Echo Dot 5th Gen by Amazon, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "6500.00",
+    "stock": 55,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "c572c4d1-1e54-481a-8c3c-94d6173989a2",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Fujifilm Instax Mini 12",
+    "slug": "fujifilm-instax-mini-12",
+    "sku": "SKU-FUJIFILM-INSTAX-MINI-12",
+    "description": "Discover the Fujifilm Instax Mini 12 by Fujifilm, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "11500.00",
+    "stock": 52,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "86d2225f-5892-401f-83ca-369d5398af94",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "DJI Osmo Action 4",
+    "slug": "dji-osmo-action-4",
+    "sku": "SKU-DJI-OSMO-ACTION-4",
+    "description": "Discover the DJI Osmo Action 4 by DJI, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "39000.00",
+    "stock": 49,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "32081ee7-bb44-4667-b944-a93fce0e5a49",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "GoPro HERO12 Black",
+    "slug": "gopro-hero12-black",
+    "sku": "SKU-GOPRO-HERO12-BLACK",
+    "description": "Discover the GoPro HERO12 Black by GoPro, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "42000.00",
+    "stock": 46,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "a2639e39-2005-4c98-9039-9c60d3cb26bd",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Sony Alpha A6400 Camera",
+    "slug": "sony-alpha-a6400-camera",
+    "sku": "SKU-SONY-ALPHA-A6400-CAMERA",
+    "description": "Discover the Sony Alpha A6400 Camera by Sony, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "105000.00",
+    "stock": 43,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "1e27f6bb-9084-4199-bf27-bac22adfb4d4",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Canon EOS R50 Camera",
+    "slug": "canon-eos-r50-camera",
+    "sku": "SKU-CANON-EOS-R50-CAMERA",
+    "description": "Discover the Canon EOS R50 Camera by Canon, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "89900.00",
+    "stock": 40,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "44478df7-cf2c-4fa3-9619-524626e2b922",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Anker Soundcore Liberty 4 NC",
+    "slug": "anker-soundcore-liberty-4-nc",
+    "sku": "SKU-ANKER-SOUNDCORE-LIBERTY-4-NC",
+    "description": "Discover the Anker Soundcore Liberty 4 NC by Anker, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "8500.00",
+    "stock": 37,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "eb850e94-4ff9-4e3b-a14e-4f3f8a681031",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Samsung Galaxy Buds3 Pro",
+    "slug": "samsung-galaxy-buds3-pro",
+    "sku": "SKU-SAMSUNG-GALAXY-BUDS3-PRO",
+    "description": "Discover the Samsung Galaxy Buds3 Pro by Samsung, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18900.00",
+    "stock": 34,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "809ddea5-5ab1-4efb-8a45-cbf5d37289e4",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Apple AirPods 4",
+    "slug": "apple-airpods-4",
+    "sku": "SKU-APPLE-AIRPODS-4",
+    "description": "Discover the Apple AirPods 4 by Apple, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "17900.00",
+    "stock": 31,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "8a88ad73-bc37-4898-a0d2-0d0ff1614ba9",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Apple AirPods Pro 2",
+    "slug": "apple-airpods-pro-2",
+    "sku": "SKU-APPLE-AIRPODS-PRO-2",
+    "description": "Discover the Apple AirPods Pro 2 by Apple, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "24900.00",
+    "stock": 28,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "d91b7df4-0700-4929-9c91-65810e425cea",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Bose QuietComfort Headphones",
+    "slug": "bose-quietcomfort-headphones",
+    "sku": "SKU-BOSE-QUIETCOMFORT-HEADPHONES",
+    "description": "Discover the Bose QuietComfort Headphones by Bose, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "34900.00",
+    "stock": 25,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1748188664960-2367faa37adf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "e7bb85b7-9f00-4774-9867-4a64fe834ba5",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "JBL Charge 5 Bluetooth Speaker",
+    "slug": "jbl-charge-5-bluetooth-speaker",
+    "sku": "SKU-JBL-CHARGE-5-BLUETOOTH-SPEAKER",
+    "description": "Discover the JBL Charge 5 Bluetooth Speaker by JBL, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "18500.00",
+    "stock": 22,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "27ad2652-57db-4fae-a231-8560e35daaa0",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "slug": "jbl-flip-6-bluetooth-speaker",
+    "sku": "SKU-JBL-FLIP-6-BLUETOOTH-SPEAKER",
+    "description": "Discover the JBL Flip 6 Bluetooth Speaker by JBL, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "11500.00",
+    "stock": 19,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "4bb3b0be-92cf-40fb-a190-2ff2750ab42f",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "JBL Tune 770NC Headphones",
+    "slug": "jbl-tune-770nc-headphones",
+    "sku": "SKU-JBL-TUNE-770NC-HEADPHONES",
+    "description": "Discover the JBL Tune 770NC Headphones by JBL, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "9500.00",
+    "stock": 16,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1748188664960-2367faa37adf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "47e343f6-4f85-40e4-983c-84b912e01feb",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Sony WH-CH720N Headphones",
+    "slug": "sony-wh-ch720n-headphones",
+    "sku": "SKU-SONY-WH-CH720N-HEADPHONES",
+    "description": "Discover the Sony WH-CH720N Headphones by Sony, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "12500.00",
+    "stock": 13,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1748188664960-2367faa37adf?auto=format&fit=crop&w=900&q=85"
+    ]
+  },
+  {
+    "id": "f15379ea-e731-45b2-ba03-2a52bbc7a628",
+    "category_id": "eb51aedb-4a1c-4078-ae94-b5e1e1949e27",
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "slug": "sony-wh-1000xm5-wireless-headphones",
+    "sku": "SKU-SONY-WH-1000XM5-WIRELESS-HEADPHONES",
+    "description": "Discover the Sony WH-1000XM5 Wireless Headphones by Sony, available in our Electronics collection. Explore its practical features, thoughtful design and everyday usability. A great addition to your shopping collection.",
+    "price": "28500.00",
+    "stock": 10,
+    "is_active": true,
+    "images": [
+      "https://images.unsplash.com/photo-1748188664960-2367faa37adf?auto=format&fit=crop&w=900&q=85"
+    ]
+  }
+]

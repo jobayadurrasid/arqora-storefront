@@ -1,0 +1,3399 @@
+[
+  {
+    "department": "clothing-fashion",
+    "name": "Blue & Black Check Shirt",
+    "slug": "blue-black-check-shirt",
+    "sku": "MEN-FAS-BLU-083",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "price": "29.99",
+    "stock": 38,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Annibale Colombo Bed",
+    "slug": "annibale-colombo-bed",
+    "sku": "FUR-ANN-ANN-011",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "price": "1899.99",
+    "stock": 88,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Apple AirPods",
+    "slug": "apple-airpods",
+    "sku": "MOB-APP-APP-100",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "price": "129.99",
+    "stock": 67,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/2.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/3.webp"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Apple Watch Series 4, Gold",
+    "slug": "apple-watch-series-4-gold",
+    "sku": "MOB-APP-APP-106",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "price": "349.99",
+    "stock": 33,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/2.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Baseball Glove",
+    "slug": "baseball-glove",
+    "sku": "SPO-BRD-BAS-139",
+    "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+    "price": "24.99",
+    "stock": 22,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/2.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/3.webp"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "slug": "apple-macbook-pro-14-inch-space-grey",
+    "sku": "LAP-APP-APP-078",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "price": "1999.99",
+    "stock": 24,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/2.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/3.webp"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Fine Line Washable Markers, 40 Colors",
+    "slug": "amazon-basics-fine-line-washable-markers-40-colors",
+    "sku": "ARQ-B07W34DD5Z",
+    "description": "Set of 40 fine line washable markers in a variety of vibrant colors. Color-coded caps that easily identify each shade. Washable ink can be removed with soap and water from hands and clothing.",
+    "price": "14.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98bb4b6f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9f/9f889bb7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3feb715c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/797b687f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97a78c72.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Calvin Klein CK One",
+    "slug": "calvin-klein-ck-one",
+    "sku": "FRA-CAL-CAL-006",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "price": "49.99",
+    "stock": 29,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Gigabyte Aorus Men Tshirt",
+    "slug": "gigabyte-aorus-men-tshirt",
+    "sku": "MEN-GIG-GIG-084",
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "price": "24.99",
+    "stock": 90,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Annibale Colombo Sofa",
+    "slug": "annibale-colombo-sofa",
+    "sku": "FUR-ANN-ANN-012",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "price": "2499.99",
+    "stock": 60,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Wireless Shower Speaker",
+    "slug": "amazon-basics-wireless-shower-speaker",
+    "sku": "ARQ-B07RWDGGSH",
+    "description": "Water-resistant speaker for shower or bath; withstands splashes, drips, humidity, and moisture. Bluetooth 4.2 connectivity radius of 33 feet. Rechargeable lithium ion battery; micro USB charging; up to 4 hours of music playback per charge.",
+    "price": "19.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e065af89.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec405fe7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b2c79297.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/318cafa5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf6022d7.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPhone 12 Silicone Case with MagSafe Plum",
+    "slug": "iphone-12-silicone-case-with-magsafe-plum",
+    "sku": "MOB-APP-IPH-108",
+    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+    "price": "29.99",
+    "stock": 69,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/2.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/3.webp",
+      "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/4.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Cricket Helmet",
+    "slug": "cricket-helmet",
+    "sku": "SPO-BRD-CRI-144",
+    "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+    "price": "44.99",
+    "stock": 10,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/2.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/3.webp",
+      "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/4.webp"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "slug": "asus-zenbook-pro-dual-screen-laptop",
+    "sku": "LAP-ASU-ASU-079",
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+    "price": "1799.99",
+    "stock": 45,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/2.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/3.webp"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics College Ruled Composition Notebooks",
+    "slug": "amazon-basics-college-ruled-composition-notebooks",
+    "sku": "ARQ-B07D2Q3JKQ",
+    "description": "Composition notebook with 100 sheets of paper (56 gsm weight paper stock; 92% brightness); 4-pack of assorted solid colors. College-ruled format (9/32-inch) promotes neat, even lines of legible writing. Sturdy front and back covers (20 pt. white cardstock) protect the paper and double as a firm surface for writing against.",
+    "price": "13.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/125be349.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/91/918580f1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c95e6bd4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/51/51a154a9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0aad895e.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Chanel Coco Noir Eau de Parfum",
+    "slug": "chanel-coco-noir-eau-de-parfum",
+    "sku": "FRA-CHA-CHA-007",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "price": "129.99",
+    "stock": 58,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Man Plaid Shirt",
+    "slug": "man-plaid-shirt",
+    "sku": "MEN-CLA-PLA-085",
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "price": "34.99",
+    "stock": 82,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Bedside Table African Cherry",
+    "slug": "bedside-table-african-cherry",
+    "sku": "FUR-FUR-BED-013",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "price": "299.99",
+    "stock": 64,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Wireless Dual 3W Bluetooth Speaker",
+    "slug": "amazon-basics-wireless-dual-3w-bluetooth-speaker",
+    "sku": "ARQ-B00EHZYWGM",
+    "description": "Plays music up to 30 feet (10 meters) from any Bluetooth-enabled device such as your smartphone, notebook, or tablet. Speaker has two internal 3W speakers and built-in microphone for hands-free calls. Connects via Bluetooth or a 3.5mm stereo cable (not included).",
+    "price": "24.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/73/730e081a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4e26827e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7d/7d621bb8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/00/005feb19.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e84b61ff.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPhone 5s",
+    "slug": "iphone-5s",
+    "sku": "SMA-APP-IPH-121",
+    "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+    "price": "199.99",
+    "stock": 25,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Portable Golf Practice Net",
+    "slug": "amazon-basics-portable-golf-practice-net",
+    "sku": "ARQ-B07BLFP3YG",
+    "description": "Golf net with large hitting area allows for safe golf-swing practice; suitable for indoor/outdoor use. Durable hitting net catches balls and stores them neatly at the base for handy, time-saving retrieval. Sturdy, yet lightweight design made of metal and fiberglass; conveniently portable for anywhere/anytime practice.",
+    "price": "64.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/462212aa.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/556aff0e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/ca66ca56.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5ec38ebf.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e207c489.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Huawei Matebook X Pro",
+    "slug": "huawei-matebook-x-pro",
+    "sku": "LAP-HUA-HUA-080",
+    "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+    "price": "1399.99",
+    "stock": 75,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/2.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/3.webp"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Cross-Cut Paper Shredder",
+    "slug": "amazon-basics-cross-cut-paper-shredder",
+    "sku": "ARQ-B0079JM3LO",
+    "description": "Cross-cut paper shredder with 12-sheet capacity; destroys credit cards, CDs, and DVDs (one at a time). Shreds paper into cross section strips measuring 0.56 by 4.68 cm. 5 minute continuous run time with 30 minute cool down time; Auto start and manual reverse to clear paper jams.",
+    "price": "54.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/59/5970a1cc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45395594.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/845d6def.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a5c8e570.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/36af1547.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Dior J'adore Eau de Parfum",
+    "slug": "dior-jadore-eau-de-parfum",
+    "sku": "FRA-DIO-DIO-008",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "price": "89.99",
+    "stock": 98,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Man Short Sleeve Shirt",
+    "slug": "man-short-sleeve-shirt",
+    "sku": "MEN-CAS-SHO-086",
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+    "price": "19.99",
+    "stock": 2,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "slug": "knoll-saarinen-executive-conference-chair",
+    "sku": "FUR-KNO-KNO-014",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "price": "499.99",
+    "stock": 26,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Large Portable Bluetooth Speaker",
+    "slug": "amazon-basics-large-portable-bluetooth-speaker",
+    "sku": "ARQ-B00GUTY132",
+    "description": "Contains two internal 5W speakers and a Built-in microphone for hands-free calls - Dimensions: 10.2 x 2.9 x 3.1 inches. Connects to any Bluetooth-enabled device from up to 30 feet (10 meters) away or by 3.5mm stereo cable (not included). Up to 4 hours of wireless play on a single charge.",
+    "price": "44.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/51/51beddfd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a301e44f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d76a8729.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/361ff586.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f678bb1.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPhone 6",
+    "slug": "iphone-6",
+    "sku": "SMA-APP-IPH-122",
+    "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+    "price": "299.99",
+    "stock": 60,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Pull-Up and Exercise Bar",
+    "slug": "amazon-basics-pull-up-and-exercise-bar",
+    "sku": "ARQ-B00R3N0782",
+    "description": "Versatile pull-up and exercise bar for doorframe or floor. Ideal for pull-ups, chin-ups, push-ups, dips, crunches, and more. Adjusts to fit most doorframes from 24 to 32 inches wide.",
+    "price": "29.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fe/fe54eb13.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28f5c607.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67a689d9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25a292eb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f5d318b.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Lenovo Yoga 920",
+    "slug": "lenovo-yoga-920",
+    "sku": "LAP-LEN-LEN-081",
+    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+    "price": "1099.99",
+    "stock": 40,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/2.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/3.webp"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Mesh Eight-Tier Desk Sorter",
+    "slug": "amazon-basics-mesh-eight-tier-desk-sorter",
+    "sku": "ARQ-B07P9P8LZ6",
+    "description": "8-slot inclined file sorter helps keep home, office, or school areas clutter-free. Ideal for storing and organizing important files, folders, envelopes, mail, and more. Made of durable steel wire with a mesh design for industrial style.",
+    "price": "22.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7f41d52.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8a95db4a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5f/5fcbcafb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/30/30f38730.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1d487c70.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Dolce Shine Eau de Parfum",
+    "slug": "dolce-shine-eau-de-parfum",
+    "sku": "FRA-DOL-DOL-009",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "price": "69.99",
+    "stock": 4,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Men Check Shirt",
+    "slug": "men-check-shirt",
+    "sku": "MEN-URB-CHE-087",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "price": "27.99",
+    "stock": 95,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Wooden Bathroom Sink With Mirror",
+    "slug": "wooden-bathroom-sink-with-mirror",
+    "sku": "FUR-BAT-WOO-015",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+    "price": "799.99",
+    "stock": 7,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/2.webp",
+      "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Outdoor Waterproof Bluetooth Speaker, Blue",
+    "slug": "amazon-basics-outdoor-waterproof-bluetooth-speaker-blue",
+    "sku": "ARQ-B081HD9TRN",
+    "description": "A portable 5W Bluetooth speaker with IPX5 water resistance, ready for the garden, beach or poolside.",
+    "price": "29.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/39/395ab55e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/256b43e8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/ce0d17f1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/9390e929.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/778d0f0c.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPhone 13 Pro",
+    "slug": "iphone-13-pro",
+    "sku": "SMA-APP-IPH-123",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "price": "1099.99",
+    "stock": 56,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Eono Ab Wheel Roller Trainer",
+    "slug": "eono-ab-wheel-roller-trainer",
+    "sku": "ARQ-B07W7QWQ3H",
+    "description": "A double-wheel ab roller with a knee mat for training the core, arms, back and shoulders at home.",
+    "price": "21.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0d82cb87.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/00/00d57f0d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/35a15abc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5e1406ff.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1fa82db1.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "New DELL XPS 13 9300 Laptop",
+    "slug": "new-dell-xps-13-9300-laptop",
+    "sku": "LAP-DEL-DEL-082",
+    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+    "price": "1499.99",
+    "stock": 74,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/2.webp",
+      "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/3.webp"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Instax Mini Photo Album, Ice Blue",
+    "slug": "amazon-basics-instax-mini-photo-album-ice-blue",
+    "sku": "ARQ-B07MRTC9GX",
+    "description": "Handheld photo album for storing and displaying Instax Mini instant photos. Holds up to 108 Instax photos; fits 1.8 inch x 2.4 inch photos; displays 3 photos per clear plastic sleeve (double sided). Protected, padded polyurethane construction; case dimensions measure 4.5 x 1 x 7.5 inches.",
+    "price": "9.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0d51371f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57f598d0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/41c47162.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b83f8d33.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6d97ff6.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Gucci Bloom Eau de Parfum",
+    "slug": "gucci-bloom-eau-de-parfum",
+    "sku": "FRA-GUC-GUC-010",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "price": "79.99",
+    "stock": 91,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/2.webp",
+      "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Nike Air Jordan 1 Red And Black",
+    "slug": "nike-air-jordan-1-red-and-black",
+    "sku": "MEN-NIK-NIK-088",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "price": "149.99",
+    "stock": 7,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Decoration Swing",
+    "slug": "decoration-swing",
+    "sku": "HOM-BRD-DEC-043",
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "price": "59.99",
+    "stock": 47,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Party Speaker with Lights and Radio",
+    "slug": "amazon-basics-party-speaker-with-lights-and-radio",
+    "sku": "ARQ-B07MRHF9GP",
+    "description": "Wireless 40W portable speaker system with bass boost switch and FM radio. USB port for playback and device charging; 3.5mm input for wired connectivity. Bluetooth compatible.",
+    "price": "89.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5b/5b45ec51.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/434e7472.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28ca9464.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f9/f931b54c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/13881c95.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPhone X",
+    "slug": "iphone-x",
+    "sku": "SMA-APP-IPH-124",
+    "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+    "price": "899.99",
+    "stock": 37,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Rotating Push-Up Handles",
+    "slug": "amazon-basics-rotating-push-up-handles",
+    "sku": "ARQ-B07VY853GT",
+    "description": "Pushup handles with rotating base offer an extra level of challenge to ordinary pushups; helps build muscle strength for arms, shoulders, back, chest, and abs. Handles rotate slightly during the pushup exercise, increasing the range of motion for more effective results. Detachable rotating base-use the pushup handles on their own for a stable non-rotating option.",
+    "price": "17.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9d0c908.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be807f3a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b1384bf5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618e6476.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Wireless Keyboard with Touchpad",
+    "slug": "amazon-basics-wireless-keyboard-with-touchpad",
+    "sku": "ARQ-B07CM5NZRC",
+    "description": "All-in-one wireless (non-bluetooth) keyboard with touchpad for easily navigating your smart TV-connected PC. Slim design works well in the living room; 10-meter (33-foot) wireless range promotes a reliable connection even in larger rooms. Keyboard with familiar US layout (QWERTY) and handy media keys; large integrated touchpad—use 2 fingers to scroll up/down or left/right and pinch out to zoom in or pinch in to zoom out.",
+    "price": "29.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a1fdad5e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34638ec0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12364616.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/410513b1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b7f83b4e.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Rustic Ambrose Leather Portfolio",
+    "slug": "rustic-ambrose-leather-portfolio",
+    "sku": "ARQ-B08DJ5RGYQ",
+    "description": "A handmade genuine leather portfolio with a notepad holder and interior pockets for documents and cards.",
+    "price": "49.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57e32e0d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7fb00eb0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07047c66.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d6/d691e26c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/87d4b9e5.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Attitude Super Leaves Hand Soap",
+    "slug": "attitude-super-leaves-hand-soap",
+    "sku": "SKI-ATT-ATT-118",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "price": "8.99",
+    "stock": 94,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Nike Baseball Cleats",
+    "slug": "nike-baseball-cleats",
+    "sku": "MEN-NIK-NIK-089",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "price": "79.99",
+    "stock": 12,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "House Showpiece Plant",
+    "slug": "house-showpiece-plant",
+    "sku": "HOM-BRD-HOU-045",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "price": "39.99",
+    "stock": 28,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/3.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Bluetooth Audio Receiver",
+    "slug": "amazon-basics-bluetooth-audio-receiver",
+    "sku": "ARQ-B00JJRLYNC",
+    "description": "Make sure this fits by entering your model number. Play music on your speaker system wirelessly from almost any Bluetooth-enabled device. Receives music from up to 30 feet (10 meters) away so you don't need to dock your Bluetooth device.",
+    "price": "21.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/1000681d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/ea7a8e0f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/9410f9b9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db26cad0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45b59011.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Oppo A57",
+    "slug": "oppo-a57",
+    "sku": "SMA-OPP-OPP-125",
+    "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+    "price": "249.99",
+    "stock": 19,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Solimo Neoprene Dumbbells, Set of 2, Light Green",
+    "slug": "solimo-neoprene-dumbbells-set-of-2-light-green",
+    "sku": "ARQ-B07GKB69HD",
+    "description": "Set of 2 dumbbells for strength & resistance training. Easy-grip neoprene coating for a secure hold. Printed weight number on each end cap and color-coded for quick identification.",
+    "price": "14.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/079c8eec.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8e/8eecd070.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f6f501d4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2f/2f2cedc6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d18c220.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Premium Single Monitor Arm",
+    "slug": "amazon-basics-premium-single-monitor-arm",
+    "sku": "ARQ-B07QNY2G4T",
+    "description": "Premium single-arm monitor stand frees up desktop space; adjustable for ergonomic screen viewing. Adjusts easily; arm extends and retracts; tilts 70° back to 5° forward for a comfortable reading angle; rotates between landscape mode and portrait mode. Works with almost any LCD monitor measuring 32 inches or smaller; built to hold a monitor up to 25 pounds.",
+    "price": "99.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/59/59da33f5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/96a26227.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/746e0609.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/959d8f00.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/43c2523f.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Daily & Monthly Desk File Sorter",
+    "slug": "amazon-basics-daily-monthly-desk-file-sorter",
+    "sku": "ARQ-B086PTX48P",
+    "description": "A letter-size desk file for sorting papers by day or by month, so bills and documents stay easy to find.",
+    "price": "18.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3c/3c3db400.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2f/2fddd3db.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c26b30fd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/61bfea31.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1d397ee0.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Olay Ultra Moisture Shea Butter Body Wash",
+    "slug": "olay-ultra-moisture-shea-butter-body-wash",
+    "sku": "SKI-OLA-OLA-119",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "price": "12.99",
+    "stock": 34,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Puma Future Rider Trainers",
+    "slug": "puma-future-rider-trainers",
+    "sku": "MEN-PUM-PUM-090",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "price": "89.99",
+    "stock": 90,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Plant Pot",
+    "slug": "plant-pot",
+    "sku": "HOM-BRD-PLA-046",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "price": "14.99",
+    "stock": 59,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/2.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/3.webp",
+      "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/4.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics On-Ear Headphones",
+    "slug": "amazon-basics-on-ear-headphones",
+    "sku": "ARQ-B00Q3OHI4I",
+    "description": "On-ear headphones sit comfortably on your ears and minimize external sounds. 110 decibels (dB) and 15 Hz to 22 kHz frequency range delivers punch bass and clean treble sounds. 1000 mW max input level; 16 ohm impedance allows powerful and efficient conductance.",
+    "price": "16.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/edad54b0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0513ff8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/71/713be2c9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a3e0910.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/86c924f0.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Oppo F19 Pro Plus",
+    "slug": "oppo-f19-pro-plus",
+    "sku": "SMA-OPP-OPP-126",
+    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+    "price": "399.99",
+    "stock": 78,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "UMI Adjustable Speed Jump Rope",
+    "slug": "umi-adjustable-speed-jump-rope",
+    "sku": "ARQ-B07DD8T3MM",
+    "description": "SUPER SPEED: This jump rope is not only fast but also creates a very stable rope swing so you can easily recover from inaccurate swings. HIGH QUALITY: Our UMI steel wire is PVC coated to be durable and smooth spinning, be careful not to whip yourself when using it. ADJUSTABLE CABLE: Easy to fix the length, with 3m/10 feet long cable to accommodate jumpers up to 7 foot tall.",
+    "price": "11.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6ba3faa.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cd73d583.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e21374cf.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/8995d375.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Dual-Fan Laptop Cooling Pad",
+    "slug": "amazon-basics-dual-fan-laptop-cooling-pad",
+    "sku": "ARQ-B0044BBPGE",
+    "description": "A cooling pad with two fans that supports laptops up to 17 inches and helps keep them cool during long sessions.",
+    "price": "24.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3f5bf5da.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7fa6735f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a3e82d59.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/9541610e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5c905d66.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Mechanical Pencils with Metal Clip, 12-Pack",
+    "slug": "amazon-basics-mechanical-pencils-with-metal-clip-12-pack",
+    "sku": "ARQ-B086R97RYT",
+    "description": "Always sharp: with a simple click-down press of the rubber (top end of the pencil), a measured amount of lead advances – no sharpening needed. #2 lead: the strong smudge-resistant lead creates clean marks, erases thoroughly and allows for smooth writing and drawing; perfect for standardised tests. Fine point (0.5 mm): fine-point lead creates thin, narrow lines and offers more detailed accuracy.",
+    "price": "9.49",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45e6f11e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e6e57de.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3f081973.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fd660192.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fcf89c00.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Vaseline Men Body and Face Lotion",
+    "slug": "vaseline-men-body-and-face-lotion",
+    "sku": "SKI-VAS-VAS-120",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "price": "9.99",
+    "stock": 95,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/2.webp",
+      "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Sports Sneakers, Off White & Red",
+    "slug": "sports-sneakers-off-white-red",
+    "sku": "MEN-OFF-SPO-091",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "price": "119.99",
+    "stock": 17,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Boxed Blender",
+    "slug": "boxed-blender",
+    "sku": "KIT-BRD-BOX-051",
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "price": "39.99",
+    "stock": 9,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/2.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/3.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/4.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Lightweight On-Ear Wired Headphones",
+    "slug": "amazon-basics-lightweight-on-ear-wired-headphones",
+    "sku": "ARQ-B07K8XPS7J",
+    "description": "Lightweight wired on-ear headphones with cushioned ear pads for music, calls and study.",
+    "price": "12.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7fb68045.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7fa89609.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/11a6fc70.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c0fc47a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/90/9014b85d.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Oppo K1",
+    "slug": "oppo-k1",
+    "sku": "SMA-OPP-OPP-127",
+    "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+    "price": "299.99",
+    "stock": 55,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/3.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/4.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Solimo Yoga Foam Roller, Green",
+    "slug": "solimo-yoga-foam-roller-green",
+    "sku": "ARQ-B07GKFT4W4",
+    "description": "Sturdy foam roller ideal for your daily exercises. Suitable for use during yoga, pilates or for massaging muscles. Made of ABS keeping the frame sturdy and durable, and EVA foam giving the roller optimum softness.",
+    "price": "19.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d9e020a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7fccd0db.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fb/fbb56158.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6ca285ca.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Dual LCD Monitor Stand",
+    "slug": "amazon-basics-dual-lcd-monitor-stand",
+    "sku": "ARQ-B076B2BC19",
+    "description": "Free-standing dual LCD monitor stand fits most screens 13 to 27 inches and up to 17.6 pounds (per arm); fits any desk (no clamp or perforations needed). Compatible with most monitors using VESA 75x75mm or 100x100 mm backside mounting holes; detachable VESA plates ensure simple setup. Arms extend and retract; adjustable screen tilt from -15 to +85 degrees; 360-degree rotation (for landscape and portrait mode).",
+    "price": "54.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/30/3063d26d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b176ff4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5934d65.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc7ac889.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/2087671b.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Crayons, 24 Assorted Colors, 2-Pack",
+    "slug": "amazon-basics-crayons-24-assorted-colors-2-pack",
+    "sku": "ARQ-B087RMY47S",
+    "description": "Two packs of 24 crayons in assorted colors for school, home and craft projects.",
+    "price": "5.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d30a0c8c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8f04f71.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08e6ad2f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32b7b614.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d5323d19.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Solimo Gentle Skin Cleanser",
+    "slug": "solimo-gentle-skin-cleanser",
+    "sku": "ARQ-B079PP759K",
+    "description": "One 8-fluid ounce pump bottle of gentle, fragrance free skin cleanser. Creamy, low-lathering formula allows gentle yet thorough cleansing for all skin types. If you like Cetaphil Daily Facial Cleanser, we invite you to try Solimo Gentle Skin Cleanser.",
+    "price": "8.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bdf4fe77.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be6aaea9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97051e18.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/02/02f1d896.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e250951.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Sports Sneakers, Off White Red Low",
+    "slug": "sports-sneakers-off-white-red-low",
+    "sku": "MEN-OFF-SPO-092",
+    "description": "Another variant of the Sports Sneakers in Off White Red, featuring a unique design. These sneakers offer style and comfort for casual occasions.",
+    "price": "109.99",
+    "stock": 62,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/3.webp",
+      "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Electric Stove",
+    "slug": "electric-stove",
+    "sku": "KIT-BRD-ELE-056",
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+    "price": "49.99",
+    "stock": 21,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/2.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/3.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/4.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Bluetooth Neckband Headphones",
+    "slug": "amazon-basics-bluetooth-neckband-headphones",
+    "sku": "ARQ-B07Q1D4GQL",
+    "description": "Bluetooth neckband with built-in ear buds and microphone. Answer calls, listen to music, podcasts, and more, hands-free. Lightweight design that sits comfortably around your neck.",
+    "price": "24.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d6/d68b68d5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34e8b0e1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9bfbed56.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d3806790.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/03/031a0e2c.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Realme C35",
+    "slug": "realme-c35",
+    "sku": "SMA-REA-REA-128",
+    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+    "price": "149.99",
+    "stock": 48,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Solimo Hand-Stitched Football with Pump",
+    "slug": "solimo-hand-stitched-football-with-pump",
+    "sku": "ARQ-B082L94XKB",
+    "description": "Made from high-quality materials. Easy to maintain. For more details, please refer to the product pack.",
+    "price": "24.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28ff5e72.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6cf64e2.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09416534.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a4e564d0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/ca11cd38.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Vertical Ergonomic Wireless Mouse",
+    "slug": "amazon-basics-vertical-ergonomic-wireless-mouse",
+    "sku": "ARQ-B07M7VZ957",
+    "description": "2.4 ghz wireless connectivity. Works on all surfaces, including glass. Ergonomic design for enhanced arm and hand comfort.",
+    "price": "27.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/52/524ddfe0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56e4f07e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/0191ad95.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/19590e75.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4a/4abfc82c.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Mechanical Drafting Pencil",
+    "slug": "amazon-basics-mechanical-drafting-pencil",
+    "sku": "ARQ-B07Y87SKNV",
+    "description": "A mechanical pencil made for drafting, technical drawing and precise everyday writing.",
+    "price": "7.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/91/91327ef9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/dec5f978.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f5c28b65.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b6c4487d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c1f010d.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Belei Hydrating Hyaluronic Acid Serum",
+    "slug": "belei-hydrating-hyaluronic-acid-serum",
+    "sku": "ARQ-B07HXNGWHR",
+    "description": "Created for all skin types. Formulated without parabens, fragrance, sulfates, phthalates. Dermatologist tested. Formula not tested on animals.",
+    "price": "24.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/54/5434eb80.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/69/6956d383.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa392892.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/428e3dc4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8fd5f7f0.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Brown Leather Belt Watch",
+    "slug": "brown-leather-belt-watch",
+    "sku": "MEN-FAS-BRO-093",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "price": "89.99",
+    "stock": 32,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Microwave Oven",
+    "slug": "microwave-oven",
+    "sku": "KIT-BRD-MIC-066",
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+    "price": "89.99",
+    "stock": 59,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/2.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/3.webp",
+      "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/4.webp"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Gaming Headset with Microphone",
+    "slug": "amazon-basics-gaming-headset-with-microphone",
+    "sku": "ARQ-B073PVWNDD",
+    "description": "Red 2-way communication headset for gaming. Compatible with PC, Nintendo Switch, Xbox, PS4 and more. Works with devices that include a 3.5mm jack.",
+    "price": "29.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c65bf0d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a980c38b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a276f08.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a49af296.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e5/e5e62668.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Realme X",
+    "slug": "realme-x",
+    "sku": "SMA-REA-REA-129",
+    "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+    "price": "299.99",
+    "stock": 12,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-x/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-x/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Extra Thick Yoga Mat with Strap",
+    "slug": "amazon-basics-extra-thick-yoga-mat-with-strap",
+    "sku": "ARQ-B01LP0V4JY",
+    "description": "Exercise mat for yoga, pilates, and other workout routines. Textured surface for enhanced traction. 1/2-inch, extra-thick yoga mat for comfortable, cushioning support.",
+    "price": "22.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e7/e77453e8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2c/2c53fc21.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/afb99c03.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d60fec3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8f5eebd.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Slim Bluetooth Mouse, Black",
+    "slug": "amazon-basics-slim-bluetooth-mouse-black",
+    "sku": "ARQ-B07BMXDJFX",
+    "description": "Bluetooth mouse connects wirelessly to any Bluetooth-enabled PC or Windows 8 tablet (no cumbersome cable or USB receiver). High-sensitivity sensor (up to 1600 dpi) for responsive performance and optimal control. Ambidextrous design ensures a comfortable hold in left or right hand; solid Black color.",
+    "price": "16.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c2c31f66.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3f0ac817.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cbd5a924.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/54/54739ef3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4a32dd8.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Retractable Gel Ink Pens, 12-Pack",
+    "slug": "amazon-basics-retractable-gel-ink-pens-12-pack",
+    "sku": "ARQ-B0756H8HMV",
+    "description": "12-pack of gel ink pens pre-filled with black ink; ideal for everyday general-purpose writing. Premium quick-dry ink provides smooth, smear-proof results. Fine-point writing tip with 0.7mm thickness.",
+    "price": "10.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d563adc6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fdd17761.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/eb82fb1c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6423b42.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a572f5ec.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Solimo Daily Facial Moisturizer SPF 15",
+    "slug": "solimo-daily-facial-moisturizer-spf-15",
+    "sku": "ARQ-B079PGJY1Y",
+    "description": "One 4.8-fluid ounce bottle of daily face moisturizer with SPF 15 sunscreen. Not tested on animals. Made in the U.S.A. with U.S. and foreign components.",
+    "price": "9.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d3cfb581.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/20533b83.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9be8e28e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bb1c4e6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/53/531171ec.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Longines Master Collection",
+    "slug": "longines-master-collection",
+    "sku": "MEN-LON-LON-094",
+    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+    "price": "1499.99",
+    "stock": 100,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics Enameled Cast Iron Dutch Oven, Red",
+    "slug": "amazon-basics-enameled-cast-iron-dutch-oven-red",
+    "sku": "ARQ-B073Q9VDCS",
+    "description": "Red 4.5-quart enameled cast-iron Dutch oven for baking, broiling, braising, roasting, and more. Made of heavy-duty cast iron for thorough, even heating and optimal cooking performance. Enamel finish won’t react to food, pot can be used to marinate, cook, and store food.",
+    "price": "49.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b08f8d1e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1ba381d1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b7b84f7e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1a/1ab6fb3c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/792afa2e.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Volume Limited Kids Headphones",
+    "slug": "amazon-basics-volume-limited-kids-headphones",
+    "sku": "ARQ-B00ZS8GWUG",
+    "description": "Lovely and colorful design with light weight for kids use.Connectivity Technology: Wired. Comfort cushion pad. Volume-limiting methodology based on EN standard.",
+    "price": "15.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7af77a26.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4afecfe.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/9415dea6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dc/dc308a37.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2abd404d.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Realme XT",
+    "slug": "realme-xt",
+    "sku": "SMA-REA-REA-130",
+    "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+    "price": "349.99",
+    "stock": 80,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Yoga & Exercise Mat, Green",
+    "slug": "amazon-basics-yoga-exercise-mat-green",
+    "sku": "ARQ-B071VF2MV6",
+    "description": "Green exercise mat for yoga, pilates, and other workout routines. Textured non-slip surface for enhanced traction. 1/4-inch thickness for comfortable, cushioning support.",
+    "price": "18.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d8e18ca6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b3/b36e83d8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/eb13617c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/65e00718.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/6174eb99.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Compact Ergonomic Wireless Mouse, Purple",
+    "slug": "amazon-basics-compact-ergonomic-wireless-mouse-purple",
+    "sku": "ARQ-B0787D6SGT",
+    "description": "Compact wireless mouse allows for smooth, speedy navigating through large documents and web pages thanks to its forward/back thumb buttons and fast-scrolling, clickable wheel. 2.4 GHz wireless connection with a 33-foot range; uses AES-128 encryption for added security; this mouse uses a small USB receiver that can stay plugged into your computer without obstructing other ports. Optical sensor works on most surfaces; ergonomic profile fits perfectly in the palm of the hand, ensuring comfortable use.",
+    "price": "14.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9d01da8a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/0791d5ee.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/20e6ec0b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf68bd6d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b41e337d.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Soft Core Colored Pencils, 24-Count",
+    "slug": "amazon-basics-soft-core-colored-pencils-24-count",
+    "sku": "ARQ-B07D93R5HV",
+    "description": "Explore your creativity with a wide variety of colors. Contains artist-quality soft lead for rich pigment and smooth application. Includes a tin storage case with a built-in tray to keep pencils organized and protected.",
+    "price": "11.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a7d2c900.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9ce3d15e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/8113de8f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/00/008a8f42.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf49c72b.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "365 by Whole Foods Market Grapeseed Oil, 4 fl oz",
+    "slug": "365-by-whole-foods-market-grapeseed-oil-4-fl-oz",
+    "sku": "ARQ-B078HZK273",
+    "description": "A light 4 fl oz grapeseed oil for skin and hair care.",
+    "price": "6.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c8d3f35.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/37/373c2259.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/77e17ef1.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Rolex Cellini Date Black Dial",
+    "slug": "rolex-cellini-date-black-dial",
+    "sku": "MEN-ROL-ROL-095",
+    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+    "price": "8999.99",
+    "stock": 40,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics Oval Cast Iron Dutch Oven, Deep Grey",
+    "slug": "amazon-basics-oval-cast-iron-dutch-oven-deep-grey",
+    "sku": "ARQ-B07VGGLDYN",
+    "description": "A 6.3-quart oval Dutch oven in enameled cast iron for roasting, braising and slow cooking.",
+    "price": "69.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b6397f24.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/96bc0cce.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e1/e163a127.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/61debb0a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee4a8c3c.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics In-Ear Headphones with Mic, Green",
+    "slug": "amazon-basics-in-ear-headphones-with-mic-green",
+    "sku": "ARQ-B075QMLS5J",
+    "description": "Green headphones with comfortable in-ear design and 3.5mm gold-plated plug. Built-in microphone with controller (answer or hang up calls; pause or skip tracks). Compatible with any device with a 3.5mm jack, including Android and IOS smartphones; devices without a 3.5mm jack, like the iPhone 7, 8, 10, and Pixel 2, require an adapter.",
+    "price": "9.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8b5173b4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01e3e634.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a2e541a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d2fb13ef.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af42a06b.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Samsung Galaxy S7",
+    "slug": "samsung-galaxy-s7",
+    "sku": "SMA-SAM-SAM-131",
+    "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+    "price": "299.99",
+    "stock": 67,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics TPE & Suede Yoga Mat",
+    "slug": "amazon-basics-tpe-suede-yoga-mat",
+    "sku": "ARQ-B07RCM98VG",
+    "description": "Premium yoga mat for at-home yoga practice or in-studio classes. Also useful for Pilates, stretching, meditation, and other strengthening, toning, or restorative floor exercises. Made of durable TPE and suede for flexibility and reliable strength.",
+    "price": "29.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2869f6f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/ef778a76.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/06/065cf19d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2f43a02.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Braided Nylon USB-C 3.1 Cable",
+    "slug": "amazon-basics-braided-nylon-usb-c-3-1-cable",
+    "sku": "ARQ-B07VJH2GRL",
+    "description": "A USB-C to USB-C 3.1 Gen 2 cable with a double-braided nylon jacket for everyday charging and data transfer.",
+    "price": "12.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/995ab053.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be7f374d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/60/60c15352.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a4d268d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8ff23c88.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Refillable Fountain Pen, Fine Point",
+    "slug": "amazon-basics-refillable-fountain-pen-fine-point",
+    "sku": "ARQ-B07SM9CSWT",
+    "description": "Refillable fountain pen combines a premium feel with smooth results for a luxurious writing experience. Water/dye-based black ink is refillable; comes with 1 ink cartridge and 2 refills. Black brass-metal barrel provides a comfortable hold and ultimate control; metal clip for attaching to a notebook or pocket.",
+    "price": "12.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f02ff22d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec0ef9c7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/096f80e4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/ce43d9ca.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/81a6f434.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Solimo Hand Creams Collection",
+    "slug": "solimo-hand-creams-collection",
+    "sku": "ARQ-B07ZPGLQN5",
+    "description": "Pack size: 3 x 30 ml (1 x Argan, 1 x Vanilla, 1 x Cotton Flower). The gift sets contains three replenishing hand creams. Moisturises and helps protects the natural level of hydration of the hands.",
+    "price": "15.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/4783b684.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/cab8fdea.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b3/b36ef6b7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd1f9992.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04580f3a.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Rolex Cellini Moonphase",
+    "slug": "rolex-cellini-moonphase",
+    "sku": "MEN-ROL-ROL-096",
+    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+    "price": "12999.99",
+    "stock": 36,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics Enameled Covered Casserole Skillet, Blue",
+    "slug": "amazon-basics-enameled-covered-casserole-skillet-blue",
+    "sku": "ARQ-B07B4Y45M8",
+    "description": "Casserole cast iron skillet in blue with loop side handles for easy transport; oven safe to 400 degree Fahrenheit. Cast iron for even heat distribution and retention; Enamel doesn't have non-stick function. Always use hot-pads, oven mitts, or potholders while moving or removing cast iron cookware on or from the stove or oven.",
+    "price": "46.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/6865e73b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a5829f68.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a3ba1761.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/7970ae26.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/783a136f.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics 70-Inch Pistol Grip Tripod with Bag",
+    "slug": "amazon-basics-70-inch-pistol-grip-tripod-with-bag",
+    "sku": "ARQ-B01LQX0P8Q",
+    "description": "Pistol grip tripod with adjustable-height aluminum legs and rubber feet with retractable metal spikes for outdoor use. Recommended max load weight is 11 lbs (5kg) for optimal performance. Extends from 34.4 inches to 72.6 inches.",
+    "price": "39.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/168c5c97.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a912e6c6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/1854e9ef.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26f97878.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6ebeca95.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Samsung Galaxy S8",
+    "slug": "samsung-galaxy-s8",
+    "sku": "SMA-SAM-SAM-132",
+    "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+    "price": "499.99",
+    "stock": 0,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics 8-Person Camping Tent",
+    "slug": "amazon-basics-8-person-camping-tent",
+    "sku": "ARQ-B01881TL3Y",
+    "description": "Family-size camping tent comfortably accommodates up to 8 campers. Raincover for added protection against rain. Cool-air port and variable venting system for adjusting the airflow as desired.",
+    "price": "139.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28f151cc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af3eded9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c2517a58.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/49135a9f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57cef6f1.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics USB 3.0 A to B Cable",
+    "slug": "amazon-basics-usb-3-0-a-to-b-cable",
+    "sku": "ARQ-B00LA9H1E8",
+    "description": "A USB 3.0 cable with A-Male and B-Male connectors for printers, external drives and other peripherals.",
+    "price": "7.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b75d7391.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2920f02.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fadfa684.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/ebd3cee3.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Low-Odor Dry Erase Markers, 8-Pack",
+    "slug": "amazon-basics-low-odor-dry-erase-markers-8-pack",
+    "sku": "ARQ-B07VWB92RB",
+    "description": "8-pack of black dry-erase markers. Low-odour DryGuard ink erases cleanly. Won't dry out if left uncapped for 2 days.",
+    "price": "7.49",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f4df4da.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/63dceb93.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6a499e7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/72d3fd28.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bb308e2.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "365 by Whole Foods Market Island Coconut Moisture Lotion",
+    "slug": "365-by-whole-foods-market-island-coconut-moisture-lotion",
+    "sku": "ARQ-B07WC2Q7D3",
+    "description": "Hypoallergenic, dermatologist-tested formula gently softens dry skin with shea butter, coconut oil, hemp seed oil and argan oil. Natural Fragrance. Non-greasy, Fast absorbing.",
+    "price": "7.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33611633.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/7562d089.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/69/6970bfd6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45f48e73.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8ebd218.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Rolex Datejust",
+    "slug": "rolex-datejust",
+    "sku": "MEN-ROL-ROL-097",
+    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+    "price": "10999.99",
+    "stock": 86,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Solimo 750-Watt Pop-up Toaster, White",
+    "slug": "solimo-750-watt-pop-up-toaster-white",
+    "sku": "ARQ-B071K5ZLL7",
+    "description": "2 slice 750 watt Pop-up Toaster. Toasting plates sized 12.4 cm X 10.5 cm which can accommodate most standard breads. 6 browning knob levels to customise the crispness of your toast.",
+    "price": "24.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/040de942.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/efc94868.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d8833f29.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e8e9f721.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f37e9f06.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Smartphone Mini Tripod",
+    "slug": "amazon-basics-smartphone-mini-tripod",
+    "sku": "ARQ-B07P8YG5D3",
+    "description": "Mini tripod for smartphones and point-and-shoot cameras including Compact System Cameras, mirror-less cameras, and small DSLRs. Width-adjustable mount compatible with smartphones; expands 2.2 - 3.3 inches. Place on a surface or table top to capture crystal clear, professional-looking images and video.",
+    "price": "12.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/def06ba5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/74319dc1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c2f9c1bb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/6404ab99.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07d80420.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Samsung Galaxy S10",
+    "slug": "samsung-galaxy-s10",
+    "sku": "SMA-SAM-SAM-133",
+    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+    "price": "699.99",
+    "stock": 19,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Envelope Sleeping Bag with Tote",
+    "slug": "amazon-basics-envelope-sleeping-bag-with-tote",
+    "sku": "ARQ-B079LD81KC",
+    "description": "Adult-size sleeping bag fits most people up to 5 feet 11 inches tall. envelope style (rectangular). For camping in medium temperatures (between 30 and 50 degrees F).",
+    "price": "34.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa824349.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/812d25a1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc6e6c11.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5c8562bc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c74eb65.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Mini DisplayPort to DisplayPort Cable",
+    "slug": "amazon-basics-mini-displayport-to-displayport-cable",
+    "sku": "ARQ-B07L3JZP9W",
+    "description": "Connects a Mini DisplayPort laptop or tablet to a DisplayPort monitor.",
+    "price": "10.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b94356a7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/420612bf.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/314dcc03.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c55bb789.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/450214cb.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Gear Classic Hardcover Notebook, Plain Black",
+    "slug": "amazon-gear-classic-hardcover-notebook-plain-black",
+    "sku": "ARQ-B01JHDEC0E",
+    "description": "Classic notebook with 240 squared pages (front and back) for notes, calculations, lists, musings, and more. Archival-quality pages made from acid-free paper-resists damage from light and air. Cardboard bound cover with rounded corners for a finished look.",
+    "price": "9.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1751966.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16fcb806.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ad/adc7b152.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0de0fcb5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a523ed9.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Whole Foods Market Triple Milled Soap, Coconut Vanilla",
+    "slug": "whole-foods-market-triple-milled-soap-coconut-vanilla",
+    "sku": "ARQ-B07KFZPDHQ",
+    "description": "A moisturizing coconut vanilla bar soap to take you to the tropics — no matter the time of year. Triple milled and made with 25% skin hydrating body butters, this is perfect for both lathering and shaving. No added Phthalates, Parabens, Sodium Lauryl or Laureth Sulfate. No animal ingredients.",
+    "price": "4.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc620288.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/258b2762.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/49f6ed7d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09541553.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1d99d88a.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Rolex Submariner Watch",
+    "slug": "rolex-submariner-watch",
+    "sku": "MEN-ROL-ROL-098",
+    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+    "price": "13999.99",
+    "stock": 55,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/2.webp",
+      "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics 6-Slice Digital Convection Toaster Oven",
+    "slug": "amazon-basics-6-slice-digital-convection-toaster-oven",
+    "sku": "ARQ-B0846BX9NG",
+    "description": "Multifunctional toaster oven that can convectional cook, roast, bake, and broil. Internal light and glass door allows you to monitor food as it cooks. Digital LED display and easy-to-use control panel; temperature range of 150-450 degrees F; 1500 watts.",
+    "price": "74.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/131bf3f3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/8982fec8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a12a98be.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fcc04149.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29d6744d.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics 67-Inch Monopod",
+    "slug": "amazon-basics-67-inch-monopod",
+    "sku": "ARQ-B00FAYL1YU",
+    "description": "Supports video cameras, still cameras, and scopes up to 6.6 lbs. 1/4-inch univeral thread mount. Four leg sections able to extend 67-inches.",
+    "price": "17.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c872b2e3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a4eef4b8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28bf4ea4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8aebdb6c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fd82d6ba.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Vivo S1",
+    "slug": "vivo-s1",
+    "sku": "SMA-VIV-VIV-134",
+    "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+    "price": "249.99",
+    "stock": 50,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Eono Double Sleeping Bag for Camping",
+    "slug": "eono-double-sleeping-bag-for-camping",
+    "sku": "ARQ-B07GYJ7D4H",
+    "description": "A roomy double sleeping bag, 87 x 59 inches, with a durable polyester shell for camping and hiking.",
+    "price": "59.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12010380.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e97ca237.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/166ef66e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8e/8e0890ca.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7b819441.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Laptop Backpack, Fits 17-Inch",
+    "slug": "amazon-basics-laptop-backpack-fits-17-inch",
+    "sku": "ARQ-B00EEBS9O0",
+    "description": "Large multi-compartment backpack with a padded sleeve for laptops. Holds up to 17\" notebook computer. Mesh water bottle pockets at side.",
+    "price": "34.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/88a28d74.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b35c5bc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e5af3c7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5e4b0397.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29f68f75.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Thank You Cards, Polka Dot and Stripe, 48 Pack",
+    "slug": "amazon-basics-thank-you-cards-polka-dot-and-stripe-48-pack",
+    "sku": "ARQ-B07RXW6YG9",
+    "description": "48 thank-you cards (+ 48 envelopes); ideal for personal or professional use. Assortment of 3 designs (16 cards + envelope per design); foil print; polka dot and stripe styles. Durable same-size white envelope fits the card snugly and closes with a water-activated adhesive seal.",
+    "price": "12.49",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d4/d40b069e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a926fb63.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c1c320a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98f5c708.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/37/37277bf0.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "Whole Foods Market Bath Bomb, Fizzing Coconut Milk",
+    "slug": "whole-foods-market-bath-bomb-fizzing-coconut-milk",
+    "sku": "ARQ-B074H5J94Q",
+    "description": "Brought to you by Whole Foods Market. Whole Foods Market premium body care. This item may have limited in-store availability.",
+    "price": "4.49",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6a/6a559835.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67087493.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/566bfbbc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9f/9f3e2655.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/1300a995.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Black Sunglasses",
+    "slug": "black-sunglasses",
+    "sku": "SUN-FAS-BLA-154",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "price": "29.99",
+    "stock": 60,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Commercial Electric Gooseneck Kettle",
+    "slug": "amazon-commercial-electric-gooseneck-kettle",
+    "sku": "ARQ-B087X76Z3W",
+    "description": "An electric kettle in black stainless steel with a gooseneck spout for controlled pour-over coffee and tea.",
+    "price": "59.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7e/7ee7d70a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c7/c77dfb9e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/ea673514.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fb/fb8a4269.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a0/a0864ee4.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Charging Dock for Switch Pro Controller",
+    "slug": "amazon-basics-charging-dock-for-switch-pro-controller",
+    "sku": "ARQ-B078N42KF3",
+    "description": "Charging dock for quickly and easily recharging a Nintendo Switch Pro Controller (not included). Fully recharges an empty controller in less than 4.5 hours for fast results. OCP, OVP, SCP protection for smart charging; LED indicator offers at-a-glance status update (red for charging; green for fully charged).",
+    "price": "18.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e8051626.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5e1354e5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c9/c998a96c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/2018d969.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/eeb873c5.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Vivo V9",
+    "slug": "vivo-v9",
+    "sku": "SMA-VIV-VIV-135",
+    "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+    "price": "299.99",
+    "stock": 82,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "UMI Ultralight Folding Camping Chair",
+    "slug": "umi-ultralight-folding-camping-chair",
+    "sku": "ARQ-B07HNJFGH4",
+    "description": "COMFORT: This is a ergonomic chair. High off the Ground. Deeper Seat makes you feel surrounded and very relaxed. Mesh Panels on the back and sides allow for increased airflow to keep you cool even in wet, hot environments. DURABLE AND STURDY: Seat fabric is windproof and waterproof, thick and durable. You will feel sturdy and safe sitting on it for the frame is made of high strength aluminum alloy.Includes TerraGrip Feet- the chair WON'T SINK IN SAND OR MUD. MULTI-FUNCTION POCKET DESIGN:There are total three pockets on the front side and on both sides, which can be equipped with water cup, mobile phone, iPad, etc. No need to worry about where things are placed.",
+    "price": "39.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2140dd12.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16da14cd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/ba21d762.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46874bc6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2c/2c114d86.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Laptop Case Sleeve",
+    "slug": "amazon-basics-laptop-case-sleeve",
+    "sku": "ARQ-B00DS4G2AW",
+    "description": "A slim zip-up sleeve that protects a laptop on its own or inside a larger bag.",
+    "price": "13.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/19d224c1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7f6932a9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/754f5284.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/27/2729ce49.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/41/4170556f.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Daily Planner and Journal",
+    "slug": "amazon-basics-daily-planner-and-journal",
+    "sku": "ARQ-B078GTTCCF",
+    "description": "Stay on task and organized with daily, weekly and monthly calendars. Features sturdy paper that can be written on with pencil, ink or permanent marker without bleeding. Improves peace of mind and personal organization.",
+    "price": "11.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3f42d3bc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff99ce8f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b379866.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9b23f2fe.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/335b3f27.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "365 by Whole Foods Market Herbal Mint Shampoo",
+    "slug": "365-by-whole-foods-market-herbal-mint-shampoo",
+    "sku": "ARQ-B074Y5GYKM",
+    "description": "What you put on your body does make a difference. Our shampoos are specially designed to be effective and delightful while also being gentle on you and on our world. Our products contain fragrances derived from essential oils and milder preservatives. With glycerin, panthenol, argan oil and coconut oil to cleanse without drying hair. No added Parabens, Sodium Lauryl or Laureth Sulfate.",
+    "price": "10.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33bb8f8d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9b/9b82e1f7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/73/737b3741.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/17868d74.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Classic Sunglasses",
+    "slug": "classic-sunglasses",
+    "sku": "SUN-FAS-CLA-155",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "price": "24.99",
+    "stock": 1,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Commercial Barista Espresso Machine with Grinder",
+    "slug": "amazon-commercial-barista-espresso-machine-with-grinder",
+    "sku": "ARQ-B087X5M5LJ",
+    "description": "58mm commercial brewing system/espresso machine ideal for beverage service and restaurant settings. PID intelligent temperature control for accuracy and stability; funnel temperature can be adjusted in the range of ±2 celsius degrees. Integrated conical burr grinding system with 30 grind settings for different beverage requirements and preferences.",
+    "price": "449.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/2546bade.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f6c664f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cf641302.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/92496994.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/6564180c.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Battery Charger with USB Port",
+    "slug": "amazon-basics-battery-charger-with-usb-port",
+    "sku": "ARQ-B00TS18AEA",
+    "description": "4-hour Ni-MH battery charger with USB charge port. Recharges 2 or 4 AA / AAA Ni-MH batteries at a time. Protects against wrong polarity charging and over charging.",
+    "price": "15.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8e/8e980a84.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fce8aca0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/3252bfaa.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8c55052c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4b0ae0e.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Vivo X21",
+    "slug": "vivo-x21",
+    "sku": "SMA-VIV-VIV-136",
+    "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+    "price": "499.99",
+    "stock": 7,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/2.webp",
+      "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/3.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Pillow Top Hammock, Grey and White",
+    "slug": "amazon-basics-pillow-top-hammock-grey-and-white",
+    "sku": "ARQ-B07D5KHSXL",
+    "description": "A grey and white hammock with a soft pillow-top surface for relaxing in the garden or on the patio.",
+    "price": "79.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ff32d5bb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f30d5d7e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/66/66608e4f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/afb8b271.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e9e4ac17.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics Magnetic Privacy Screen for MacBook Air",
+    "slug": "amazon-basics-magnetic-privacy-screen-for-macbook-air",
+    "sku": "ARQ-B081PJFSX7",
+    "description": "Privacy screen helps keep screen information safe from prying eyes; ideal when flying, commuting, or working in a cafe or other public space. Creates a restricted viewing angle of only 60 degrees, so facing the screen can see, but off to the side can only see a darkened screen. Reduces harsh blue light for less eye strain; protects against dust and scratches; easily attaches with magnetic snap-on design.",
+    "price": "32.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ff/ffdf19dd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a4/a499790d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3c/3c286a25.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25db41da.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/2310d7c6.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Bonded Leather Journals, 5-Pack",
+    "slug": "amazon-basics-bonded-leather-journals-5-pack",
+    "sku": "ARQ-B07YLV7DZ4",
+    "description": "5-pack of 87 x 139 mm bonded leather hardcover journals for note taking, journaling, to-do lists, and more. Rounded edge cardboard cover with printed art paper and bonded leather exterior; comes in a variety of colors. 80 blank lined sheets for writing.",
+    "price": "24.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/85/85ef9c43.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc50f14a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/93bf0aef.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f1e605e0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fce33771.jpg"
+    ]
+  },
+  {
+    "department": "beauty-personal-care",
+    "name": "365 by Whole Foods Market Frankincense Essential Oil in Jojoba",
+    "slug": "365-by-whole-foods-market-frankincense-essential-oil-in-jojoba",
+    "sku": "ARQ-B07PPV8PNH",
+    "description": "For aromatherapy and topical use. Ready to use, no further dilution necessary. Essential Oil. Centering formula. Premium body care.",
+    "price": "13.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b0fbec06.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/df/df510b4f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/635164ac.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Green and Black Glasses",
+    "slug": "green-and-black-glasses",
+    "sku": "SUN-FAS-GRE-156",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "price": "34.99",
+    "stock": 24,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Solimo Elan Coffee Maker, 600 ml",
+    "slug": "solimo-elan-coffee-maker-600-ml",
+    "sku": "ARQ-B07DFTS8C2",
+    "description": "Great to brew Black Coffee/Americano. Recommend to use more coffee to make South Indian Filter coffee. 600 ml carafe brews up to 4 cups of coffee at once within 30 seconds to 7 minutes (Depending on coffee quantity). Water level indicator, Illuminated power switch & elegant design.",
+    "price": "34.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a5227b4f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d0/d0b4aad0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9d612ef8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/83b40ca9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b85d04c7.jpg"
+    ]
+  },
+  {
+    "department": "electronics",
+    "name": "Amazon Basics Dual-Arm Full-Motion TV Mount",
+    "slug": "amazon-basics-dual-arm-full-motion-tv-mount",
+    "sku": "ARQ-B07MR4GRQP",
+    "description": "Full-motion, dual-arm wall mount for flat screen televisions sized 32 inches to 65 inches, Extends 3” to 16” from the wall (7.6cm – 40.6cm). Heavy-duty steel construction that holds up to 100 pounds. Tilts 6-10 degrees up and down; 180 degree right-left swivel capability.",
+    "price": "49.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/1700c4eb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/2917f749.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b5/b57b4658.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/76/761fb81a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/105b5081.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "iPad Mini 2021 Starlight",
+    "slug": "ipad-mini-2021-starlight",
+    "sku": "TAB-APP-IPA-159",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "price": "499.99",
+    "stock": 47,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/2.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/3.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/4.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Vinyl Coated Kettlebell",
+    "slug": "amazon-basics-vinyl-coated-kettlebell",
+    "sku": "ARQ-B07F1RGTRF",
+    "description": "Vinyl-coated iron kettlebell for fitness training. Available in a variety of weights from 10 to 60 pounds (4.5 KGS to 27.2 KGS). Comes in a variety of eye-catching colors specific to weight.",
+    "price": "19.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c41e16ac.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5b27126.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2b71615.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2bb7b88.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25a37992.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics AC Powered Multimedia Speakers",
+    "slug": "amazon-basics-ac-powered-multimedia-speakers",
+    "sku": "ARQ-B07DKFB5N5",
+    "description": "AC-powered (13W) wired multimedia speakers with dual 6.35 cm drivers per speaker for supreme stereo sound with notable deep bass. Turn the speakers on and adjust the volume using simple, easy-access controls (located on the front of the speakers); volume control includes On/Standby. Plug and play—simply plug in the power and insert 3.5 mm jack into your audio device; plugs directly into a wall outlet for maximum power.",
+    "price": "24.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c4d96e1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc44f591.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a57f5a5d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/37/37dc4c6b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5af48b51.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Dual Tip Brush Pens, 12-Pack",
+    "slug": "amazon-basics-dual-tip-brush-pens-12-pack",
+    "sku": "ARQ-B088GG6B91",
+    "description": "Flexible brush tip: use the resilient nylon brush tip to create thin, medium, or bold strokes, depending on the amount of pressure applied. Firm fine tip: use the sturdy bullet-shaped tip on the opposite end of the pen to create narrow lines; great for writing, embellishing, or drawing intricate designs. Blendable ink: the water-based odorless ink can be easily blended to create new colors; won’t bleed through to the other side of paper; tips self-clean after blending.",
+    "price": "13.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b29f5c3a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/76/763cbd45.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a3/a3769074.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b4f2f96.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/898938a4.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Party Glasses",
+    "slug": "party-glasses",
+    "sku": "SUN-FAS-PAR-157",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "price": "19.99",
+    "stock": 86,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics Multi-Speed Immersion Hand Blender",
+    "slug": "amazon-basics-multi-speed-immersion-hand-blender",
+    "sku": "ARQ-B07PYM538T",
+    "description": "Hand-held immersion blender for soups, smoothies, sauces and more. Froth, whip, and blend food and beverages quickly and easily. Compact, ergonomic design allows you to reach into cups, pots, pitchers, and bowls.",
+    "price": "29.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b676fd7c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34f4b7fd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/55c74b74.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/faea424d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/488d1a47.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Samsung Galaxy Tab S8 Plus Grey",
+    "slug": "samsung-galaxy-tab-s8-plus-grey",
+    "sku": "TAB-SAM-SAM-160",
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "price": "599.99",
+    "stock": 62,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/2.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/3.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/4.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Rubber Hex Dumbbell, 35 lb",
+    "slug": "amazon-basics-rubber-hex-dumbbell-35-lb",
+    "sku": "ARQ-B074DZHYS6",
+    "description": "Dumbbell for resistance training—great for arms, chest, back, core, and legs. Solid cast-iron core for reliable strength; will not bend or break after repeated use. Hexagon-shaped rubber-encased ends help prevent rolling and promote stay-in-place storage.",
+    "price": "49.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46f50147.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e929941a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8a6461ff.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d25a36ff.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618891ce.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics 4K HDMI 5x1 Switch",
+    "slug": "amazon-basics-4k-hdmi-5x1-switch",
+    "sku": "ARQ-B079L8VZ5R",
+    "description": "Connect up to 5 HDMI source components to a single HDMI input. Compatible with video game systems, media players, computers, televisions and more. Delivers vibrant 4k picture resolution.",
+    "price": "29.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2bcbc041.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcdf5e4b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8acf3e28.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/6814bcba.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Double-Ended Highlighters, 20-Pack",
+    "slug": "amazon-basics-double-ended-highlighters-20-pack",
+    "sku": "ARQ-B087TYRS7F",
+    "description": "A 20-pack of double-ended chisel-tip highlighters for study notes, books and documents.",
+    "price": "9.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/958272f4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/92303e10.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6ef4bd19.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f8f1c680.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f511ee2.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Everyday Sunglasses",
+    "slug": "everyday-sunglasses",
+    "sku": "SUN-FAS-SUN-158",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "price": "22.99",
+    "stock": 27,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/2.webp",
+      "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics 14-Piece Kitchen Knife Set",
+    "slug": "amazon-basics-14-piece-kitchen-knife-set",
+    "sku": "ARQ-B00R3Z49G6",
+    "description": "14-piece knife set includes: 1 Pine wood block, 1 pair of scissors, 11 knife( 8-inch chef's knife, 8-inch slicing knife, 8-inch bread knife, 5.5-inch utility knife, and 3.5-inch peeling knife). Also includes (6) 4.5-inch steak knives, kitchen shears, sharpener, and wood block. Superior high-carbon stainless-steel blades for precision results.",
+    "price": "34.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/eafd1d62.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/ca23fac6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f4f40db2.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4d814a9b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f53dfdd2.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Samsung Galaxy Tab White",
+    "slug": "samsung-galaxy-tab-white",
+    "sku": "TAB-SAM-SAM-161",
+    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+    "price": "349.99",
+    "stock": 92,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/2.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/3.webp",
+      "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/4.webp"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Medicine Ball with Handles, 12 lb",
+    "slug": "amazon-basics-medicine-ball-with-handles-12-lb",
+    "sku": "ARQ-B07SC9P7YF",
+    "description": "A 12 lb medicine ball with built-in handles for core, strength and rotation exercises.",
+    "price": "44.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d6/d6bac3ad.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/93da872c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/35b0642b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32305c8d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be3e44fb.jpg"
+    ]
+  },
+  {
+    "department": "computers-accessories",
+    "name": "Amazon Basics DisplayPort to DVI Adapter",
+    "slug": "amazon-basics-displayport-to-dvi-adapter",
+    "sku": "ARQ-B013PWJKQ4",
+    "description": "Adapter connects DisplayPort equipped computer/graphics card to a monitor or projector with DVI input; converts signal from DisplayPort to DVI (not bi-directional). Supports video resolutions up to 1920x1200 / 1080P (Full HD). Gold-plated, corrosion-resistant connectors for optimal signal transfer and long-lasting durability.",
+    "price": "11.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/82/8245e39e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a66dce09.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/0455512b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/508d6b23.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Dry Erase Presentation Easel",
+    "slug": "amazon-basics-dry-erase-presentation-easel",
+    "sku": "ARQ-B07K67RRXF",
+    "description": "Dry-erase presentation easel for presenting, teaching, advertising, drawing, score keeping, and more. Smooth, durable, melamine dry-erase writing surface; wipes clean easily. Durable MDF backing and stylish silver-colored aluminum frame.",
+    "price": "74.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/31a49f9c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/06/060759b9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/42/42bc9bc2.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1bed3b02.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12ea3c1f.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Blue Frock",
+    "slug": "blue-frock",
+    "sku": "TOP-BRD-BLU-162",
+    "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+    "price": "29.99",
+    "stock": 52,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/blue-frock/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics 3-Piece Bamboo Cutting Board Set",
+    "slug": "amazon-basics-3-piece-bamboo-cutting-board-set",
+    "sku": "ARQ-B01FGT3PRO",
+    "description": "3 rectangular-shaped bamboo cutting boards for versatile food prep; double as serving trays. Made of hard bamboo—a renewable resource, easier on knife blades, and more hygienic than plastic. Easy to clean: simply hand wash with soapy cold water, rinse thoroughly, and towel dry. Not suitable for dishwashers, do not soak as bamboo can absorb water.",
+    "price": "19.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e8b47497.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45331d07.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9eb8cd84.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2dbd5add.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e998be4e.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics Portable Power Bank, 6,700 mAh, Blue",
+    "slug": "amazon-basics-portable-power-bank-6-700-mah-blue",
+    "sku": "ARQ-B075XV4CFN",
+    "description": "Compact 6,700 mAh portable charger (powered with LG batteries); charges smartphones and other portable devices through the USB port; compatible with Apple and Android devices. Fully charges an Apple iPhone 8 twice before needing to be recharged; battery-level indicator with 4 LEDs; 4-hour recharging time for power bank (via 2A charger). UL-2056 certified; advanced safety features include overload protection, short-circuit protection, over-charge protection, over-discharge protection, over-voltage and under-voltage input protection, and input/output over-temperature protection.",
+    "price": "22.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6d0b253.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/0939932e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58006c06.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/124fdf27.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/551ddc88.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Composite Basketball, Official Size",
+    "slug": "amazon-basics-composite-basketball-official-size",
+    "sku": "ARQ-B07VL3NHMY",
+    "description": "Official size 7 basketball; measures 29.5 inches (75 cm) in circumference; ideal for male players age 12 and older. Durable PU composite cover provides reliable strength, a correct bounce, precise spinning, and long air retention. Suitable for indoor/outdoor use--great for hardwood or concrete courts.",
+    "price": "24.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fcde649c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/9760f558.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08d543af.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/2859036f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f0/f0e7c504.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics 3-in-1 Combo Board Set",
+    "slug": "amazon-basics-3-in-1-combo-board-set",
+    "sku": "ARQ-B07K6GRZSX",
+    "description": "Magnetic dry-erase/cork combination board for writing, planning, and displaying information. Durable coated-steel dry-erase writing surface wipes clean easily. Magnetic surface and cork bulletin-board section for convenient posting.",
+    "price": "39.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd152c75.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4db55e49.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6c6f4ee.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/474ba3e1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c7/c7d253ac.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Girl Summer Dress",
+    "slug": "girl-summer-dress",
+    "sku": "TOP-BRD-GIR-163",
+    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "price": "19.99",
+    "stock": 43,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Rivet Corwin 18-Piece Stoneware Dinnerware Set",
+    "slug": "rivet-corwin-18-piece-stoneware-dinnerware-set",
+    "sku": "ARQ-B07QGDW913",
+    "description": "Complete your dinnerware collection with this beautiful 18-piece set of 6 dinner plates, 6 salad plates, and 6 bowls. Made from 100% stoneware and finished with a unique reactive glaze, these dishes are ideal for both everyday use and special dinner parties. Made in Portugal, these dishes are 100% stoneware with a striking reactive glaze. Durable, easy to clean, and microwave safe.",
+    "price": "129.99",
+    "stock": 18,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e65cae9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd96dc9c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b5/b54aeed4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04cafbd1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bf0bdf29.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics Portable Power Bank, 3,000 mAh",
+    "slug": "amazon-basics-portable-power-bank-3-000-mah",
+    "sku": "ARQ-B00LRK8HJ8",
+    "description": "Portable battery pack with 3,000 mAh capacity. Powered using a lithium-ion polymer battery for reduced weight and increased safety. Plugs into Micro USB 2.0 and 3.0 ports to charge your smartphone (like a Samsung Galaxy S6 or Note5) or Bluetooth headset. Micro USB cable neatly stows when not in use. The 3,000 mAh battery power will charge a Samsung Galaxy S6 one complete charge and then again to nearly 20% before the power bank needs to be recharged.",
+    "price": "14.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1bf4c6ee.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/17ef9314.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af762ba0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/beec4baf.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a6418738.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Packable Hiking Day Pack",
+    "slug": "amazon-basics-packable-hiking-day-pack",
+    "sku": "ARQ-B01AIVT5M4",
+    "description": "Ultra-light packable daypack with 25-liter capacity and 2-way zipper for secure closure. Roomy main compartment, 1 front zipper pocket, internal zippered pocket, and 2 mesh side pockets. Adjustable breathable straps ensure a proper fit and comfortable all-day use.",
+    "price": "26.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e39ef2aa.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/df/df0446e4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2845610.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3e/3e18be08.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c5e2d14.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Stapler with 1000 Staples",
+    "slug": "amazon-basics-stapler-with-1000-staples",
+    "sku": "ARQ-B01F2RAV4U",
+    "description": "Stapler holds up to 200 staples and offers a 10-sheet stapling capacity. Can be opened for tacking info to a bulletin board; reverse the anvil for pinning documents. A great choice for shared workspaces.",
+    "price": "8.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e17e7e1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/47988089.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5e/5edb59c4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3b/3bf73294.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9f/9f037683.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Gray Dress",
+    "slug": "gray-dress",
+    "sku": "TOP-BRD-GRA-164",
+    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "price": "34.99",
+    "stock": 55,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/gray-dress/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics 45-Piece Bistro Flatware Set",
+    "slug": "amazon-basics-45-piece-bistro-flatware-set",
+    "sku": "ARQ-B07VG9F8R2",
+    "description": "45-piece stainless steel flatware set for everyday use or special occasions. Dishwasher-safe for easy cleaning. Bistro design with polished silver finish.",
+    "price": "54.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0fd144a1.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8bd3f3b9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b5/b52aebb4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/4929f36b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a0/a0e9e261.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics Braided USB-C to Lightning Cable",
+    "slug": "amazon-basics-braided-usb-c-to-lightning-cable",
+    "sku": "ARQ-B07XLCDFSV",
+    "description": "Fast Charge: When used with an 18W or higher USB-C Wall Charger with Power Delivery you can charge your iPhone to 50% battery in just 30 minutes - supported models include iPhone 8, 8 Plus, X, XS, XR, XS Max, 11, 11 Pro, 11 Pro Max, iPads, and more. Certified Chip: Apple MFi certified charging and syncing cable for your Apple devices with improved chipset to ensure full compatibility. High-Speed Data Transfer: Up to 480Mbps for transferring music, movies, and more in seconds.",
+    "price": "15.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9daa1eee.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/875b1264.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/681358e3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6b85ddd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/4691130b.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Sports Backpack, Red",
+    "slug": "amazon-basics-sports-backpack-red",
+    "sku": "ARQ-B07D811C4R",
+    "description": "Sports backpack features a main pocket with a soft-lined laptop sleeve. Small padded pocket for a cell phone or sunglasses; handy pocket with organizers. Small front pocket for keeping things separate; 2 side water-bottle holders; bottom pocket for shoes (not vented).",
+    "price": "29.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29ad806b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9e2ee20.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9e244a19.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f1e67218.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c55cc6fa.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics Effortless Heavy-Duty Stapler",
+    "slug": "amazon-basics-effortless-heavy-duty-stapler",
+    "sku": "ARQ-B086N8PPNQ",
+    "description": "Heavy-duty stapler for multi-paper stapling jobs. Can staple up to 120 sheets of standard weight paper at a time. Durable design for frequent use in fast-paced environments.",
+    "price": "29.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4d735fc4.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1fa80e81.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec082292.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0bc7d70.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d1/d1631e68.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Short Frock",
+    "slug": "short-frock",
+    "sku": "TOP-BRD-SHO-165",
+    "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+    "price": "24.99",
+    "stock": 22,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/short-frock/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Stone & Beam Hard-Anodized Fry Pan Set",
+    "slug": "stone-beam-hard-anodized-fry-pan-set",
+    "sku": "ARQ-B07BG61THW",
+    "description": "These cookware pieces will be your best friends in the kitchen. The hard-anodized aluminum exterior provides even heat distribution while being highly durable. The non-stick interior is easy to clean and requires less oil during cooking. 70% Aluminum; 30% Stainless Steel; PTFE non-stick coating. Even heat distribution; durable and easy to clean.",
+    "price": "64.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/52/52d010aa.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26cf0885.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/13745b49.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/88138f20.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/82/8206ef3f.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics Lightning to USB Cable, 2-Pack",
+    "slug": "amazon-basics-lightning-to-usb-cable-2-pack",
+    "sku": "ARQ-B0176XCD1W",
+    "description": "Apple MFi certified charging and syncing cable for your Apple devices. Apple MFi certification ensures complete charge and sync compatibility with iPhone 6s Plus / 6s / 6 Plus/ 6 / 5s / 5c / 5 / iPad Pro / iPad Air / iPad Air 2 / iPad mini / mini 2 / mini 4 / iPad 4th gen / iPod Touch 5th gen and iPod nano 7th gen. Connects to your iPhone, iPad, or iPod with Lightning Connector and charges/syncs by connecting the USB connector into your wall charger or computer.",
+    "price": "13.99",
+    "stock": 12,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/5679032b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ec7bb44e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67fcb597.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aad49172.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee1454f2.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Lightweight Sports Duffel",
+    "slug": "amazon-basics-lightweight-sports-duffel",
+    "sku": "ARQ-B07CTTQFBB",
+    "description": "A lightweight, durable duffel with a shoulder strap for the gym, weekends and overnight trips.",
+    "price": "27.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5cb3c9fb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d79bd00a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bfa5a31f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/34314d58.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5b/5bddb461.jpg"
+    ]
+  },
+  {
+    "department": "books-stationery",
+    "name": "Amazon Basics 3-Ring Binder, 4-Pack White",
+    "slug": "amazon-basics-3-ring-binder-4-pack-white",
+    "sku": "ARQ-B01BRGTWOA",
+    "description": "3-ring binder with round 1-inch rings that hold up to 175 sheets of paper, All binder size refer to ring size, not binder spine. Designed for light, everyday use; ideal for organizing projects, presentations, and more. Customized front/back cover and spine thanks to transparent plastic overlay.",
+    "price": "12.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04a5cfb8.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/55f37709.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7c/7c493ac9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/95e3d098.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ab/abc2067e.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Tartan Dress",
+    "slug": "tartan-dress",
+    "sku": "TOP-BRD-TAR-166",
+    "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+    "price": "39.99",
+    "stock": 73,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/2.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/3.webp",
+      "https://cdn.dummyjson.com/product-images/tops/tartan-dress/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Ravenna Home Radford Modern Accent Chair",
+    "slug": "ravenna-home-radford-modern-accent-chair",
+    "sku": "ARQ-B07F2X8K62",
+    "description": "An upholstered accent chair with modern curved arms and wooden legs for a living room or reading corner.",
+    "price": "229.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c413c58.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c42490c9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb182634.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/872395cb.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c7/c77b5fff.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics One-Port 12W USB Wall Charger",
+    "slug": "amazon-basics-one-port-12w-usb-wall-charger",
+    "sku": "ARQ-B01F2PW7FI",
+    "description": "A two-pack of 12-watt USB wall chargers with built-in device detection, for phones, tablets and other devices.",
+    "price": "9.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/03/03c7cd89.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/121fe8e7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/64eb2f2d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/8417156b.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics Insulated Steel Water Bottle, 20 oz",
+    "slug": "amazon-basics-insulated-steel-water-bottle-20-oz",
+    "sku": "ARQ-B07ZVK5GW1",
+    "description": "A 20-ounce insulated stainless steel bottle with a spout lid for the gym, office or commute.",
+    "price": "19.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8fad2cc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6c549ea3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bb/bb16b239.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e9b3b2c7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/12/12a96efb.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Blue Women's Handbag",
+    "slug": "blue-womens-handbag",
+    "sku": "WOM-FAS-BLU-172",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "price": "49.99",
+    "stock": 76,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Rivet Luxe Velvet Dining Chairs, Set of 2",
+    "slug": "rivet-luxe-velvet-dining-chairs-set-of-2",
+    "sku": "ARQ-B07QGWQM5D",
+    "description": "21\"W x 21.5\"D x 41\"H. Easy-care fabric on wood frame with metal legs. Soft, rounded edges on the seat and back.",
+    "price": "289.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/51/51119907.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/92e257b6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8abedddd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/49031210.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4c/4c5e5519.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics 98W Four-Port GaN Wall Charger",
+    "slug": "amazon-basics-98w-four-port-gan-wall-charger",
+    "sku": "ARQ-B087MDYP24",
+    "description": "A compact GaN wall charger with four ports, including two USB-C ports (60W and 18W), for laptops, tablets and phones.",
+    "price": "59.99",
+    "stock": 36,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/462f9217.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/43/4396e101.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e67efb48.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2f/2f0a8823.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0f/0f0948cc.jpg"
+    ]
+  },
+  {
+    "department": "sports-outdoors",
+    "name": "Amazon Basics 3-Piece Patio Rocking Bistro Set",
+    "slug": "amazon-basics-3-piece-patio-rocking-bistro-set",
+    "sku": "ARQ-B088T172S1",
+    "description": "3-piece outdoor furniture set; includes 2 rocking chairs and 1 side table with a tempered-glass top; ideal for a back deck, patio, or porch. Thick seat cushion and extra lumbar pillow for optimal sitting comfort; cushion covers can be removed for washing. Made of weather-resistant and UV-resistant PE wicker rattan with a weather-resistant, rust-resistant, powder-coated galvanized steel frame (black).",
+    "price": "159.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3dfa9118.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/29d38e9c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/92124c7c.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e47120ac.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e1/e14f54f2.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Heshe Women's Leather Bag",
+    "slug": "heshe-womens-leather-bag",
+    "sku": "WOM-HES-HES-173",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "price": "129.99",
+    "stock": 99,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Stone & Beam Calhoun Modern Sofa",
+    "slug": "stone-beam-calhoun-modern-sofa",
+    "sku": "ARQ-B07KXZJ3KP",
+    "description": "A modern fabric sofa with clean lines, deep cushions and plenty of room to stretch out.",
+    "price": "1199.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a72c55e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/78/785b8445.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c3855b15.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b2ffeb5b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/99/9998a438.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics 68W Two-Port GaN Wall Charger",
+    "slug": "amazon-basics-68w-two-port-gan-wall-charger",
+    "sku": "ARQ-B087MFDTL4",
+    "description": "A compact GaN wall charger with two USB-C ports (50W and 18W) for laptops, tablets and phones.",
+    "price": "42.99",
+    "stock": 3,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/20a931cf.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/50d2a497.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c52d34f9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/45cc7d41.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/cc6218bc.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Prada Women Bag",
+    "slug": "prada-women-bag",
+    "sku": "WOM-PRA-PRA-174",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "price": "599.99",
+    "stock": 75,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Movian Borgan 3-Seater Sofa, Dust Blue",
+    "slug": "movian-borgan-3-seater-sofa-dust-blue",
+    "sku": "ARQ-B07K8V2Y7R",
+    "description": "Dimensions: 187 x 85 x 81 cm. Designed with Scandinavian style for a modern, streamlined and low-key look. Upholstered with high-quality polyester for stain-resistance, durability and comfort.",
+    "price": "699.99",
+    "stock": 30,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08764afd.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0b/0bc6b15d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/89984d61.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46b791c3.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/79/793eca53.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics Apple Watch Magnetic Charging Cable",
+    "slug": "amazon-basics-apple-watch-magnetic-charging-cable",
+    "sku": "ARQ-B083KSJ3CG",
+    "description": "A 3-foot MFi-certified magnetic charging cable for Apple Watch.",
+    "price": "17.99",
+    "stock": 80,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6d/6de07413.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b3/b374cd54.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/33e65f90.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e3/e3ac62a9.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9a08a2ea.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "White Faux Leather Backpack",
+    "slug": "white-faux-leather-backpack",
+    "sku": "WOM-URB-WHI-175",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "price": "39.99",
+    "stock": 39,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Stone & Beam Pearl Glass Orb Table Lamp",
+    "slug": "stone-beam-pearl-glass-orb-table-lamp",
+    "sku": "ARQ-B0742DR7C2",
+    "description": "This lamp is sure to turn heads with its impressive style. A brushed steel pole and round orb appear to float within a glass globe. An off-white textured linen shade adds enough of a classic touch to help this lamp blend with your existing styles. Bold modern design. Brushed steel hardware within glass ball, textured linen shade.",
+    "price": "79.99",
+    "stock": 42,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d2af46fc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c79d384.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04f029c2.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e6/e6581d0e.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d7/d7018613.jpg"
+    ]
+  },
+  {
+    "department": "mobile-gadgets",
+    "name": "Amazon Basics 24W Dual USB Car Charger",
+    "slug": "amazon-basics-24w-dual-usb-car-charger",
+    "sku": "ARQ-B07GSKNQP6",
+    "description": "2-port 24-watt USB car charger plugs into a car’s DC adapter and can charge up to 2 devices at a time—great for phones, tablets, and other devices. Device detection allows for charging at the fastest speed possible—up to 2.4 amps per port or 4.8 amps total (does not support Qualcomm Quick Charge). Compatible with iPhone X, 8 Plus, 8, 7 Plus, 7, 6s Plus, 6s, 6 Plus, Galaxy S7, S6, Edge, Plus, iPad Pro, iPad Air, Air 2, iPad mini, LG, Nexus, HTC, and more.",
+    "price": "9.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/67cdbe21.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6b/6b2a819f.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/460c8dd6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/770ea7b5.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/13/133e191a.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Women Handbag Black",
+    "slug": "women-handbag-black",
+    "sku": "WOM-ELE-WOM-176",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "price": "59.99",
+    "stock": 11,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/3.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Rivet Rustic Stoneware Planter",
+    "slug": "rivet-rustic-stoneware-planter",
+    "sku": "ARQ-B07QD5G1KC",
+    "description": "Planter is 100% stoneware with dark grey colored crosshatch textured look. 8.66'' diameter x 7.87'' high. Durable stoneware pot great for display or holding a plant. Clean, simple design and neutral colors will blend anywhere.",
+    "price": "32.99",
+    "stock": 24,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb78efcc.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/48e52b38.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/da/da6cd47a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/314b57de.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Black Women's Gown",
+    "slug": "black-womens-gown",
+    "sku": "WOM-BRD-BLA-177",
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "price": "129.99",
+    "stock": 25,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Amazon Basics Round Hanging Planters, 2-Pack",
+    "slug": "amazon-basics-round-hanging-planters-2-pack",
+    "sku": "ARQ-B07S9FP4B1",
+    "description": "Indoor hanging planter (2-pack) for growing and displaying small indoor plants such as air plants or succulents, like aloe vera or a pincushion cactus. Enhances any home or office with on-trend style and beautiful eye-catching modern design aesthetics. Made of stoneware ceramic and durable steel for beauty and strength; add gravel or pebbles to the bottom of the planter for drainage purposes.",
+    "price": "27.99",
+    "stock": 64,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/59/5986254a.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/07/07a33594.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5cba7724.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a58be161.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/edb26460.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Corset Leather With Skirt",
+    "slug": "corset-leather-with-skirt",
+    "sku": "WOM-BRD-COR-178",
+    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "price": "89.99",
+    "stock": 30,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Stone & Beam Modern Ceramic Flower Vase, Teal",
+    "slug": "stone-beam-modern-ceramic-flower-vase-teal",
+    "sku": "ARQ-B078JGHZT3",
+    "description": "Varying shades of blue, dripped over white on this lovely flower vase, will add a soothing, natural touch to your room. Reactive glazing on ceramic porcelain means that no two vases are alike. It will add a fresh modern touch to any style home. 4.5\"D x 4.5\"W x 7.4\"H. Designed as a flower vase.",
+    "price": "28.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/11/1126ac72.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5c9e2b6.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3c/3ce9f267.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/bae86e42.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fd34b9de.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Corset With Black Skirt",
+    "slug": "corset-with-black-skirt",
+    "sku": "WOM-BRD-COR-179",
+    "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+    "price": "79.99",
+    "stock": 33,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Rivet Round Hanging Mirror with Shelf",
+    "slug": "rivet-round-hanging-mirror-with-shelf",
+    "sku": "ARQ-B084HTZ2C6",
+    "description": "This simple metal-framed handmade circular mirror with modern flair is a beautiful accent piece to have in any home. With a shelf for functionality and a sleek modern design, it will be a perfect addition to any bedroom, hallway, or living room. 18\" diameter x 5.25\"D. Mirrored glass with a gold finished metal frame.",
+    "price": "89.99",
+    "stock": 5,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fcf7d3ce.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9a9c869d.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/86/8627e1e0.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1f040756.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee779879.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Polka Dot Party Dress",
+    "slug": "polka-dot-party-dress",
+    "sku": "WOM-BRD-DRE-180",
+    "description": "A strapless white party dress with an all-over polka dot print, a full skirt and a bow at the waist.",
+    "price": "49.99",
+    "stock": 6,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/4.webp"
+    ]
+  },
+  {
+    "department": "home-kitchen",
+    "name": "Rivet Adwin Coffee Table",
+    "slug": "rivet-adwin-coffee-table",
+    "sku": "ARQ-B07NQKY2B6",
+    "description": "A modern coffee table with an open metal frame, wooden surfaces and a hanging sling for magazines.",
+    "price": "249.99",
+    "stock": 55,
+    "images": [
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9a/9aad8182.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d95b95e7.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2deb8a4b.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0a993fed.jpg",
+      "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/62/622bd372.jpg"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Marni Red & Black Suit",
+    "slug": "marni-red-black-suit",
+    "sku": "WOM-BRD-MAR-181",
+    "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+    "price": "179.99",
+    "stock": 62,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Green Crystal Earring",
+    "slug": "green-crystal-earring",
+    "sku": "WOM-BRD-GRE-182",
+    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "price": "29.99",
+    "stock": 54,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Green Oval Earring",
+    "slug": "green-oval-earring",
+    "sku": "WOM-BRD-GRE-183",
+    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "price": "24.99",
+    "stock": 73,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Tropical Earring",
+    "slug": "tropical-earring",
+    "sku": "WOM-BRD-TRO-184",
+    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "price": "19.99",
+    "stock": 1,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Black & Brown Pointed Heels",
+    "slug": "black-brown-pointed-heels",
+    "sku": "WOM-COM-BLA-185",
+    "description": "Pointed-toe heels in black with a brown lining, an easy match for office or evening outfits.",
+    "price": "19.99",
+    "stock": 3,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Calvin Klein Heel Shoes",
+    "slug": "calvin-klein-heel-shoes",
+    "sku": "WOM-CAL-CAL-186",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "price": "79.99",
+    "stock": 93,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Golden Shoes Woman",
+    "slug": "golden-shoes-woman",
+    "sku": "WOM-FAS-GOL-187",
+    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "price": "49.99",
+    "stock": 88,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Pampi Shoes",
+    "slug": "pampi-shoes",
+    "sku": "WOM-PAM-PAM-188",
+    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "price": "29.99",
+    "stock": 49,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Red Shoes",
+    "slug": "red-shoes",
+    "sku": "WOM-FAS-SHO-189",
+    "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+    "price": "34.99",
+    "stock": 7,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/3.webp",
+      "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/4.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "IWC Ingenieur Automatic Steel",
+    "slug": "iwc-ingenieur-automatic-steel",
+    "sku": "WOM-IWC-ING-190",
+    "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+    "price": "4999.99",
+    "stock": 90,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Rolex Datejust Women",
+    "slug": "rolex-datejust-women",
+    "sku": "WOM-ROL-ROL-192",
+    "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+    "price": "10999.99",
+    "stock": 4,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Women's Gold Watch",
+    "slug": "womens-gold-watch",
+    "sku": "WOM-FAS-WAT-193",
+    "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+    "price": "799.99",
+    "stock": 0,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/3.webp"
+    ]
+  },
+  {
+    "department": "clothing-fashion",
+    "name": "Women's Wrist Watch",
+    "slug": "womens-wrist-watch",
+    "sku": "WOM-FAS-WOM-194",
+    "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+    "price": "129.99",
+    "stock": 12,
+    "images": [
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/2.webp",
+      "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/3.webp"
+    ]
+  }
+]

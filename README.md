@@ -23,6 +23,7 @@ A modern, feature-based React and TypeScript e-commerce storefront with an isola
   - **Products & Categories Management**: Create, search, inspect, and delete catalog products and categories.
 - **Centralized Multi-Theme System & Configurable Currency**
   - 5 built-in themes (`classic`, `midnight`, `sand`, `forest`, `ocean`) defined via root CSS custom properties and mapped into Tailwind CSS v4 (`@theme inline`).
+  - Each color has one job: `hero` for trust, `action` for buying steps, `success` for reassurance, `warning` for low stock and pending, `danger` for errors.
   - Runtime `ThemeSwitcher` persisted to `localStorage` and configurable defaults via `.env` (`VITE_THEME`, `VITE_CURRENCY`).
 
 ---
@@ -68,7 +69,7 @@ cp .example.env .env
 | Variable | Default | Description |
 |---|---|---|
 | `VITE_API_BASE_URL` | — | Base URL of the backend API (e.g., `http://localhost:8000/api`) |
-| `VITE_CURRENCY` | `USD` | Display and checkout currency code (e.g., `BDT`, `GBP`, `USD`, `CNY`) |
+| `VITE_CURRENCY` | `USD` | ISO 4217 currency code used at checkout and shown as its symbol (e.g., `USD` → $, `BDT` → ৳, `EUR` → €, `GBP` → £, `CNY` → ¥) |
 | `VITE_THEME` | `classic` | Default theme ID (`classic`, `midnight`, `sand`, `forest`, `ocean`) |
 | `VITE_LOGO` | `ARQORA` | Brand logo text (e.g., `ARQORA`) or a direct online image URL (e.g., `https://example.com/logo.png`) |
 | `VITE_APP_NAME` | `Arqora Store` | Application display name |
@@ -92,6 +93,19 @@ Visit `http://localhost:5173/`.
 | `npm run build` | Run TypeScript type checking (`tsc -b`) and build production assets |
 | `npm run lint` | Run ESLint across the repository |
 | `npm run preview` | Preview the production build locally |
+
+---
+
+## Demo Catalog
+
+`scripts/catalog/products.json` holds 223 products with 3 to 5 photos each. The script needs an admin account and uses `VITE_API_BASE_URL` from `.env`.
+
+```bash
+node scripts/replace-catalog.mjs               # preview, changes nothing
+node scripts/replace-catalog.mjs --apply       # add the new products, then hide the old ones
+node scripts/replace-catalog.mjs --undo        # go back to the old products
+node scripts/replace-catalog.mjs --delete-old  # permanently delete the old products
+```
 
 ---
 

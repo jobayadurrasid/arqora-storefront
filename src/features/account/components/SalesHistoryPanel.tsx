@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { StatusBadge } from '@/components/common/StatusBadge'
 import type { OrderResponse, OrderStatus, ProductResponse } from '@/types/api'
 import { formatMoney, toAmount } from '../utils/adminAnalytics'
 
@@ -65,14 +66,14 @@ export function SalesHistoryPanel({
   return (
     <div className="space-y-6">
       {/* Filter Controls */}
-      <div className="p-4 border border-secondary/15 rounded-xl bg-surface flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="p-4 card flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-2">
           {STATUS_FILTERS.map((f) => (
             <button
               key={f.value}
               type="button"
               onClick={() => setStatusFilter(f.value)}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition cursor-pointer ${
+              className={`px-3 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer ${
                 statusFilter === f.value
                   ? 'bg-secondary text-secondary-foreground'
                   : 'bg-muted text-secondary/70 hover:text-secondary'
@@ -88,7 +89,7 @@ export function SalesHistoryPanel({
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Search by order #, ID or address..."
-          className="w-full md:w-72 px-3.5 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+          className="w-full md:w-72 px-3.5 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/55 border border-secondary/20 rounded-lg focus:outline-none focus:border-secondary"
         />
       </div>
 
@@ -108,20 +109,20 @@ export function SalesHistoryPanel({
 
       {/* Orders List */}
       {isLoading ? (
-        <div className="py-16 text-center text-xs text-secondary/60">
+        <div className="py-16 text-center text-xs text-secondary/65">
           Loading sales history...
         </div>
       ) : filteredOrders.length === 0 ? (
-        <div className="p-10 border border-secondary/15 rounded-xl text-center bg-surface">
+        <div className="p-10 card text-center">
           <p className="text-sm font-semibold text-secondary">
             No matching orders found
           </p>
-          <p className="mt-1 text-xs text-secondary/55">
+          <p className="mt-1 text-xs text-secondary/65">
             Try clearing your search or selecting a different status filter.
           </p>
         </div>
       ) : (
-        <div className="divide-y divide-secondary/10 border border-secondary/15 rounded-xl bg-surface overflow-hidden">
+        <div className="divide-y divide-secondary/10 card overflow-hidden">
           {filteredOrders.map((order) => {
             const isExpanded = expandedOrderId === order.id
             const itemCount = (order.items || []).reduce(
@@ -134,21 +135,11 @@ export function SalesHistoryPanel({
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-2.5">
-                      <span className="text-sm font-bold text-secondary">
+                      <span className="text-sm font-semibold text-secondary">
                         Order #{order.order_number}
                       </span>
-                      <span
-                        className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
-                          order.status === 'paid'
-                            ? 'bg-success/10 text-success border-success/30'
-                            : order.status === 'cancelled' || order.status === 'failed'
-                            ? 'bg-danger/10 text-danger border-danger/30'
-                            : 'bg-action/10 text-action border-action/30'
-                        }`}
-                      >
-                        {order.status}
-                      </span>
-                      <span className="text-xs text-secondary/55">
+                      <StatusBadge status={order.status} />
+                      <span className="text-xs text-secondary/65">
                         {new Date(order.created_at).toLocaleString()}
                       </span>
                     </div>
@@ -160,7 +151,7 @@ export function SalesHistoryPanel({
                   </div>
 
                   <div className="flex flex-wrap items-center gap-3">
-                    <span className="text-sm font-bold text-secondary">
+                    <span className="text-sm font-semibold text-secondary">
                       {formatMoney(toAmount(order.total_amount), currency)}
                     </span>
 
@@ -169,7 +160,7 @@ export function SalesHistoryPanel({
                       onClick={() =>
                         setExpandedOrderId(isExpanded ? null : order.id)
                       }
-                      className="px-3 py-1.5 rounded-md border border-secondary/20 text-xs font-semibold text-secondary hover:border-secondary transition cursor-pointer"
+                      className="px-3 py-1.5 rounded-lg border border-secondary/20 text-xs font-semibold text-secondary hover:border-secondary transition cursor-pointer"
                     >
                       {isExpanded ? 'Hide Items' : 'View Items'}
                     </button>
@@ -179,7 +170,7 @@ export function SalesHistoryPanel({
                         type="button"
                         disabled={cancellingId === order.id}
                         onClick={() => handleCancelClick(order.id)}
-                        className="px-3 py-1.5 rounded-md border border-danger/40 text-xs font-semibold text-danger hover:bg-danger hover:text-danger-foreground disabled:opacity-40 transition cursor-pointer"
+                        className="px-3 py-1.5 rounded-lg border border-danger/40 text-xs font-semibold text-danger hover:bg-danger hover:text-danger-foreground disabled:opacity-40 transition cursor-pointer"
                       >
                         {cancellingId === order.id ? 'Cancelling...' : 'Cancel'}
                       </button>
@@ -192,7 +183,7 @@ export function SalesHistoryPanel({
                   <div className="mt-4 pt-4 border-t border-secondary/10 space-y-3">
                     <div className="rounded-lg border border-secondary/10 bg-primary divide-y divide-secondary/10">
                       {(order.items || []).length === 0 ? (
-                        <p className="p-3 text-xs text-secondary/55">
+                        <p className="p-3 text-xs text-secondary/65">
                           No line items returned for this order.
                         </p>
                       ) : (
@@ -207,13 +198,13 @@ export function SalesHistoryPanel({
                                 <span className="font-semibold text-secondary block">
                                   {prod?.name || `Product ${item.product_id}`}
                                 </span>
-                                <span className="text-secondary/55">
+                                <span className="text-secondary/65">
                                   {prod?.sku ? `SKU: ${prod.sku} • ` : ''}Qty:{' '}
                                   {item.quantity} ×{' '}
                                   {formatMoney(toAmount(item.unit_price), currency)}
                                 </span>
                               </div>
-                              <span className="font-bold text-secondary shrink-0">
+                              <span className="font-semibold text-secondary shrink-0">
                                 {formatMoney(toAmount(item.subtotal), currency)}
                               </span>
                             </div>

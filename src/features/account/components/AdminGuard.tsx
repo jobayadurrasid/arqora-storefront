@@ -9,7 +9,7 @@ export function AdminGuard({ children }: { children: ReactNode }) {
     return (
       <div className="py-24 text-center">
         <div className="inline-block w-8 h-8 border-2 border-action border-t-transparent rounded-full animate-spin"></div>
-        <p className="mt-3 text-xs text-secondary/60">Checking permissions...</p>
+        <p className="mt-3 text-xs text-secondary/65">Checking permissions...</p>
       </div>
     )
   }

@@ -19,7 +19,7 @@ export function AdminLayout() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center space-x-3">
             <BrandLogo size="md" />
-            <span className="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-secondary text-secondary-foreground">
+            <span className="hidden sm:inline whitespace-nowrap text-xs font-semibold px-2 py-0.5 rounded bg-secondary text-secondary-foreground">
               Admin Console
             </span>
           </div>
@@ -32,7 +32,7 @@ export function AdminLayout() {
             <button
               type="button"
               onClick={handleLogout}
-              className="px-3.5 py-1.5 rounded-md border border-secondary/20 text-secondary hover:bg-secondary hover:text-secondary-foreground transition cursor-pointer"
+              className="whitespace-nowrap px-3.5 py-1.5 rounded-lg border border-secondary/20 text-secondary hover:bg-secondary hover:text-secondary-foreground transition cursor-pointer"
             >
               Sign out
             </button>
@@ -46,7 +46,7 @@ export function AdminLayout() {
       </div>
 
       {/* Admin Footer */}
-      <footer className="w-full bg-surface border-t border-secondary/10 py-4 text-center text-xs text-secondary/40">
+      <footer className="w-full bg-surface border-t border-secondary/10 py-4 text-center text-xs text-secondary/65">
         Arqora Storefront Administration System • Restricted Access
       </footer>
     </div>

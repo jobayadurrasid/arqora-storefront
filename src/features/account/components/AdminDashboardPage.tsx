@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback, useMemo, type FormEvent } from 'react'
+import { StatusBadge } from '@/components/common/StatusBadge'
 import { isAxiosError } from 'axios'
 import config from '@/config/config'
 import { productsApi } from '@/features/products/api/products.api'
@@ -299,13 +300,13 @@ export function AdminDashboardPage() {
       {/* Admin Header */}
       <div className="border-b border-secondary/10 pb-6 mb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div>
-          <span className="text-xs font-bold uppercase tracking-widest text-action">
+          <span className="text-sm font-medium text-secondary/65">
             Store Management &amp; Analytics
           </span>
-          <h1 className="text-2xl sm:text-3xl font-bold text-secondary tracking-tight mt-1">
+          <h1 className="text-2xl sm:text-3xl font-semibold text-secondary tracking-tight mt-1">
             Admin Dashboard
           </h1>
-          <p className="text-xs text-secondary/60 mt-1">
+          <p className="text-xs text-secondary/65 mt-1">
             Monitor sales performance, order history, inventory health, products, and categories.
           </p>
         </div>
@@ -318,7 +319,7 @@ export function AdminDashboardPage() {
                 key={tab.id}
                 type="button"
                 onClick={() => switchTab(tab.id)}
-                className={`px-3.5 py-1.5 rounded-md text-xs font-semibold uppercase tracking-wider transition cursor-pointer ${
+                className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
                   activeTab === tab.id
                     ? 'bg-secondary text-secondary-foreground'
                     : 'text-secondary/70 hover:text-secondary'
@@ -344,7 +345,7 @@ export function AdminDashboardPage() {
       {fetchWarning && (
         <div
           role="alert"
-          className="mb-6 p-3.5 rounded-xl text-xs font-semibold border border-action bg-action/10 text-action flex items-center justify-between gap-4"
+          className="mb-6 p-3.5 rounded-xl text-xs font-semibold border border-warning/30 bg-warning/10 text-warning flex items-center justify-between gap-4"
         >
           <span>⚠ {fetchWarning}</span>
           <button
@@ -364,7 +365,7 @@ export function AdminDashboardPage() {
           className={`mb-6 p-4 rounded-xl text-xs font-semibold border flex items-center justify-between ${
             actionMessage.type === 'success'
               ? 'bg-success/10 border-success text-success'
-              : 'bg-action/10 border-action text-action'
+              : 'bg-danger/10 border-danger/30 text-danger'
           }`}
         >
           <span>{actionMessage.text}</span>
@@ -383,40 +384,40 @@ export function AdminDashboardPage() {
         <div className="space-y-8">
           {/* 4 KPI Summary Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="p-5 border border-secondary/15 rounded-xl bg-surface">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-secondary/55">
+            <div className="p-5 card">
+              <span className="text-xs font-semibold text-secondary/65">
                 Paid Sales Revenue
               </span>
-              <p className="mt-2 text-2xl font-bold text-secondary">
+              <p className="mt-2 text-2xl font-semibold text-secondary">
                 {isLoading ? '—' : formatMoney(metrics.paidRevenue, currency)}
               </p>
-              <p className="mt-1 text-xs text-secondary/60">
+              <p className="mt-1 text-xs text-secondary/65">
                 {metrics.paidRate}% paid • {formatMoney(metrics.pendingRevenue, currency)} pending
               </p>
             </div>
 
-            <div className="p-5 border border-secondary/15 rounded-xl bg-surface">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-secondary/55">
+            <div className="p-5 card">
+              <span className="text-xs font-semibold text-secondary/65">
                 Total Orders
               </span>
-              <p className="mt-2 text-2xl font-bold text-secondary">
+              <p className="mt-2 text-2xl font-semibold text-secondary">
                 {isLoading ? '—' : metrics.totalOrders}
               </p>
-              <p className="mt-1 text-xs text-secondary/60">
+              <p className="mt-1 text-xs text-secondary/65">
                 Avg order: {formatMoney(metrics.avgOrderValue, currency)}
               </p>
             </div>
 
-            <div className="p-5 border border-secondary/15 rounded-xl bg-surface">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-secondary/55">
+            <div className="p-5 card">
+              <span className="text-xs font-semibold text-secondary/65">
                 Catalog Products
               </span>
-              <p className="mt-2 text-2xl font-bold text-secondary">
+              <p className="mt-2 text-2xl font-semibold text-secondary">
                 {isLoading ? '—' : metrics.totalProducts}
               </p>
-              <p className="mt-1 text-xs text-secondary/60">
+              <p className="mt-1 text-xs text-secondary/65">
                 {metrics.totalStockUnits} units in stock •{' '}
-                <span className={metrics.lowStockProducts.length > 0 ? 'text-action font-semibold' : ''}>
+                <span className={metrics.lowStockProducts.length > 0 ? 'text-warning font-semibold' : ''}>
                   {metrics.lowStockProducts.length} low
                 </span>{' '}
                 /{' '}
@@ -426,14 +427,14 @@ export function AdminDashboardPage() {
               </p>
             </div>
 
-            <div className="p-5 border border-secondary/15 rounded-xl bg-surface">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-secondary/55">
+            <div className="p-5 card">
+              <span className="text-xs font-semibold text-secondary/65">
                 Inventory Value &amp; Categories
               </span>
-              <p className="mt-2 text-2xl font-bold text-secondary">
+              <p className="mt-2 text-2xl font-semibold text-secondary">
                 {isLoading ? '—' : formatMoney(metrics.inventoryValue, currency)}
               </p>
-              <p className="mt-1 text-xs text-secondary/60">
+              <p className="mt-1 text-xs text-secondary/65">
                 {metrics.totalCategories} categories ({metrics.activeCategories} active)
               </p>
             </div>
@@ -459,17 +460,17 @@ export function AdminDashboardPage() {
               <CategoryInventoryChart categories={metrics.categoryDistribution} />
             </div>
 
-            <div className="lg:col-span-5 p-6 border border-secondary/15 rounded-xl bg-surface space-y-6">
+            <div className="lg:col-span-5 p-6 card space-y-6">
               {/* Inventory Alerts */}
               <div>
                 <div className="flex items-center justify-between mb-3">
-                  <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+                  <h2 className="text-base font-semibold text-secondary">
                     Inventory Alerts
                   </h2>
                   <button
                     type="button"
                     onClick={() => switchTab('products')}
-                    className="text-xs font-semibold text-action hover:underline cursor-pointer"
+                    className="text-xs font-semibold text-secondary underline underline-offset-4 hover:no-underline cursor-pointer"
                   >
                     Manage Products →
                   </button>
@@ -490,7 +491,7 @@ export function AdminDashboardPage() {
                         <span className="font-semibold text-secondary truncate mr-2">
                           {p.name}
                         </span>
-                        <span className="font-bold text-danger shrink-0">
+                        <span className="font-semibold text-danger shrink-0">
                           Out of stock
                         </span>
                       </div>
@@ -498,12 +499,12 @@ export function AdminDashboardPage() {
                     {metrics.lowStockProducts.map((p) => (
                       <div
                         key={p.id}
-                        className="px-3 py-2 rounded-lg border border-action/25 bg-action/5 flex items-center justify-between text-xs"
+                        className="px-3 py-2 rounded-lg border border-warning/25 bg-warning/5 flex items-center justify-between text-xs"
                       >
                         <span className="font-semibold text-secondary truncate mr-2">
                           {p.name}
                         </span>
-                        <span className="font-bold text-action shrink-0">
+                        <span className="font-semibold text-warning shrink-0">
                           {p.stock} left
                         </span>
                       </div>
@@ -514,11 +515,11 @@ export function AdminDashboardPage() {
 
               {/* Top Selling Products */}
               <div className="pt-5 border-t border-secondary/10">
-                <h2 className="text-sm font-bold uppercase tracking-wider text-secondary mb-3">
+                <h2 className="text-base font-semibold text-secondary mb-3">
                   Top Selling Products
                 </h2>
                 {metrics.topProducts.length === 0 ? (
-                  <p className="text-xs text-secondary/55">
+                  <p className="text-xs text-secondary/65">
                     Sales rankings will appear once orders are placed.
                   </p>
                 ) : (
@@ -529,7 +530,7 @@ export function AdminDashboardPage() {
                         className="flex items-center justify-between text-xs gap-2"
                       >
                         <div className="flex items-center gap-2 min-w-0">
-                          <span className="w-5 h-5 rounded-full bg-muted text-secondary font-bold flex items-center justify-center text-[10px] shrink-0">
+                          <span className="w-5 h-5 rounded-full bg-muted text-secondary font-semibold flex items-center justify-center text-xs shrink-0">
                             {idx + 1}
                           </span>
                           <span className="font-semibold text-secondary truncate">
@@ -537,10 +538,10 @@ export function AdminDashboardPage() {
                           </span>
                         </div>
                         <div className="text-right shrink-0">
-                          <span className="font-bold text-secondary">
+                          <span className="font-semibold text-secondary">
                             {formatMoney(item.revenue, currency)}
                           </span>
-                          <span className="text-secondary/50 ml-2">
+                          <span className="text-secondary/65 ml-2">
                             ({item.unitsSold} sold)
                           </span>
                         </div>
@@ -553,39 +554,39 @@ export function AdminDashboardPage() {
           </div>
 
           {/* Recent Sales History Preview */}
-          <section className="border border-secondary/15 rounded-xl bg-surface overflow-hidden">
+          <section className="card overflow-hidden">
             <div className="p-5 border-b border-secondary/10 flex items-center justify-between">
               <div>
-                <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+                <h2 className="text-base font-semibold text-secondary">
                   Recent Sales History
                 </h2>
-                <p className="text-xs text-secondary/60 mt-0.5">
+                <p className="text-xs text-secondary/65 mt-0.5">
                   Latest 5 customer orders
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => switchTab('sales')}
-                className="text-xs font-semibold text-action hover:underline cursor-pointer"
+                className="text-xs font-semibold text-secondary underline underline-offset-4 hover:no-underline cursor-pointer"
               >
                 View all sales →
               </button>
             </div>
 
             {recentOrders.length === 0 ? (
-              <div className="p-8 text-center text-xs text-secondary/55">
+              <div className="p-8 text-center text-xs text-secondary/65">
                 No sales orders recorded yet.
               </div>
             ) : (
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs">
-                  <thead className="bg-muted text-secondary/60 uppercase text-[10px] tracking-wider">
+                  <thead className="bg-muted text-secondary/65 uppercase text-xs tracking-wider">
                     <tr>
-                      <th className="px-5 py-3 font-bold">Order #</th>
-                      <th className="px-5 py-3 font-bold">Date</th>
-                      <th className="px-5 py-3 font-bold">Items</th>
-                      <th className="px-5 py-3 font-bold">Status</th>
-                      <th className="px-5 py-3 font-bold text-right">Total</th>
+                      <th className="px-5 py-3 font-semibold">Order #</th>
+                      <th className="px-5 py-3 font-semibold">Date</th>
+                      <th className="px-5 py-3 font-semibold">Items</th>
+                      <th className="px-5 py-3 font-semibold">Status</th>
+                      <th className="px-5 py-3 font-semibold text-right">Total</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-secondary/10">
@@ -596,7 +597,7 @@ export function AdminDashboardPage() {
                       )
                       return (
                         <tr key={order.id} className="hover:bg-muted/40 transition">
-                          <td className="px-5 py-3.5 font-bold text-secondary">
+                          <td className="px-5 py-3.5 font-semibold text-secondary">
                             #{order.order_number}
                           </td>
                           <td className="px-5 py-3.5 text-secondary/65">
@@ -606,20 +607,9 @@ export function AdminDashboardPage() {
                             {units} {units === 1 ? 'unit' : 'units'}
                           </td>
                           <td className="px-5 py-3.5">
-                            <span
-                              className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
-                                order.status === 'paid'
-                                  ? 'bg-success/10 text-success border-success/30'
-                                  : order.status === 'cancelled' ||
-                                    order.status === 'failed'
-                                  ? 'bg-danger/10 text-danger border-danger/30'
-                                  : 'bg-action/10 text-action border-action/30'
-                              }`}
-                            >
-                              {order.status}
-                            </span>
+                            <StatusBadge status={order.status} />
                           </td>
-                          <td className="px-5 py-3.5 font-bold text-secondary text-right">
+                          <td className="px-5 py-3.5 font-semibold text-secondary text-right">
                             {formatMoney(toAmount(order.total_amount), currency)}
                           </td>
                         </tr>
@@ -662,15 +652,15 @@ export function AdminDashboardPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           {/* Add Category Form */}
           <div className="lg:col-span-5">
-            <div className="p-6 border border-secondary/15 rounded-xl bg-surface sticky top-24">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-secondary mb-4">
+            <div className="p-6 card sticky top-24">
+              <h2 className="text-base font-semibold text-secondary mb-4">
                 Add New Category
               </h2>
 
               <form onSubmit={handleCreateCategory} className="space-y-4">
                 <div>
                   <label className="block text-xs font-semibold text-secondary mb-1">
-                    Category Name <span className="text-action">*</span>
+                    Category Name <span className="text-danger">*</span>
                   </label>
                   <input
                     type="text"
@@ -689,13 +679,13 @@ export function AdminDashboardPage() {
                             : prev.slug,
                       }))
                     }}
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                    className="field"
                   />
                 </div>
 
                 <div>
                   <label className="block text-xs font-semibold text-secondary mb-1">
-                    Category Slug <span className="text-action">*</span>
+                    Category Slug <span className="text-danger">*</span>
                   </label>
                   <input
                     type="text"
@@ -708,7 +698,7 @@ export function AdminDashboardPage() {
                         slug: e.target.value,
                       }))
                     }
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                    className="field"
                   />
                 </div>
 
@@ -726,14 +716,14 @@ export function AdminDashboardPage() {
                         description: e.target.value,
                       }))
                     }
-                    className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary resize-none"
+                    className="field resize-none"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmittingCategory}
-                  className="w-full py-2.5 px-4 rounded-md bg-action text-action-foreground font-bold text-xs uppercase tracking-wide hover:opacity-90 disabled:opacity-40 transition cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded-lg bg-action text-action-foreground font-semibold text-xs hover:bg-action-hover disabled:opacity-40 transition cursor-pointer"
                 >
                   {isSubmittingCategory
                     ? 'Saving Category...'
@@ -745,20 +735,20 @@ export function AdminDashboardPage() {
 
           {/* Existing Categories List */}
           <div className="lg:col-span-7">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-secondary mb-4">
+            <h2 className="text-base font-semibold text-secondary mb-4">
               All Categories ({categories.length})
             </h2>
 
             {isLoading ? (
-              <div className="py-16 text-center text-xs text-secondary/60">
+              <div className="py-16 text-center text-xs text-secondary/65">
                 Loading categories...
               </div>
             ) : categories.length === 0 ? (
-              <div className="p-8 border border-secondary/15 rounded-xl text-center text-xs text-secondary/50 bg-muted">
+              <div className="p-8 border border-secondary/15 rounded-xl text-center text-xs text-secondary/65 bg-muted">
                 No categories found. Create a category to organize your products.
               </div>
             ) : (
-              <div className="divide-y divide-secondary/10 border border-secondary/15 rounded-xl bg-surface">
+              <div className="divide-y divide-secondary/10 card">
                 {categories.map((c) => {
                   const catProdCount = productCountByCategory[c.id] || 0
                   return (
@@ -768,15 +758,15 @@ export function AdminDashboardPage() {
                     >
                       <div>
                         <div className="flex items-center gap-2">
-                          <span className="font-bold text-secondary text-sm">
+                          <span className="font-semibold text-secondary text-sm">
                             {c.name}
                           </span>
-                          <span className="px-2 py-0.5 rounded bg-muted text-secondary/70 text-[10px] font-semibold">
+                          <span className="px-2 py-0.5 rounded bg-muted text-secondary/70 text-xs font-semibold">
                             {catProdCount}{' '}
                             {catProdCount === 1 ? 'product' : 'products'}
                           </span>
                         </div>
-                        <span className="text-secondary/50 text-[11px]">
+                        <span className="text-secondary/65 text-xs">
                           Slug: /{c.slug}
                         </span>
                       </div>
@@ -784,7 +774,7 @@ export function AdminDashboardPage() {
                       <button
                         type="button"
                         onClick={() => handleDeleteCategory(c.id, c.name)}
-                        className="px-2.5 py-1 text-[11px] font-semibold text-danger border border-danger/30 rounded hover:bg-danger hover:text-danger-foreground transition cursor-pointer"
+                        className="px-2.5 py-1 text-xs font-semibold text-danger border border-danger/30 rounded hover:bg-danger hover:text-danger-foreground transition cursor-pointer"
                       >
                         Delete
                       </button>

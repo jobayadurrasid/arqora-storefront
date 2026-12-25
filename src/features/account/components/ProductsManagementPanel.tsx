@@ -6,6 +6,7 @@ import {
 } from 'react'
 import { isAxiosError } from 'axios'
 import { productsApi } from '@/features/products/api/products.api'
+import { currencySymbol } from '@/lib/format'
 import { formatMoney, toAmount } from '../utils/adminAnalytics'
 import type {
   CategoryResponse,
@@ -244,9 +245,9 @@ export function ProductsManagementPanel({
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
       {/* Create / Edit Product Form */}
       <div className="lg:col-span-5">
-        <div className="p-6 border border-secondary/15 rounded-xl bg-surface sticky top-24">
+        <div className="p-6 card sticky top-24">
           <div className="flex items-center justify-between gap-2 mb-4">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+            <h2 className="text-base font-semibold text-secondary">
               {isEditing ? 'Edit Product' : 'Add New Product'}
             </h2>
             {isEditing && (
@@ -263,7 +264,7 @@ export function ProductsManagementPanel({
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
               <label className="block text-xs font-semibold text-secondary mb-1">
-                Product Name <span className="text-action">*</span>
+                Product Name <span className="text-danger">*</span>
               </label>
               <input
                 type="text"
@@ -283,14 +284,14 @@ export function ProductsManagementPanel({
                         : prev.slug,
                   }))
                 }}
-                className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                className="field"
               />
             </div>
 
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="block text-xs font-semibold text-secondary mb-1">
-                  Slug <span className="text-action">*</span>
+                  Slug <span className="text-danger">*</span>
                 </label>
                 <input
                   type="text"
@@ -300,13 +301,13 @@ export function ProductsManagementPanel({
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, slug: e.target.value }))
                   }
-                  className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                  className="field"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-semibold text-secondary mb-1">
-                  SKU <span className="text-action">*</span>
+                  SKU <span className="text-danger">*</span>
                 </label>
                 <input
                   type="text"
@@ -316,7 +317,7 @@ export function ProductsManagementPanel({
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, sku: e.target.value }))
                   }
-                  className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                  className="field"
                 />
               </div>
             </div>
@@ -324,7 +325,7 @@ export function ProductsManagementPanel({
             <div className="grid grid-cols-2 gap-3">
               <div>
                 <label className="block text-xs font-semibold text-secondary mb-1">
-                  Price ({currency}) <span className="text-action">*</span>
+                  Price ({currencySymbol(currency)}) <span className="text-danger">*</span>
                 </label>
                 <input
                   type="number"
@@ -336,13 +337,13 @@ export function ProductsManagementPanel({
                   onChange={(e) =>
                     setForm((prev) => ({ ...prev, price: e.target.value }))
                   }
-                  className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                  className="field"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-semibold text-secondary mb-1">
-                  Stock Units <span className="text-action">*</span>
+                  Stock Units <span className="text-danger">*</span>
                 </label>
                 <input
                   type="number"
@@ -356,14 +357,14 @@ export function ProductsManagementPanel({
                       stock: parseInt(e.target.value, 10) || 0,
                     }))
                   }
-                  className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                  className="field"
                 />
               </div>
             </div>
 
             <div>
               <label className="block text-xs font-semibold text-secondary mb-1">
-                Category <span className="text-action">*</span>
+                Category <span className="text-danger">*</span>
               </label>
               <select
                 required
@@ -371,7 +372,7 @@ export function ProductsManagementPanel({
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, category_id: e.target.value }))
                 }
-                className="w-full px-3 py-2 text-xs bg-surface text-secondary border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                className="w-full px-3 py-2 text-xs bg-surface text-secondary border border-secondary/20 rounded-lg focus:outline-none focus:border-secondary"
               >
                 <option value="">Select a Category</option>
                 {categories.map((c) => (
@@ -388,7 +389,7 @@ export function ProductsManagementPanel({
                 <label className="block text-xs font-semibold text-secondary">
                   Product Images ({form.images.length})
                 </label>
-                <span className="text-[10px] text-secondary/50">
+                <span className="text-xs text-secondary/65">
                   First image is primary
                 </span>
               </div>
@@ -400,13 +401,13 @@ export function ProductsManagementPanel({
                   value={imageUrlInput}
                   onChange={(e) => setImageUrlInput(e.target.value)}
                   onKeyDown={handleImageKeyDown}
-                  className="flex-1 min-w-0 px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+                  className="flex-1 min-w-0 px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/55 border border-secondary/20 rounded-lg focus:outline-none focus:border-secondary"
                 />
                 <button
                   type="button"
                   onClick={addImageUrl}
                   disabled={!imageUrlInput.trim()}
-                  className="px-3 py-2 rounded-md border border-secondary/20 bg-muted text-secondary text-xs font-semibold hover:border-secondary disabled:opacity-40 transition cursor-pointer shrink-0"
+                  className="px-3 py-2 rounded-lg border border-secondary/20 bg-muted text-secondary text-xs font-semibold hover:border-secondary disabled:opacity-40 transition cursor-pointer shrink-0"
                 >
                   + Add
                 </button>
@@ -421,7 +422,7 @@ export function ProductsManagementPanel({
                     >
                       <div className="w-10 h-10 rounded bg-muted border border-secondary/10 overflow-hidden shrink-0 flex items-center justify-center">
                         {brokenImages[url] ? (
-                          <span className="text-[9px] text-danger font-semibold text-center leading-tight px-0.5">
+                          <span className="text-xs text-danger font-semibold text-center leading-tight px-0.5">
                             Bad URL
                           </span>
                         ) : (
@@ -442,11 +443,11 @@ export function ProductsManagementPanel({
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-1.5">
                           {index === 0 && (
-                            <span className="px-1.5 py-0.5 rounded bg-action/15 text-action text-[9px] font-bold uppercase tracking-wider shrink-0">
+                            <span className="px-1.5 py-0.5 rounded bg-secondary/10 text-secondary text-xs font-semibold shrink-0">
                               Primary
                             </span>
                           )}
-                          <span className="text-[11px] text-secondary/75 truncate">
+                          <span className="text-xs text-secondary/75 truncate">
                             {url}
                           </span>
                         </div>
@@ -458,7 +459,7 @@ export function ProductsManagementPanel({
                             type="button"
                             onClick={() => moveImage(index, 0)}
                             title="Set as primary image"
-                            className="px-1.5 py-1 text-[10px] font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface cursor-pointer"
+                            className="px-1.5 py-1 text-xs font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface cursor-pointer"
                           >
                             ★
                           </button>
@@ -468,7 +469,7 @@ export function ProductsManagementPanel({
                           onClick={() => moveImage(index, index - 1)}
                           disabled={index === 0}
                           title="Move up"
-                          className="px-1.5 py-1 text-[10px] font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface disabled:opacity-30 cursor-pointer"
+                          className="px-1.5 py-1 text-xs font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface disabled:opacity-30 cursor-pointer"
                         >
                           ↑
                         </button>
@@ -477,7 +478,7 @@ export function ProductsManagementPanel({
                           onClick={() => moveImage(index, index + 1)}
                           disabled={index === form.images.length - 1}
                           title="Move down"
-                          className="px-1.5 py-1 text-[10px] font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface disabled:opacity-30 cursor-pointer"
+                          className="px-1.5 py-1 text-xs font-semibold text-secondary/70 hover:text-secondary border border-secondary/15 rounded bg-surface disabled:opacity-30 cursor-pointer"
                         >
                           ↓
                         </button>
@@ -485,7 +486,7 @@ export function ProductsManagementPanel({
                           type="button"
                           onClick={() => removeImageAt(index)}
                           title="Remove image"
-                          className="px-1.5 py-1 text-[10px] font-semibold text-danger hover:bg-danger hover:text-danger-foreground border border-danger/30 rounded bg-surface cursor-pointer"
+                          className="px-1.5 py-1 text-xs font-semibold text-danger hover:bg-danger hover:text-danger-foreground border border-danger/30 rounded bg-surface cursor-pointer"
                         >
                           ✕
                         </button>
@@ -507,7 +508,7 @@ export function ProductsManagementPanel({
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, description: e.target.value }))
                 }
-                className="w-full px-3 py-2 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary resize-none"
+                className="field resize-none"
               />
             </div>
 
@@ -518,7 +519,7 @@ export function ProductsManagementPanel({
                 onChange={(e) =>
                   setForm((prev) => ({ ...prev, is_active: e.target.checked }))
                 }
-                className="rounded border-secondary/30 accent-action"
+                className="rounded border-secondary/30 accent-secondary"
               />
               <span>Active (visible in storefront)</span>
             </label>
@@ -526,7 +527,7 @@ export function ProductsManagementPanel({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full py-2.5 px-4 rounded-md bg-action text-action-foreground font-bold text-xs uppercase tracking-wide hover:opacity-90 disabled:opacity-40 transition cursor-pointer"
+              className="w-full py-2.5 px-4 rounded-lg bg-action text-action-foreground font-semibold text-xs hover:bg-action-hover disabled:opacity-40 transition cursor-pointer"
             >
               {isSubmitting
                 ? isEditing
@@ -543,7 +544,7 @@ export function ProductsManagementPanel({
       {/* Existing Products List */}
       <div className="lg:col-span-7 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+          <h2 className="text-base font-semibold text-secondary">
             Catalog Items ({filteredProducts.length})
           </h2>
           <input
@@ -551,22 +552,22 @@ export function ProductsManagementPanel({
             value={productSearch}
             onChange={(e) => setProductSearch(e.target.value)}
             placeholder="Filter by name, SKU or category..."
-            className="w-full sm:w-64 px-3 py-1.5 text-xs bg-surface text-secondary placeholder:text-secondary/40 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary"
+            className="w-full sm:w-64 px-3 py-1.5 text-xs bg-surface text-secondary placeholder:text-secondary/55 border border-secondary/20 rounded-lg focus:outline-none focus:border-secondary"
           />
         </div>
 
         {isLoading ? (
-          <div className="py-16 text-center text-xs text-secondary/60">
+          <div className="py-16 text-center text-xs text-secondary/65">
             Loading products...
           </div>
         ) : filteredProducts.length === 0 ? (
-          <div className="p-8 border border-secondary/15 rounded-xl text-center text-xs text-secondary/50 bg-muted">
+          <div className="p-8 border border-secondary/15 rounded-xl text-center text-xs text-secondary/65 bg-muted">
             {products.length === 0
               ? 'No products in the catalog yet. Use the form on the left to add your first product.'
               : 'No products match your search filter.'}
           </div>
         ) : (
-          <div className="divide-y divide-secondary/10 border border-secondary/15 rounded-xl bg-surface">
+          <div className="divide-y divide-secondary/10 card">
             {filteredProducts.map((p) => {
               const categoryName = categoriesById[p.category_id]?.name
               const primaryImage = p.images?.[0]
@@ -581,7 +582,7 @@ export function ProductsManagementPanel({
                   : p.stock <= 5
                   ? {
                       label: `Low Stock (${p.stock})`,
-                      cls: 'bg-action/10 text-action border-action/30',
+                      cls: 'bg-warning/10 text-warning border-warning/30',
                     }
                   : {
                       label: `In Stock (${p.stock})`,
@@ -592,7 +593,7 @@ export function ProductsManagementPanel({
                 <div
                   key={p.id}
                   className={`p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs transition ${
-                    isCurrentlyEditing ? 'bg-action/5' : 'hover:bg-muted'
+                    isCurrentlyEditing ? 'bg-secondary/5' : 'hover:bg-muted'
                   }`}
                 >
                   <div className="flex items-center gap-3 min-w-0">
@@ -604,7 +605,7 @@ export function ProductsManagementPanel({
                           className="w-full h-full object-cover"
                         />
                       ) : (
-                        <span className="text-[10px] text-secondary/40 font-semibold">
+                        <span className="text-xs text-secondary/65 font-semibold">
                           No Img
                         </span>
                       )}
@@ -612,26 +613,26 @@ export function ProductsManagementPanel({
 
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="font-bold text-secondary text-sm truncate">
+                        <span className="font-semibold text-secondary text-sm truncate">
                           {p.name}
                         </span>
                         {!p.is_active && (
-                          <span className="px-2 py-0.5 rounded bg-secondary/10 text-secondary/70 text-[10px] font-semibold">
+                          <span className="px-2 py-0.5 rounded bg-secondary/10 text-secondary/70 text-xs font-semibold">
                             Inactive
                           </span>
                         )}
                         {categoryName && (
-                          <span className="px-2 py-0.5 rounded bg-muted text-secondary/70 text-[10px] font-semibold">
+                          <span className="px-2 py-0.5 rounded bg-muted text-secondary/70 text-xs font-semibold">
                             {categoryName}
                           </span>
                         )}
                         <span
-                          className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${stockBadge.cls}`}
+                          className={`px-2 py-0.5 rounded-full text-xs font-semibold border ${stockBadge.cls}`}
                         >
                           {stockBadge.label}
                         </span>
                       </div>
-                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-secondary/50 mt-1">
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-secondary/65 mt-1">
                         <span>SKU: {p.sku}</span>
                         <span>•</span>
                         <span className="font-semibold text-secondary">
@@ -649,14 +650,14 @@ export function ProductsManagementPanel({
                     <button
                       type="button"
                       onClick={() => handleStartEdit(p)}
-                      className="px-2.5 py-1 text-[11px] font-semibold text-secondary border border-secondary/25 rounded hover:border-secondary hover:bg-muted transition cursor-pointer"
+                      className="px-2.5 py-1 text-xs font-semibold text-secondary border border-secondary/25 rounded hover:border-secondary hover:bg-muted transition cursor-pointer"
                     >
                       {isCurrentlyEditing ? 'Editing' : 'Edit'}
                     </button>
                     <button
                       type="button"
                       onClick={() => handleDeleteProduct(p.id, p.name)}
-                      className="px-2.5 py-1 text-[11px] font-semibold text-danger border border-danger/30 rounded hover:bg-danger hover:text-danger-foreground transition cursor-pointer"
+                      className="px-2.5 py-1 text-xs font-semibold text-danger border border-danger/30 rounded hover:bg-danger hover:text-danger-foreground transition cursor-pointer"
                     >
                       Delete
                     </button>

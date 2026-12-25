@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { currencySymbol } from '@/lib/format'
 import type { OrderResponse } from '@/types/api'
 import {
   buildSalesSeries,
@@ -12,6 +13,7 @@ interface SalesTrendChartProps {
 }
 
 export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
+  const symbol = currencySymbol(currency)
   const [timeframe, setTimeframe] = useState<SalesTimeframe>('7d')
   const [metric, setMetric] = useState<'revenue' | 'orders'>('revenue')
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null)
@@ -62,15 +64,15 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
     series.length <= 10 ? 1 : series.length <= 20 ? 3 : Math.ceil(series.length / 7)
 
   return (
-    <section className="p-6 border border-secondary/15 rounded-xl bg-surface flex flex-col justify-between">
+    <section className="p-6 card flex flex-col justify-between">
       {/* Header & Controls */}
       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-4">
         <div>
-          <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+          <h2 className="text-base font-semibold text-secondary">
             Sales Performance
           </h2>
           <div className="mt-1 flex items-baseline gap-3 flex-wrap">
-            <span className="text-xl font-bold text-secondary">
+            <span className="text-xl font-semibold text-secondary">
               {activePoint
                 ? metric === 'revenue'
                   ? formatMoney(activePoint.revenue, currency)
@@ -79,7 +81,7 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
                 ? formatMoney(totalPeriodRevenue, currency)
                 : `${totalPeriodOrders} order${totalPeriodOrders === 1 ? '' : 's'}`}
             </span>
-            <span className="text-xs text-secondary/60">
+            <span className="text-xs text-secondary/65">
               {activePoint
                 ? `${activePoint.label} • ${activePoint.orders} orders (${formatMoney(activePoint.revenue, currency)})`
                 : `${timeframe === '7d' ? 'Last 7 days' : timeframe === '30d' ? 'Last 30 days' : 'All recorded days'} • ${totalPeriodOrders} valid orders`}
@@ -93,7 +95,7 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
             <button
               type="button"
               onClick={() => setMetric('revenue')}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold transition cursor-pointer ${
+              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
                 metric === 'revenue'
                   ? 'bg-secondary text-secondary-foreground'
                   : 'text-secondary/70 hover:text-secondary'
@@ -104,7 +106,7 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
             <button
               type="button"
               onClick={() => setMetric('orders')}
-              className={`px-2.5 py-1 rounded-md text-[11px] font-semibold transition cursor-pointer ${
+              className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
                 metric === 'orders'
                   ? 'bg-secondary text-secondary-foreground'
                   : 'text-secondary/70 hover:text-secondary'
@@ -124,9 +126,9 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
                   setTimeframe(tf)
                   setHoveredIndex(null)
                 }}
-                className={`px-2.5 py-1 rounded-md text-[11px] font-semibold uppercase transition cursor-pointer ${
+                className={`px-2.5 py-1 rounded-lg text-xs font-semibold uppercase transition cursor-pointer ${
                   timeframe === tf
-                    ? 'bg-action text-action-foreground'
+                    ? 'bg-secondary text-secondary-foreground'
                     : 'text-secondary/70 hover:text-secondary'
                 }`}
               >
@@ -143,7 +145,7 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
           <p className="text-xs font-semibold text-secondary">
             No sales data recorded yet
           </p>
-          <p className="mt-1 text-[11px] text-secondary/55">
+          <p className="mt-1 text-xs text-secondary/65">
             Completed and pending customer orders will appear on this chart.
           </p>
         </div>
@@ -163,8 +165,8 @@ export function SalesTrendChart({ orders, currency }: SalesTrendChartProps) {
               const tickLabel =
                 metric === 'revenue'
                   ? tickVal >= 1000
-                    ? `${(tickVal / 1000).toFixed(1)}k`
-                    : tickVal.toFixed(0)
+                    ? `${symbol}${(tickVal / 1000).toFixed(1)}k`
+                    : `${symbol}${tickVal.toFixed(0)}`
                   : Math.round(tickVal).toString()
 
               return (

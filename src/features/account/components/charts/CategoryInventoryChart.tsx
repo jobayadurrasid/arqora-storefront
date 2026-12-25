@@ -13,23 +13,23 @@ export function CategoryInventoryChart({
   )
 
   return (
-    <section className="p-6 border border-secondary/15 rounded-xl bg-surface">
+    <section className="p-6 card">
       <div className="flex items-center justify-between mb-5">
         <div>
-          <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+          <h2 className="text-base font-semibold text-secondary">
             Inventory by Category
           </h2>
-          <p className="text-xs text-secondary/60 mt-0.5">
+          <p className="text-xs text-secondary/65 mt-0.5">
             Product count and stock units across categories
           </p>
         </div>
-        <span className="text-xs font-semibold text-secondary/60">
+        <span className="text-xs font-semibold text-secondary/65">
           {categories.length} {categories.length === 1 ? 'category' : 'categories'}
         </span>
       </div>
 
       {categories.length === 0 ? (
-        <div className="py-12 text-center rounded-lg border border-secondary/10 bg-muted text-xs text-secondary/55">
+        <div className="py-12 text-center rounded-lg border border-secondary/10 bg-muted text-xs text-secondary/65">
           No categories available yet. Create one in the Categories tab to organize inventory.
         </div>
       ) : (
@@ -48,7 +48,7 @@ export function CategoryInventoryChart({
                       {cat.name}
                     </span>
                     {cat.lowStockCount > 0 && (
-                      <span className="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-action/10 text-action border border-action/30 shrink-0">
+                      <span className="px-1.5 py-0.5 rounded text-xs font-semibold bg-warning/10 text-warning border border-warning/30 shrink-0">
                         {cat.lowStockCount} low/out
                       </span>
                     )}
@@ -62,7 +62,7 @@ export function CategoryInventoryChart({
 
                 <div className="w-full h-2.5 rounded-full bg-muted overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-action transition-all duration-300"
+                    className="h-full rounded-full bg-secondary transition-all duration-300"
                     style={{ width: `${widthPct}%` }}
                   />
                 </div>

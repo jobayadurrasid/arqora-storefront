@@ -10,7 +10,7 @@ interface OrderStatusChartProps {
 
 const STATUS_CSS_VARS: Record<OrderStatus, string> = {
   paid: 'var(--theme-success)',
-  pending: 'var(--theme-action)',
+  pending: 'var(--theme-warning)',
   cancelled: 'var(--theme-danger)',
   failed: 'var(--theme-secondary)',
 }
@@ -54,12 +54,12 @@ export function OrderStatusChart({
     : null
 
   return (
-    <section className="p-6 border border-secondary/15 rounded-xl bg-surface flex flex-col justify-between">
+    <section className="p-6 card flex flex-col justify-between">
       <div>
-        <h2 className="text-sm font-bold uppercase tracking-wider text-secondary">
+        <h2 className="text-base font-semibold text-secondary">
           Order Breakdown
         </h2>
-        <p className="text-xs text-secondary/60 mt-0.5">
+        <p className="text-xs text-secondary/65 mt-0.5">
           Distribution by fulfillment &amp; payment status
         </p>
       </div>
@@ -110,10 +110,10 @@ export function OrderStatusChart({
           </svg>
 
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none px-4">
-            <span className="text-2xl font-bold text-secondary">
+            <span className="text-2xl font-semibold text-secondary">
               {activeSummary ? activeSummary.count : totalOrders}
             </span>
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-secondary/60">
+            <span className="text-xs font-semibold text-secondary/65">
               {activeSummary ? activeSummary.label : 'Total Orders'}
             </span>
           </div>
@@ -144,14 +144,14 @@ export function OrderStatusChart({
                 <span className="font-semibold text-secondary">
                   {item.label}
                 </span>
-                <span className="text-secondary/50">({item.percentage}%)</span>
+                <span className="text-secondary/65">({item.percentage}%)</span>
               </div>
 
               <div className="text-right">
-                <span className="font-bold text-secondary mr-2">
+                <span className="font-semibold text-secondary mr-2">
                   {item.count}
                 </span>
-                <span className="text-[11px] text-secondary/55">
+                <span className="text-xs text-secondary/65">
                   {formatMoney(item.revenue, currency)}
                 </span>
               </div>

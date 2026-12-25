@@ -69,13 +69,7 @@ export function toAmount(value: string | number | null | undefined): number {
   return 0
 }
 
-export function formatMoney(amount: number, currency: string): string {
-  const safe = Number.isFinite(amount) ? amount : 0
-  return `${currency} ${safe.toLocaleString(undefined, {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  })}`
-}
+export { formatMoney } from '@/lib/format'
 
 function toLocalDateKey(date: Date): string {
   const year = date.getFullYear()

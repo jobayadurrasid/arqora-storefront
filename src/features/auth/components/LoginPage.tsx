@@ -79,12 +79,12 @@ export function LoginPage() {
 
       {/* Centered Sign-in card */}
       <div className="flex-1 w-full flex items-center justify-center px-4 py-8 sm:px-6">
-        <main className="w-full max-w-md bg-surface border border-secondary/15 rounded-xl p-6 sm:p-9">
+        <main className="w-full max-w-md card p-6 sm:p-9">
           <header className="mb-6">
             <h1 className="text-2xl font-semibold tracking-tight text-secondary">
               Sign In
             </h1>
-            <p className="mt-1 text-sm text-secondary/60">
+            <p className="mt-1 text-sm text-secondary/65">
               Welcome back to Arqora Store.
             </p>
           </header>
@@ -93,7 +93,7 @@ export function LoginPage() {
             {errors.general && (
               <div
                 role="alert"
-                className="p-3 rounded-md bg-action/10 border border-action text-xs font-semibold text-action"
+                className="p-3 rounded-lg bg-danger/10 border border-danger/30 text-sm font-medium text-danger"
               >
                 ⚠ {errors.general}
               </div>
@@ -103,23 +103,24 @@ export function LoginPage() {
             <div>
               <label
                 htmlFor="email"
-                className="block text-xs font-medium text-secondary mb-1.5"
+                className="block text-sm font-medium text-secondary mb-1.5"
               >
-                Email Address <span className="text-action">*</span>
+                Email Address <span className="text-danger">*</span>
               </label>
               <input
                 id="email"
                 name="email"
+                  aria-invalid={Boolean(errors.email)}
                 type="email"
                 autoComplete="email"
                 placeholder="name@example.com"
                 value={credentials.email}
                 onChange={handleChange}
                 required
-                className="w-full px-3 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                className="field"
               />
               {errors.email && (
-                <p className="mt-1 text-xs text-action">{errors.email}</p>
+                <p className="mt-1 text-sm text-danger">{errors.email}</p>
               )}
             </div>
 
@@ -127,32 +128,33 @@ export function LoginPage() {
             <div>
               <label
                 htmlFor="password"
-                className="block text-xs font-medium text-secondary mb-1.5"
+                className="block text-sm font-medium text-secondary mb-1.5"
               >
-                Password <span className="text-action">*</span>
+                Password <span className="text-danger">*</span>
               </label>
               <div className="relative flex items-center">
                 <input
                   id="password"
                   name="password"
+                  aria-invalid={Boolean(errors.password)}
                   type={showPassword ? 'text' : 'password'}
                   autoComplete="current-password"
                   placeholder="Enter your password"
                   value={credentials.password}
                   onChange={handleChange}
                   required
-                  className="w-full pl-3 pr-14 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                  className="field pr-14"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword((prev) => !prev)}
-                  className="absolute right-2.5 text-xs text-secondary/60 hover:text-secondary cursor-pointer"
+                  className="absolute right-2.5 text-sm text-secondary/65 hover:text-secondary cursor-pointer"
                 >
                   {showPassword ? 'Hide' : 'Show'}
                 </button>
               </div>
               {errors.password && (
-                <p className="mt-1 text-xs text-action">{errors.password}</p>
+                <p className="mt-1 text-sm text-danger">{errors.password}</p>
               )}
             </div>
 
@@ -160,16 +162,16 @@ export function LoginPage() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full mt-2 py-2.5 px-4 rounded-md bg-action text-action-foreground text-sm font-medium hover:opacity-90 disabled:opacity-50 transition cursor-pointer"
+              className="w-full mt-2 py-2.5 px-4 rounded-lg bg-action text-action-foreground text-sm font-medium hover:bg-action-hover disabled:opacity-50 transition cursor-pointer"
             >
               {isSubmitting ? 'Signing in...' : 'Sign In'}
             </button>
 
-            <p className="text-center text-xs text-secondary/60 pt-2">
+            <p className="text-center text-sm text-secondary/65 pt-2">
               Don&apos;t have an account?{' '}
               <Link
                 to="/register"
-                className="text-action font-medium hover:underline"
+                className="text-secondary font-semibold underline underline-offset-4 hover:no-underline"
               >
                 Create account
               </Link>

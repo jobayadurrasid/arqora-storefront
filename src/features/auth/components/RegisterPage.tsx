@@ -137,7 +137,7 @@ export function RegisterPage() {
 
       {/* Responsive Centered Form Container */}
       <div className="flex-1 w-full flex items-center justify-center px-4 py-6 sm:px-6 sm:py-10">
-        <main className="w-full max-w-md bg-surface border border-secondary/15 rounded-xl p-5 sm:p-8 md:p-9">
+        <main className="w-full max-w-md card p-5 sm:p-8 md:p-9">
           {submittedUser ? (
             <div
               role="status"
@@ -160,7 +160,7 @@ export function RegisterPage() {
 
               {submittedUser.address.trim() && (
                 <div className="text-left p-3.5 rounded-lg border border-secondary/15 bg-surface">
-                  <span className="block text-[11px] font-medium uppercase tracking-wider text-secondary/50 mb-1">
+                  <span className="block text-sm font-medium uppercase tracking-wider text-secondary/65 mb-1">
                     Shipping Address
                   </span>
                   <p className="text-sm text-secondary">
@@ -173,14 +173,14 @@ export function RegisterPage() {
                 <button
                   type="button"
                   onClick={() => navigate('/login')}
-                  className="w-full py-2.5 px-4 rounded-md bg-action text-action-foreground text-sm font-medium hover:opacity-90 transition cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded-lg bg-action text-action-foreground text-sm font-medium hover:bg-action-hover transition cursor-pointer"
                 >
                   Proceed to Sign In
                 </button>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="w-full py-2 px-4 rounded-md border border-secondary/15 text-xs text-secondary/70 hover:text-secondary cursor-pointer"
+                  className="w-full py-2 px-4 rounded-lg border border-secondary/15 text-sm text-secondary/70 hover:text-secondary cursor-pointer"
                 >
                   Register Another Account
                 </button>
@@ -192,7 +192,7 @@ export function RegisterPage() {
                 <h1 className="text-2xl font-semibold tracking-tight text-secondary">
                   Create Account
                 </h1>
-                <p className="mt-1 text-sm text-secondary/60">
+                <p className="mt-1 text-sm text-secondary/65">
                   Enter your details below to register.
                 </p>
               </header>
@@ -201,7 +201,7 @@ export function RegisterPage() {
                 {errors.general && (
                   <div
                     role="alert"
-                    className="p-3 rounded-md bg-action/10 border border-action text-xs font-semibold text-action"
+                    className="p-3 rounded-lg bg-danger/10 border border-danger/30 text-sm font-medium text-danger"
                   >
                     ⚠ {errors.general}
                   </div>
@@ -212,23 +212,24 @@ export function RegisterPage() {
                   <div>
                     <label
                       htmlFor="firstName"
-                      className="block text-xs font-medium text-secondary mb-1.5"
+                      className="block text-sm font-medium text-secondary mb-1.5"
                     >
-                      First Name <span className="text-action">*</span>
+                      First Name <span className="text-danger">*</span>
                     </label>
                     <input
                       id="firstName"
                       name="firstName"
+                  aria-invalid={Boolean(errors.firstName)}
                       type="text"
                       autoComplete="given-name"
                       placeholder="First name"
                       value={values.firstName}
                       onChange={handleChange}
                       required
-                      className="w-full px-3 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                      className="field"
                     />
                     {errors.firstName && (
-                      <p className="mt-1 text-xs text-action">
+                      <p className="mt-1 text-sm text-danger">
                         {errors.firstName}
                       </p>
                     )}
@@ -237,23 +238,24 @@ export function RegisterPage() {
                   <div>
                     <label
                       htmlFor="lastName"
-                      className="block text-xs font-medium text-secondary mb-1.5"
+                      className="block text-sm font-medium text-secondary mb-1.5"
                     >
-                      Last Name <span className="text-action">*</span>
+                      Last Name <span className="text-danger">*</span>
                     </label>
                     <input
                       id="lastName"
                       name="lastName"
+                  aria-invalid={Boolean(errors.lastName)}
                       type="text"
                       autoComplete="family-name"
                       placeholder="Last name"
                       value={values.lastName}
                       onChange={handleChange}
                       required
-                      className="w-full px-3 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                      className="field"
                     />
                     {errors.lastName && (
-                      <p className="mt-1 text-xs text-action">
+                      <p className="mt-1 text-sm text-danger">
                         {errors.lastName}
                       </p>
                     )}
@@ -264,26 +266,27 @@ export function RegisterPage() {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-xs font-medium text-secondary mb-1.5"
+                    className="block text-sm font-medium text-secondary mb-1.5"
                   >
-                    Email <span className="text-action">*</span>
+                    Email <span className="text-danger">*</span>
                   </label>
                   <input
                     id="email"
                     name="email"
+                  aria-invalid={Boolean(errors.email)}
                     type="email"
                     autoComplete="email"
                     placeholder="name@example.com"
                     value={values.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-3 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                    className="field"
                   />
                   {errors.email && (
                     <p
                       id="email-error"
                       role="alert"
-                      className="mt-1.5 text-xs text-action"
+                      className="mt-1.5 text-sm text-danger"
                     >
                       {errors.email}
                     </p>
@@ -294,26 +297,27 @@ export function RegisterPage() {
                 <div>
                   <label
                     htmlFor="password"
-                    className="block text-xs font-medium text-secondary mb-1.5"
+                    className="block text-sm font-medium text-secondary mb-1.5"
                   >
-                    Password <span className="text-action">*</span>
+                    Password <span className="text-danger">*</span>
                   </label>
                   <div className="relative flex items-center">
                     <input
                       id="password"
                       name="password"
+                  aria-invalid={Boolean(errors.password)}
                       type={showPassword ? 'text' : 'password'}
                       autoComplete="new-password"
                       placeholder="At least 6 characters"
                       value={values.password}
                       onChange={handleChange}
                       required
-                      className="w-full pl-3 pr-14 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition"
+                      className="field pr-14"
                     />
                     <button
                       type="button"
                       onClick={() => setShowPassword((prev) => !prev)}
-                      className="absolute right-2.5 text-xs text-secondary/60 hover:text-secondary cursor-pointer"
+                      className="absolute right-2.5 text-sm text-secondary/65 hover:text-secondary cursor-pointer"
                     >
                       {showPassword ? 'Hide' : 'Show'}
                     </button>
@@ -322,7 +326,7 @@ export function RegisterPage() {
                     <p
                       id="password-error"
                       role="alert"
-                      className="mt-1.5 text-xs text-action"
+                      className="mt-1.5 text-sm text-danger"
                     >
                       {errors.password}
                     </p>
@@ -334,11 +338,11 @@ export function RegisterPage() {
                   <div className="flex items-center justify-between mb-1.5">
                     <label
                       htmlFor="address"
-                      className="block text-xs font-medium text-secondary"
+                      className="block text-sm font-medium text-secondary"
                     >
                       Address
                     </label>
-                    <span className="text-[11px] text-secondary/45">
+                    <span className="text-sm text-secondary/65">
                       Optional
                     </span>
                   </div>
@@ -350,7 +354,7 @@ export function RegisterPage() {
                     placeholder="Street, city, postal code"
                     value={values.address}
                     onChange={handleChange}
-                    className="w-full px-3 py-2 text-sm bg-surface text-secondary placeholder:text-secondary/35 border border-secondary/20 rounded-md focus:outline-none focus:border-secondary transition resize-none"
+                    className="field resize-none"
                   />
                 </div>
 
@@ -358,16 +362,16 @@ export function RegisterPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full mt-2 py-2.5 px-4 rounded-md bg-action text-action-foreground text-sm font-medium hover:opacity-90 disabled:opacity-50 transition cursor-pointer"
+                  className="w-full mt-2 py-2.5 px-4 rounded-lg bg-action text-action-foreground text-sm font-medium hover:bg-action-hover disabled:opacity-50 transition cursor-pointer"
                 >
                   {isSubmitting ? 'Creating account...' : 'Create Account'}
                 </button>
 
-                <p className="text-center text-xs text-secondary/60 pt-2">
+                <p className="text-center text-sm text-secondary/65 pt-2">
                   Already have an account?{' '}
                   <Link
                     to="/login"
-                    className="text-action font-medium hover:underline"
+                    className="text-secondary font-semibold underline underline-offset-4 hover:no-underline"
                   >
                     Sign in
                   </Link>

@@ -12,7 +12,10 @@ export interface ThemeDefinition {
 }
 
 export const DEFAULT_THEME: ThemeId = 'classic'
-export const THEME_STORAGE_KEY = 'arqora_theme'
+// Last theme received from the server, so reloads don't flash the default.
+// Also read by the inline script in index.html.
+// Not the old 'arqora_theme' key, which held each visitor's personal choice.
+const THEME_CACHE_KEY = 'arqora_store_theme'
 
 export const THEMES: ThemeDefinition[] = [
   {
@@ -51,14 +54,13 @@ export function isValidTheme(value: unknown): value is ThemeId {
   return typeof value === 'string' && THEMES.some((t) => t.id === value)
 }
 
-export function resolveInitialTheme(configuredTheme?: string): ThemeId {
-  try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY)
-    if (isValidTheme(saved)) {
-      return saved
-    }
-  } catch {
-    // Ignore storage access errors
+/** Picks the store theme: saved on the server, else last known, else `VITE_THEME`. */
+export function resolveInitialTheme(
+  configuredTheme?: string,
+  storeTheme: unknown = readCachedStoreTheme()
+): ThemeId {
+  if (isValidTheme(storeTheme)) {
+    return storeTheme
   }
 
   if (isValidTheme(configuredTheme)) {
@@ -68,8 +70,38 @@ export function resolveInitialTheme(configuredTheme?: string): ThemeId {
   return DEFAULT_THEME
 }
 
-export function applyThemeToDocument(theme: ThemeId): void {
-  if (typeof document !== 'undefined') {
-    document.documentElement.setAttribute('data-theme', theme)
+export function hasCachedStoreTheme(): boolean {
+  return isValidTheme(readCachedStoreTheme())
+}
+
+function readCachedStoreTheme(): string | null {
+  try {
+    return localStorage.getItem(THEME_CACHE_KEY)
+  } catch {
+    return null
   }
+}
+
+export function cacheStoreTheme(theme: ThemeId): void {
+  try {
+    localStorage.setItem(THEME_CACHE_KEY, theme)
+  } catch {
+    // Ignore storage access errors
+  }
+}
+
+export function applyThemeToDocument(theme: ThemeId): void {
+  if (typeof document === 'undefined') return
+
+  const root = document.documentElement
+  if (root.getAttribute('data-theme') === theme) return
+
+  // Without this, elements with color transitions fade behind the rest of the page
+  const style = document.createElement('style')
+  style.textContent = '*,::before,::after{transition:none!important}'
+  document.head.appendChild(style)
+  root.setAttribute('data-theme', theme)
+  // Commit the new colors before transitions come back
+  void window.getComputedStyle(document.body).color
+  window.setTimeout(() => style.remove(), 1)
 }

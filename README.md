@@ -24,7 +24,7 @@ A modern, feature-based React and TypeScript e-commerce storefront with an isola
 - **Centralized Multi-Theme System & Configurable Currency**
   - 5 built-in themes (`classic`, `midnight`, `sand`, `forest`, `ocean`) defined via root CSS custom properties and mapped into Tailwind CSS v4 (`@theme inline`).
   - Each color has one job: `hero` for trust, `action` for buying steps, `success` for reassurance, `warning` for low stock and pending, `danger` for errors.
-  - Runtime `ThemeSwitcher` persisted to `localStorage` and configurable defaults via `.env` (`VITE_THEME`, `VITE_CURRENCY`).
+  - Store-wide theme: only an admin can change it (from the Admin Console), and every visitor sees the saved theme. Defaults are set via `.env` (`VITE_THEME`, `VITE_CURRENCY`).
 
 ---
 
@@ -70,7 +70,7 @@ cp .example.env .env
 |---|---|---|
 | `VITE_API_BASE_URL` | — | Base URL of the backend API (e.g., `http://localhost:8000/api`) |
 | `VITE_CURRENCY` | `USD` | ISO 4217 currency code used at checkout and shown as its symbol (e.g., `USD` → $, `BDT` → ৳, `EUR` → €, `GBP` → £, `CNY` → ¥) |
-| `VITE_THEME` | `classic` | Default theme ID (`classic`, `midnight`, `sand`, `forest`, `ocean`) |
+| `VITE_THEME` | `classic` | Theme used until an admin saves one (`classic`, `midnight`, `sand`, `forest`, `ocean`) |
 | `VITE_LOGO` | `ARQORA` | Brand logo text (e.g., `ARQORA`) or a direct online image URL (e.g., `https://example.com/logo.png`) |
 | `VITE_APP_NAME` | `Arqora Store` | Application display name |
 | `VITE_APP_ENV` | `development` | Runtime environment label |
@@ -123,7 +123,8 @@ src/
 │   ├── categories/          # Categories API client
 │   ├── checkout/            # Payments API client and CheckoutPage
 │   ├── orders/              # Orders API client, OrdersPage, OrderDetailPage
-│   └── products/            # Products API client, CatalogPage, ProductDetailPage
+│   ├── products/            # Products API client, CatalogPage, ProductDetailPage
+│   └── settings/            # Store settings API client (theme)
 ├── layouts/                 # Page shells (RootLayout for storefront, AdminLayout for /admin)
 ├── lib/                     # Configured Axios instance with Bearer & refresh-token interceptors
 ├── routes/                  # React Router configuration
@@ -161,6 +162,7 @@ Consumes `/api/v1/*` endpoints matching the backend OpenAPI 3.1.0 specification:
 | **Products** | `GET /v1/products/`, `POST /v1/products/`, `GET /v1/products/{id}`, `PUT /v1/products/{id}`, `DELETE /v1/products/{id}` |
 | **Orders** | `GET /v1/orders/`, `POST /v1/orders/`, `GET /v1/orders/{id}`, `POST /v1/orders/{id}/cancel` |
 | **Payments** | `POST /v1/payments/checkout`, `GET /v1/payments/{id}`, `POST /v1/payments/execute` |
+| **Store Settings** | `GET /v1/settings/theme` (public), `PUT /v1/settings/theme` (admin) |
 
 ---
 
@@ -168,7 +170,8 @@ Consumes `/api/v1/*` endpoints matching the backend OpenAPI 3.1.0 specification:
 
 Themes are driven by CSS custom properties in `src/styles/themes.css` and mapped to Tailwind utility tokens (`bg-primary`, `bg-surface`, `bg-muted`, `text-secondary`, `bg-action`, `text-success`, `text-danger`, etc.) in `src/index.css`.
 
-- **Change default theme:** Update `VITE_THEME` in `.env` to `classic`, `midnight`, `sand`, `forest`, or `ocean`.
+- **Change the store theme:** Sign in as an admin and pick a theme in the Admin Console header. Visitors get it the next time they load the site.
+- **Change the default theme** (used until an admin saves one): Update `VITE_THEME` in `.env` to `classic`, `midnight`, `sand`, `forest`, or `ocean`.
 - **Add a new theme:**
   1. Add a `[data-theme="<id>"]` block defining all `--theme-*` variables in `src/styles/themes.css`.
   2. Register the theme metadata and swatch preview in `src/config/themes.ts` (`ThemeId` and `THEMES`).

@@ -5,6 +5,20 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Arqora Store</title>
+    <script>
+      // Runs before the first paint. Keep the key in sync with src/config/themes.ts
+      ;(function () {
+        var theme
+        try {
+          theme = localStorage.getItem('arqora_store_theme')
+        } catch {
+          // Storage is blocked: use the configured theme
+        }
+        document.documentElement.setAttribute('data-theme', theme || '%VITE_THEME%')
+      })()
+    </script>
+    <!-- Linked here, not imported in main.tsx, so it blocks the first paint in dev too -->
+    <link rel="stylesheet" href="/src/index.css" />
   </head>
   <body>
     <div id="root"></div>

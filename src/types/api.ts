@@ -187,6 +187,11 @@ export interface PaymentResponse {
   created_at: string
 }
 
+// Store Settings Types
+export interface ThemeSettingResponse {
+  theme: string | null
+}
+
 // Error type from FastAPI / OpenAPI 3.1
 export interface ValidationError {
   loc: (string | number)[]

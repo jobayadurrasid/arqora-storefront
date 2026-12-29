@@ -4,8 +4,8 @@ import type { ThemeDefinition, ThemeId } from '@/config/themes'
 export interface ThemeContextType {
   theme: ThemeId
   themes: ThemeDefinition[]
-  setTheme: (theme: ThemeId) => void
-  resetTheme: () => void
+  /** Saves the theme for the whole store. Admin only; rejects if the save fails. */
+  setTheme: (theme: ThemeId) => Promise<void>
 }
 
 export const ThemeContext = createContext<ThemeContextType | undefined>(undefined)

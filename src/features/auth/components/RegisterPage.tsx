@@ -2,7 +2,6 @@ import { useState, type FormEvent, type ChangeEvent } from 'react'
 import { isAxiosError } from 'axios'
 import { Link, useNavigate } from 'react-router'
 import { useAuth } from '@/stores/authContextDef'
-import { ThemeSwitcher } from '@/components/common/ThemeSwitcher'
 import { BrandLogo } from '@/components/common/BrandLogo'
 import type { RegisterFormValues, RegisterFormErrors } from '../types/auth.types'
 
@@ -127,12 +126,11 @@ export function RegisterPage() {
 
   return (
     <div className="min-h-svh w-full bg-primary text-secondary flex flex-col">
-      {/* Top-Left Brand Header & Theme Switcher */}
-      <header className="w-full px-4 pt-5 pb-2 sm:px-8 sm:pt-7 md:px-12 flex items-center justify-between">
+      {/* Top-Left Brand Header */}
+      <header className="w-full px-4 pt-5 pb-2 sm:px-8 sm:pt-7 md:px-12">
         <Link to="/" className="inline-flex items-center">
           <BrandLogo size="lg" />
         </Link>
-        <ThemeSwitcher />
       </header>
 
       {/* Responsive Centered Form Container */}

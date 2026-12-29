@@ -1,7 +1,6 @@
 import { Link, NavLink, useNavigate } from 'react-router'
 import { useAuth } from '@/stores/authContextDef'
 import { useCart } from '@/stores/cartContextDef'
-import { ThemeSwitcher } from './ThemeSwitcher'
 import { BrandLogo } from './BrandLogo'
 import { Icon } from './Icon'
 
@@ -64,8 +63,6 @@ export function Navbar() {
           </div>
 
           <div className="flex shrink-0 items-center gap-2 text-sm sm:gap-3">
-            <ThemeSwitcher />
-
             {isAuthenticated ? (
               <>
                 <span className="hidden max-w-40 truncate text-sm text-secondary/70 lg:inline">
